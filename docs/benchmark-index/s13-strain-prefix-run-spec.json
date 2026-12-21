@@ -1,0 +1,941 @@
+{
+  "calendar_audit_sha256": "6e9e8114a4e51519c29b03236674868a149e9a312365bdc1a0485c58e80c2304",
+  "clock": "Consecutive native frames within a movie. Preserve observed timestamps and break at missing frame numbers or clock gaps.",
+  "eligibility": "An observed ratio at the forecast origin. Missing target ratios affect scoring only.",
+  "history_frames": 8,
+  "holdout": "Every included movie of a single explicitly named strain; disjoint native acquisition dates.",
+  "max_clock_gap_factor": 1.5,
+  "ratio": "Uncorrected bound/free channel ratio on identical recorded ROI axes.",
+  "raw_archive_sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+  "segments": [
+    {
+      "clock_origins": 61,
+      "date": "2021-04-16",
+      "file": "recording-1.npz",
+      "frames": 254,
+      "movie": "AJ_M_4.16.21_HFD_001.nd2",
+      "possible_horizon_seconds": [
+        45.811000000000035,
+        46.57699999999977
+      ],
+      "roi_columns": 42,
+      "segment_index": 0,
+      "sha256": "cfeeece4a0b7dff2887a8f46ec15091f892aec825a82c6bd7e301fd2faf73229",
+      "strain": "AJ",
+      "workbook": "AJ_M_Exp1_4.16.21.xlsx"
+    },
+    {
+      "clock_origins": 197,
+      "date": "2021-06-09",
+      "file": "recording-2.npz",
+      "frames": 798,
+      "movie": "PWKF5_PWKM5_6.9.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.66,
+        36.146999999999935
+      ],
+      "roi_columns": 73,
+      "segment_index": 0,
+      "sha256": "0c2989b3e0c050b18174b952615221c9e282805c3f7ba1862841621ed812c831",
+      "strain": "PWK",
+      "workbook": "Ex3_PWK_DIRPM5_DiRNF6_6.9.21.xlsx"
+    },
+    {
+      "clock_origins": 80,
+      "date": "2021-06-09",
+      "file": "recording-3.npz",
+      "frames": 328,
+      "movie": "PWKF5_PWKM5_6.9.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.947000000000116,
+        36.30699999999888
+      ],
+      "roi_columns": 73,
+      "segment_index": 1,
+      "sha256": "6414f1d7b8ddda11669ceb22be6300a520a7cba5372e6a9e5b896fa2ab2139da",
+      "strain": "PWK",
+      "workbook": "Ex3_PWK_DIRPM5_DiRNF6_6.9.21.xlsx"
+    },
+    {
+      "clock_origins": 242,
+      "date": "2021-06-17",
+      "file": "recording-4.npz",
+      "frames": 977,
+      "movie": "129M4F_2129M5_6.17.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.47199999999998,
+        35.92699999999968
+      ],
+      "roi_columns": 59,
+      "segment_index": 0,
+      "sha256": "06ab81585955658f102f907e84dfb3399cd907b5b4314c666ae02ff3c452cfe3",
+      "strain": "129",
+      "workbook": "Exp1_129M4f_DiRP_129M5_DirN_6.17.21.xlsx"
+    },
+    {
+      "clock_origins": 80,
+      "date": "2021-04-27",
+      "file": "recording-5.npz",
+      "frames": 330,
+      "movie": "AJ_M_4.27.21_HFD_001.nd2",
+      "possible_horizon_seconds": [
+        51.80399999999986,
+        52.14700000000016
+      ],
+      "roi_columns": 53,
+      "segment_index": 0,
+      "sha256": "528b93782a84734be03f6b0c7f3c605f4f11c90c2f2b7db27a53bf866838aeeb",
+      "strain": "AJ",
+      "workbook": "Exp1_4.27.21_AJM_DiRPAJ4DiRNAJ5.xlsx"
+    },
+    {
+      "clock_origins": 122,
+      "date": "2021-04-27",
+      "file": "recording-6.npz",
+      "frames": 496,
+      "movie": "AJ_M_4.27.21_HFD_001.nd2",
+      "possible_horizon_seconds": [
+        35.73400000000038,
+        36.02400000000125
+      ],
+      "roi_columns": 53,
+      "segment_index": 1,
+      "sha256": "e6d3e521f60053cbe6117f9689100cd27e2cd37a9dfa2d1daa264642c5d48ffb",
+      "strain": "AJ",
+      "workbook": "Exp1_4.27.21_AJM_DiRPAJ4DiRNAJ5.xlsx"
+    },
+    {
+      "clock_origins": 284,
+      "date": "2021-07-07",
+      "file": "recording-7.npz",
+      "frames": 1145,
+      "movie": "PWKM6_PWKM7_7.7.21_001.nd2",
+      "possible_horizon_seconds": [
+        34.875999999999976,
+        37.96300000000065
+      ],
+      "roi_columns": 46,
+      "segment_index": 0,
+      "sha256": "c0a9ca64b9beaf08f9fbf3e3bbb9e01fcf91b26457667111b9bc1e7eccf52d31",
+      "strain": "PWK",
+      "workbook": "Exp1_7.7.21_PWKM6DirP_PWKM7DiRN.xlsx"
+    },
+    {
+      "clock_origins": 202,
+      "date": "2021-04-23",
+      "file": "recording-8.npz",
+      "frames": 817,
+      "movie": "AJ_F_4.23.21_HFD_001.nd2",
+      "possible_horizon_seconds": [
+        47.952999999999975,
+        50.46900000000005
+      ],
+      "roi_columns": 52,
+      "segment_index": 0,
+      "sha256": "21cbe9c10d47f8ccaaf6f2fae5d84da28331d7e3a82c188426f3e6fb88cda210",
+      "strain": "AJ",
+      "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+    },
+    {
+      "clock_origins": 107,
+      "date": "2021-07-27",
+      "file": "recording-9.npz",
+      "frames": 438,
+      "movie": "Exp1_B6F5_B6F4_7.27.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.567999999999984,
+        35.88299999999981
+      ],
+      "roi_columns": 54,
+      "segment_index": 0,
+      "sha256": "0196ebc783fc8390d3e23e76222ce4b376b22949bd830dc289d12a948ff7ccfa",
+      "strain": "B6",
+      "workbook": "Exp1_B6F5_B6F4_7.27.21.xlsx"
+    },
+    {
+      "clock_origins": 148,
+      "date": "2021-07-27",
+      "file": "recording-10.npz",
+      "frames": 600,
+      "movie": "Exp1_B6F5_B6F4_7.27.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.67900000000009,
+        36.16700000000037
+      ],
+      "roi_columns": 54,
+      "segment_index": 1,
+      "sha256": "aa17deac4ff4324387b7e7761f0c983ece9adabe15a7bd83e98ad84657f665b4",
+      "strain": "B6",
+      "workbook": "Exp1_B6F5_B6F4_7.27.21.xlsx"
+    },
+    {
+      "clock_origins": 182,
+      "date": "2021-11-04",
+      "file": "recording-11.npz",
+      "frames": 739,
+      "movie": "Exp1_CASTF2_CASTF1_11.4.21_002.nd2",
+      "possible_horizon_seconds": [
+        51.452999999999975,
+        54.98500000000058
+      ],
+      "roi_columns": 59,
+      "segment_index": 0,
+      "sha256": "018cbf0a02ace2b8c0cea91a7a628b5e49f46622fc780cfb105e600048b1e65b",
+      "strain": "CAST",
+      "workbook": "Exp1_CASTF2DiRN_CASTF1_11.4.21.xlsx"
+    },
+    {
+      "clock_origins": 183,
+      "date": "2021-11-05",
+      "file": "recording-12.npz",
+      "frames": 741,
+      "movie": "Exp1_CASTM1_CASTM3_11.5.21_002.nd2",
+      "possible_horizon_seconds": [
+        51.886999999999716,
+        52.06800000000021
+      ],
+      "roi_columns": 42,
+      "segment_index": 0,
+      "sha256": "f0c0aab2dd1b3902bb509f10bfc0444dc3ffcacae27841c132e3c22f52f7b483",
+      "strain": "CAST",
+      "workbook": "Exp1_CASTM1_CASTM2_11.5.21_001.nd2.xlsx"
+    },
+    {
+      "clock_origins": 251,
+      "date": "2021-07-29",
+      "file": "recording-13.npz",
+      "frames": 1015,
+      "movie": "Exp1_B6M1_B6M2_7.29.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.32099999999997,
+        35.77099999999996
+      ],
+      "roi_columns": 48,
+      "segment_index": 0,
+      "sha256": "a63f39e98b1b51dcff2224b054ad962ad7fa7272c216fcb1c78f5a0899775a38",
+      "strain": "B6",
+      "workbook": "Exp1_DiRPB6M1_DiRNB6M2_7.29.21.xlsx"
+    },
+    {
+      "clock_origins": 276,
+      "date": "2021-06-15",
+      "file": "recording-14.npz",
+      "frames": 1113,
+      "movie": "NODM5_NODM6_6.15.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.42100000000005,
+        38.91100000000006
+      ],
+      "roi_columns": 49,
+      "segment_index": 0,
+      "sha256": "e4513875f5d675660cb4321021fc8901ea1fa877acf78df88d60dff69ed246b5",
+      "strain": "NOD",
+      "workbook": "Exp1_DiRPNODM5_DiRNNODM6_6.15.21.xlsx"
+    },
+    {
+      "clock_origins": 285,
+      "date": "2021-07-16",
+      "file": "recording-15.npz",
+      "frames": 1151,
+      "movie": "Exp1_WSBf1_WSBf2_7.16.21_002.nd2",
+      "possible_horizon_seconds": [
+        34.825000000000045,
+        38.28799999999865
+      ],
+      "roi_columns": 55,
+      "segment_index": 0,
+      "sha256": "de72240c28e03589a3356f4730fabf40293a18f5eaac0212538e26658256165b",
+      "strain": "WSB",
+      "workbook": "Exp1_DiRPWSBF1_DirNWSBF2_7.16.21.xlsx"
+    },
+    {
+      "clock_origins": 278,
+      "date": "2021-07-20",
+      "file": "recording-16.npz",
+      "frames": 1121,
+      "movie": "Exp1_WSBf3_WSBf4_7.20.21_006.nd2",
+      "possible_horizon_seconds": [
+        34.9350000000004,
+        39.21300000000065
+      ],
+      "roi_columns": 51,
+      "segment_index": 0,
+      "sha256": "0fcfdb70370ccfd161c64379e564bb8c567d4eb515a1dd7420dc6065bac3ed67",
+      "strain": "WSB",
+      "workbook": "Exp1_DiRPWSBF3_DiRNWSBF4_7.20.21.xlsx"
+    },
+    {
+      "clock_origins": 183,
+      "date": "2022-01-11",
+      "file": "recording-17.npz",
+      "frames": 743,
+      "movie": "Exp1_NODF1_NODF2_1.11.22_002.nd2",
+      "possible_horizon_seconds": [
+        51.48100000000022,
+        52.00700000000006
+      ],
+      "roi_columns": 40,
+      "segment_index": 0,
+      "sha256": "26242264abd8fa2133659e5d0208bade1b5eec9801a641482f3fc153564b154e",
+      "strain": "NOD",
+      "workbook": "Exp1_NODF1_NODF2_1.11.22.xlsx"
+    },
+    {
+      "clock_origins": 189,
+      "date": "2022-01-12",
+      "file": "recording-18.npz",
+      "frames": 764,
+      "movie": "Exp1_NODF3_NODF4_1.12.22_006.nd2",
+      "possible_horizon_seconds": [
+        51.460999999999785,
+        52.10100000000011
+      ],
+      "roi_columns": 44,
+      "segment_index": 0,
+      "sha256": "e263e6e7b521c49f9396789d18defc7bf0a368c81c573c3dbc50e970078eb08b",
+      "strain": "NOD",
+      "workbook": "Exp1_NODF3_NODF4_1.12.22.xlsx"
+    },
+    {
+      "clock_origins": 265,
+      "date": "2021-06-11",
+      "file": "recording-19.npz",
+      "frames": 1069,
+      "movie": "NODM3_NODM4_6.11.21_002.nd2",
+      "possible_horizon_seconds": [
+        34.79800000000023,
+        35.50700000000006
+      ],
+      "roi_columns": 41,
+      "segment_index": 0,
+      "sha256": "debd59c92ed7caa525976c0d6439678414aad277533cb15446d172532c38fd19",
+      "strain": "NOD",
+      "workbook": "Exp1_NODM_DiRP3_DirN4_6.11.21.xlsx"
+    },
+    {
+      "clock_origins": 183,
+      "date": "2021-11-11",
+      "file": "recording-20.npz",
+      "frames": 740,
+      "movie": "Exp1_NZOF6_NZOF4_11.11.21_002.nd2",
+      "possible_horizon_seconds": [
+        51.93900000000002,
+        55.001000000000204
+      ],
+      "roi_columns": 51,
+      "segment_index": 0,
+      "sha256": "ad71e3dd905b86a2d9c37a0957e73270d3861e6ed5a0be8c9d5d850f960cad4c",
+      "strain": "NZO",
+      "workbook": "Exp1_NZOF4and6_11.11.21_002.xlsx"
+    },
+    {
+      "clock_origins": 278,
+      "date": "2021-06-09",
+      "file": "recording-21.npz",
+      "frames": 1121,
+      "movie": "PWKF6_PWKF7_6.9.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.672000000000025,
+        36.590999999999894
+      ],
+      "roi_columns": 53,
+      "segment_index": 0,
+      "sha256": "4e1136427c7b9f48e28f809b5f9f8f7f38c2b3abdfbe8c9be118973a8f4bcac6",
+      "strain": "PWK",
+      "workbook": "Exp1_PWK_DIRPF6_DiRNF7_6.9.21.xlsx"
+    },
+    {
+      "clock_origins": 287,
+      "date": "2021-05-27",
+      "file": "recording-22.npz",
+      "frames": 1156,
+      "movie": "PWK_F_HFD_5.27.21_DiRPF3DiRNF4_003.nd2",
+      "possible_horizon_seconds": [
+        36.028999999999996,
+        40.034999999999854
+      ],
+      "roi_columns": 36,
+      "segment_index": 0,
+      "sha256": "5b7288d6991afc9a1df3235a0d17830585651d12294e60154b9867b940780684",
+      "strain": "PWK",
+      "workbook": "Exp1_PWK_DiRF3_DiRNF4_5.27.21.xlsx"
+    },
+    {
+      "clock_origins": 254,
+      "date": "2021-05-25",
+      "file": "recording-23.npz",
+      "frames": 1027,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2",
+      "possible_horizon_seconds": [
+        34.89200000000005,
+        35.434000000001106
+      ],
+      "roi_columns": 59,
+      "segment_index": 0,
+      "sha256": "f4308e7a083f4dcbd91601181dd0b751501e6f1a600def42fc1b029aff6ec4ea",
+      "strain": "PWK",
+      "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+    },
+    {
+      "clock_origins": 203,
+      "date": "2021-10-27",
+      "file": "recording-24.npz",
+      "frames": 821,
+      "movie": "Exp1_WSBF7_WSBF8_10.27.21_002.nd2",
+      "possible_horizon_seconds": [
+        47.94699999999989,
+        53.972999999999956
+      ],
+      "roi_columns": 66,
+      "segment_index": 0,
+      "sha256": "a51e5a2c01460ee296945d217f071e2327bdb11213ec9259efcf875ea5a20d34",
+      "strain": "WSB",
+      "workbook": "Exp1_WSBF7DirP_WSBF8_10.27.21_001.xlsx"
+    },
+    {
+      "clock_origins": 278,
+      "date": "2021-07-09",
+      "file": "recording-25.npz",
+      "frames": 1121,
+      "movie": "Exp1_WSBM1_WSBM2_7.9.21_006.nd2",
+      "possible_horizon_seconds": [
+        35.340999999999994,
+        39.132000000001426
+      ],
+      "roi_columns": 56,
+      "segment_index": 0,
+      "sha256": "24e9e86836ad6a3f9ab3b1e4eec7cea4b9e938834bbf4a9977eb1cee2488c2da",
+      "strain": "WSB",
+      "workbook": "Exp1_WSBM1DiRP_WSBM2DiRN_7.9.21.xlsx"
+    },
+    {
+      "clock_origins": 189,
+      "date": "2021-10-06",
+      "file": "recording-26.npz",
+      "frames": 764,
+      "movie": "Exp_WSBM4_WSBF6_10.6.21_002.nd2",
+      "possible_horizon_seconds": [
+        51.471000000000004,
+        53.999000000001615
+      ],
+      "roi_columns": 48,
+      "segment_index": 0,
+      "sha256": "dc3ba3d580832fa8a9fe8c005001821743d849fc22e8f70cf69ef17094fde349",
+      "strain": "WSB",
+      "workbook": "Exp1_WSBM4_WSBF6_10.6.21.xlsx"
+    },
+    {
+      "clock_origins": 191,
+      "date": "2022-01-06",
+      "file": "recording-27.npz",
+      "frames": 772,
+      "movie": "Exp1_WSBM5WSBM6_1.6.22_002.nd2",
+      "possible_horizon_seconds": [
+        51.94900000000007,
+        52.00899999999996
+      ],
+      "roi_columns": 60,
+      "segment_index": 0,
+      "sha256": "2b914f3766f0304b5d4b12db901b6be800bcfe4aaf6187be11c10d33954eef31",
+      "strain": "WSB",
+      "workbook": "Exp1_WSBM5WSBM6_1.6.22.xlsx"
+    },
+    {
+      "clock_origins": 248,
+      "date": "2021-06-08",
+      "file": "recording-28.npz",
+      "frames": 1001,
+      "movie": "129F4_129F6_6.8.21_002.nd2",
+      "possible_horizon_seconds": [
+        36.7470000000003,
+        41.155000000000655
+      ],
+      "roi_columns": 45,
+      "segment_index": 0,
+      "sha256": "c9643f63e0f1a70e9aeea4b29451344513c8df044355023697a1b614ee4350d8",
+      "strain": "129",
+      "workbook": "Exp2_129F4DiRP_129F6DiRN_6.8.21.xlsx"
+    },
+    {
+      "clock_origins": 252,
+      "date": "2021-06-17",
+      "file": "recording-29.npz",
+      "frames": 1016,
+      "movie": "129M5_2129M6_6.17.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.12299999999982,
+        37.033000000000015
+      ],
+      "roi_columns": 51,
+      "segment_index": 0,
+      "sha256": "3916f3ab595ce4889c8ae8a5c573b3439c731f397100794917faa0a1eb4f58b6",
+      "strain": "129",
+      "workbook": "Exp2_129M5_DiRP_129M6_DirN_6.17.21.xlsx"
+    },
+    {
+      "clock_origins": 172,
+      "date": "2021-04-13",
+      "file": "recording-30.npz",
+      "frames": 698,
+      "movie": "AJ_F_4.13.21_HFD_004.nd2",
+      "possible_horizon_seconds": [
+        46.13300000000001,
+        47.090000000000146
+      ],
+      "roi_columns": 45,
+      "segment_index": 0,
+      "sha256": "46ebb269de31bf76cccde25fad2998bdabe132a919f3f7fa4536fa8021fb5f44",
+      "strain": "AJ",
+      "workbook": "Exp2_4.13.21_HFD_F_AJ.xlsx"
+    },
+    {
+      "clock_origins": 254,
+      "date": "2021-04-27",
+      "file": "recording-31.npz",
+      "frames": 1027,
+      "movie": "AJ_M_4.27.21_HFD_002.nd2",
+      "possible_horizon_seconds": [
+        34.81899999999996,
+        35.396999999999935
+      ],
+      "roi_columns": 45,
+      "segment_index": 0,
+      "sha256": "b91d95396be06ae99ce809646fa5b9f2e1f20ac7615a03c260ba2bb57b38c327",
+      "strain": "AJ",
+      "workbook": "Exp2_4.27.21_AJM_DiRPAJ5DiRNAJ4.xlsx"
+    },
+    {
+      "clock_origins": 283,
+      "date": "2021-07-07",
+      "file": "recording-32.npz",
+      "frames": 1142,
+      "movie": "Exp2_PWKM7_PWKM6_7.7.21_004.nd2",
+      "possible_horizon_seconds": [
+        36.02099999999996,
+        40.060999999999694
+      ],
+      "roi_columns": 44,
+      "segment_index": 0,
+      "sha256": "89aff30664c90b1543191dbbddbe9add5fa8a8332a13ec731fb12686d41af5c0",
+      "strain": "PWK",
+      "workbook": "Exp2_7.7.21_PWKM6DirN_PWKM7DiRP.xlsx"
+    },
+    {
+      "clock_origins": 253,
+      "date": "2021-07-27",
+      "file": "recording-33.npz",
+      "frames": 1023,
+      "movie": "Exp1_B6F4_B6F5_7.27.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.9970000000003,
+        40.025000000000546
+      ],
+      "roi_columns": 57,
+      "segment_index": 0,
+      "sha256": "ebdc015a730ba36d7dbf8b842c33d9d3d26b82fa22f69680c7dc8f16d0507a19",
+      "strain": "B6",
+      "workbook": "Exp2_B6F4_B6F5_7.27.21.xlsx"
+    },
+    {
+      "clock_origins": 185,
+      "date": "2021-11-04",
+      "file": "recording-34.npz",
+      "frames": 748,
+      "movie": "Exp1_CASTF2_CASTF1_11.4.21_004.nd2",
+      "possible_horizon_seconds": [
+        51.952,
+        55.47499999999991
+      ],
+      "roi_columns": 57,
+      "segment_index": 0,
+      "sha256": "2a3f4a2225159e843c7c42e7b5066d0581831a3fc9b88439123ebe5ab2dba81a",
+      "strain": "CAST",
+      "workbook": "Exp2_CASTF3DiRN_CASTF2_11.4.21.xlsx"
+    },
+    {
+      "clock_origins": 203,
+      "date": "2021-11-05",
+      "file": "recording-35.npz",
+      "frames": 821,
+      "movie": "Exp2_CASTM2_CASTM3_11.5.21_004.nd2",
+      "possible_horizon_seconds": [
+        37.277000000000044,
+        55.9970000000003
+      ],
+      "roi_columns": 40,
+      "segment_index": 0,
+      "sha256": "51da3612ff703c9373566aa3a4d8d872f7965c37794095c98ef207454ad5d04d",
+      "strain": "CAST",
+      "workbook": "Exp2_CASTM2_CASTM3_11.5.21.xlsx"
+    },
+    {
+      "clock_origins": 285,
+      "date": "2021-07-20",
+      "file": "recording-36.npz",
+      "frames": 1150,
+      "movie": "Exp2_WSBf4_WSBf3_7.20.21_002.nd2",
+      "possible_horizon_seconds": [
+        36.1899999999996,
+        40.16100000000006
+      ],
+      "roi_columns": 39,
+      "segment_index": 0,
+      "sha256": "b60ff4ee2372021fe965de8a3cd6ad031df6e6cc6d13b6b900274be4c7d73a16",
+      "strain": "WSB",
+      "workbook": "Exp2_DiRNWSBF3_DiRPWSBF4_7.20.21.xlsx"
+    },
+    {
+      "clock_origins": 261,
+      "date": "2021-07-29",
+      "file": "recording-37.npz",
+      "frames": 1053,
+      "movie": "Exp2_B6M2_B6M3_7.29.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.004999999999654,
+        38.552999999999884
+      ],
+      "roi_columns": 51,
+      "segment_index": 0,
+      "sha256": "2db6714c9e2e901159d5c88b186eeeaf72fb8c1908223b1af9a03db32f4ffc0d",
+      "strain": "B6",
+      "workbook": "Exp2_DiRPB6M2_DiRNB6M3_7.29.21.xlsx"
+    },
+    {
+      "clock_origins": 277,
+      "date": "2021-06-15",
+      "file": "recording-38.npz",
+      "frames": 1119,
+      "movie": "NODM6_NODM5_6.15.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.158000000000015,
+        38.11499999999978
+      ],
+      "roi_columns": 41,
+      "segment_index": 0,
+      "sha256": "065dceb8a96b262b2c810ce3095e383e57b58601bab29afbc6a297d25d419c4a",
+      "strain": "NOD",
+      "workbook": "Exp2_DiRPNODM6_DiRNNODM5_6.15.21.xlsx"
+    },
+    {
+      "clock_origins": 194,
+      "date": "2022-01-11",
+      "file": "recording-39.npz",
+      "frames": 786,
+      "movie": "Exp2_NODF2_NODF1_1.11.22_004.nd2",
+      "possible_horizon_seconds": [
+        51.948999999999614,
+        51.99499999999989
+      ],
+      "roi_columns": 43,
+      "segment_index": 0,
+      "sha256": "4de87a07c592bcfad8892c9c14aa4c45bc80dc8ff407b9794c5e70dfbc948051",
+      "strain": "NOD",
+      "workbook": "Exp2_NODF2_NODF1_1.11.22.xlsx"
+    },
+    {
+      "clock_origins": 189,
+      "date": "2022-01-12",
+      "file": "recording-40.npz",
+      "frames": 764,
+      "movie": "Exp2_NODF3_NODF4_1.12.22_008.nd2",
+      "possible_horizon_seconds": [
+        51.94399999999996,
+        52.46299999999974
+      ],
+      "roi_columns": 50,
+      "segment_index": 0,
+      "sha256": "4434030e5d63d18c350026d064dd5f4aa9974082272014f58b1bcd9ba56a2181",
+      "strain": "NOD",
+      "workbook": "Exp2_NODF4_NODF3_1.12.22.xlsx"
+    },
+    {
+      "clock_origins": 257,
+      "date": "2021-06-11",
+      "file": "recording-41.npz",
+      "frames": 1036,
+      "movie": "NODM4_NODM3_6.11.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.690000000000055,
+        36.19000000000051
+      ],
+      "roi_columns": 40,
+      "segment_index": 0,
+      "sha256": "30117f2231a0bf6d6222d11f2eaee9beaf58a52827c776010d2ba98320899aaa",
+      "strain": "NOD",
+      "workbook": "Exp2_NODM_DiRP4_DirN3_6.11.21.xlsx"
+    },
+    {
+      "clock_origins": 201,
+      "date": "2021-11-11",
+      "file": "recording-42.npz",
+      "frames": 813,
+      "movie": "Exp2_NZOF6_NZOF5_11.11.21_004.nd2",
+      "possible_horizon_seconds": [
+        51.942999999999756,
+        56.67500000000018
+      ],
+      "roi_columns": 44,
+      "segment_index": 0,
+      "sha256": "e857e657fb6a508314840582c04b6508ead72d32614201feb2882a1bd59a446d",
+      "strain": "NZO",
+      "workbook": "Exp2_NZOF5and6_11.11.21_002.xlsx"
+    },
+    {
+      "clock_origins": 280,
+      "date": "2021-06-09",
+      "file": "recording-43.npz",
+      "frames": 1128,
+      "movie": "PWKF5_PWKM5_6.9.21_002.nd2",
+      "possible_horizon_seconds": [
+        35.31899999999996,
+        39.278999999999996
+      ],
+      "roi_columns": 48,
+      "segment_index": 0,
+      "sha256": "e91b3830ec85c5e70bcc71b2629b61260c21c2ada066106cb9c5fad8597ba3c8",
+      "strain": "PWK",
+      "workbook": "Exp2_PWK_DIRPF5_DiRNM5_6.9.21.xlsx"
+    },
+    {
+      "clock_origins": 257,
+      "date": "2021-05-27",
+      "file": "recording-44.npz",
+      "frames": 1037,
+      "movie": "PWK_F_HFD_5.27.21_DiRPF4DiRNF3_005.nd2",
+      "possible_horizon_seconds": [
+        36.69200000000001,
+        40.88500000000022
+      ],
+      "roi_columns": 36,
+      "segment_index": 0,
+      "sha256": "01002a864d99c250e903b939f0bc127d6fea54066807bee4c4493c6fce023401",
+      "strain": "PWK",
+      "workbook": "Exp2_PWK_DiRF4_DiRNF3_5.27.21.xlsx"
+    },
+    {
+      "clock_origins": 269,
+      "date": "2021-05-25",
+      "file": "recording-45.npz",
+      "frames": 1086,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM3DiRNM1_002.nd2",
+      "possible_horizon_seconds": [
+        36.41700000000037,
+        39.31500000000051
+      ],
+      "roi_columns": 63,
+      "segment_index": 0,
+      "sha256": "d8e6f000d50ba2220512c9cbda2ae3deaa557a849fbb2ef13c4cc264ca2f7b5d",
+      "strain": "PWK",
+      "workbook": "Exp2_PWK_M_HFD_5.25.21.xlsx"
+    },
+    {
+      "clock_origins": 273,
+      "date": "2021-07-16",
+      "file": "recording-46.npz",
+      "frames": 1100,
+      "movie": "Exp2_WSBf1_WSBf2_7.16.21_004.nd2",
+      "possible_horizon_seconds": [
+        35.673,
+        39.42100000000028
+      ],
+      "roi_columns": 40,
+      "segment_index": 0,
+      "sha256": "a5917f862cab610b0300c5404b0e170704a4c5da9cde3e016a00fdb4f0b4e15c",
+      "strain": "WSB",
+      "workbook": "Exp2_WSBF1andF2_DiR_unclear_7.16.21.xlsx"
+    },
+    {
+      "clock_origins": 189,
+      "date": "2021-10-06",
+      "file": "recording-47.npz",
+      "frames": 765,
+      "movie": "Exp_WSBM4_WSBF6_10.6.21_004.nd2",
+      "possible_horizon_seconds": [
+        51.94500000000062,
+        55.96499999999992
+      ],
+      "roi_columns": 64,
+      "segment_index": 0,
+      "sha256": "d51ddf98ab92b8dc0c20dbbc3bc3895b6fe9bbbb846e04abba473cb63fb0bc0e",
+      "strain": "WSB",
+      "workbook": "Exp2_WSBF6_WSBM4_10.6.21.xlsx"
+    },
+    {
+      "clock_origins": 188,
+      "date": "2021-10-27",
+      "file": "recording-48.npz",
+      "frames": 761,
+      "movie": "Exp2_WSBF8_WSBF7_10.27.21_004.nd2",
+      "possible_horizon_seconds": [
+        51.947000000000116,
+        54.96100000000024
+      ],
+      "roi_columns": 66,
+      "segment_index": 0,
+      "sha256": "092450a96a759cba5ada5b7d0416d397e9730abfcb9e19fbec5e164c900b2b73",
+      "strain": "WSB",
+      "workbook": "Exp2_WSBF7DirN_WSBF8_10.27.21_003.xlsx"
+    },
+    {
+      "clock_origins": 279,
+      "date": "2021-07-09",
+      "file": "recording-49.npz",
+      "frames": 1125,
+      "movie": "Exp2_WSBM1_WSBM2_7.9.21_008.nd2",
+      "possible_horizon_seconds": [
+        35.9670000000001,
+        39.90300000000025
+      ],
+      "roi_columns": 42,
+      "segment_index": 0,
+      "sha256": "b51416a03507576f21da65f49d22c67e5e8e79341faae3c801b44231a8a5b8cc",
+      "strain": "WSB",
+      "workbook": "Exp2_WSBM1DiRN_WSBM2DiRP_7.9.21.xlsx"
+    },
+    {
+      "clock_origins": 188,
+      "date": "2022-01-06",
+      "file": "recording-50.npz",
+      "frames": 763,
+      "movie": "Exp1_WSBM5WSBM6_1.6.22_004.nd2",
+      "possible_horizon_seconds": [
+        51.490999999999985,
+        52.00300000000061
+      ],
+      "roi_columns": 59,
+      "segment_index": 0,
+      "sha256": "dfc18974934080ba062e0317df9c8ae52d7cb08fa07992e061254ce8e5b6d5ef",
+      "strain": "WSB",
+      "workbook": "Exp2_WSBM5WSBM6_1.6.22.xlsx"
+    },
+    {
+      "clock_origins": 258,
+      "date": "2021-07-27",
+      "file": "recording-51.npz",
+      "frames": 1043,
+      "movie": "Exp3_B6F6_B6F7_7.27.21_006.nd2",
+      "possible_horizon_seconds": [
+        35.4699999999998,
+        38.86700000000019
+      ],
+      "roi_columns": 47,
+      "segment_index": 0,
+      "sha256": "c60a895846deb7d85bd0d381cf13e7aa59296ea5be3965d4915a5b43a26c6c99",
+      "strain": "B6",
+      "workbook": "Exp3_B6F6_B6F7_7.27.21.xlsx"
+    },
+    {
+      "clock_origins": 259,
+      "date": "2021-11-05",
+      "file": "recording-52.npz",
+      "frames": 1047,
+      "movie": "Exp3_CASTM3_CASTM1_11.5.21_006.nd2",
+      "possible_horizon_seconds": [
+        36.20599999999999,
+        41.27500000000009
+      ],
+      "roi_columns": 48,
+      "segment_index": 0,
+      "sha256": "b4827bf51d3b0f1225cea87e3d98b7b8699e2b54adcfcd22fbb2790d89cbd12d",
+      "strain": "CAST",
+      "workbook": "Exp3_CASTM3_CASTM3_11.5.21.xlsx"
+    },
+    {
+      "clock_origins": 257,
+      "date": "2021-07-29",
+      "file": "recording-53.npz",
+      "frames": 1039,
+      "movie": "Exp3_B6M1_B6M3_7.29.21_006.nd2",
+      "possible_horizon_seconds": [
+        35.318,
+        39.09900000000016
+      ],
+      "roi_columns": 60,
+      "segment_index": 0,
+      "sha256": "8ccd4068328f4f52972f6bae7a2e571c78227558429596329dbde4bdf21c43ac",
+      "strain": "B6",
+      "workbook": "Exp3_DiRPB6M3_DiRNB6M1_7.29.21.xlsx"
+    },
+    {
+      "clock_origins": 249,
+      "date": "2021-07-27",
+      "file": "recording-54.npz",
+      "frames": 1006,
+      "movie": "Exp3_B6F6_B6F7_7.27.21_008.nd2",
+      "possible_horizon_seconds": [
+        35.442999999999984,
+        39.27099999999973
+      ],
+      "roi_columns": 49,
+      "segment_index": 0,
+      "sha256": "7c2a8fc3e49699d25bceeba3df78864bdee258e2ccf6f8c16132b22503114d78",
+      "strain": "B6",
+      "workbook": "Exp4_B6F6_B6F7_7.27.21.xlsx"
+    },
+    {
+      "clock_origins": 276,
+      "date": "2021-06-09",
+      "file": "recording-55.npz",
+      "frames": 1113,
+      "movie": "PWKF7_PWKF5_6.9.21_004.nd2",
+      "possible_horizon_seconds": [
+        34.649,
+        37.62900000000002
+      ],
+      "roi_columns": 55,
+      "segment_index": 0,
+      "sha256": "05bff8a65ff88ea8f95204cfe6c42cf4088e4e17fb9301dc84e1c99003e02b4c",
+      "strain": "PWK",
+      "workbook": "Exp4_PWK_DIRPF7_DiRNF5_6.9.21.xlsx"
+    }
+  ],
+  "source": "S13",
+  "status": "candidate",
+  "strains": {
+    "129": [
+      "2021-06-08",
+      "2021-06-17"
+    ],
+    "AJ": [
+      "2021-04-13",
+      "2021-04-16",
+      "2021-04-23",
+      "2021-04-27"
+    ],
+    "B6": [
+      "2021-07-27",
+      "2021-07-29"
+    ],
+    "CAST": [
+      "2021-11-04",
+      "2021-11-05"
+    ],
+    "NOD": [
+      "2021-06-11",
+      "2021-06-15",
+      "2022-01-11",
+      "2022-01-12"
+    ],
+    "NZO": [
+      "2021-11-11"
+    ],
+    "PWK": [
+      "2021-05-25",
+      "2021-05-27",
+      "2021-06-09",
+      "2021-07-07"
+    ],
+    "WSB": [
+      "2021-07-09",
+      "2021-07-16",
+      "2021-07-20",
+      "2021-10-06",
+      "2021-10-27",
+      "2022-01-06"
+    ]
+  },
+  "stride_frames": 4,
+  "target_frames": 4,
+  "task": "A1",
+  "variant": "islet_observed_frames_leave_strain_out_candidate_v1"
+}

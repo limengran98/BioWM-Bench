@@ -1,0 +1,6 @@
+# Preserve byte-level checksums and empty final columns in archived evidence.
+*.csv -text whitespace=cr-at-eol
+*.tsv -text whitespace=cr-at-eol,-blank-at-eol
+reports/reconstruction/*.svg -text whitespace=-blank-at-eol
+biowm/reference_results_v1.json -text
+*.sh text eol=lf

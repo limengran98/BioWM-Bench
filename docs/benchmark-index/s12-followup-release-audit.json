@@ -1,0 +1,109 @@
+{
+  "source": "S12",
+  "followup_release": "https://github.com/Mathiasheltberg/GeneticResonanceInp53_CellSystems/tree/afbe877b16527e4a976e418c3fa98e4c610bcb9b/DataToUpload",
+  "original_paper": "https://doi.org/10.1016/j.cels.2024.09.001",
+  "followup_paper": "https://doi.org/10.1016/j.cels.2025.101514",
+  "original_software": "https://zenodo.org/records/13338246",
+  "tables": {
+    "Figure2/Nutlin_1uM.txt": {
+      "git_blob_sha1": "9856ebfa448466a7fde596a65317d663b44d2560",
+      "sha256": "c8ceca272ce122a72ca4bb79988b3f5d4c6629bbfe4ee36470389ca93719d804",
+      "bytes": 631471,
+      "trajectory_rows": 222,
+      "sample_columns": 169,
+      "finite_measurements": 37518,
+      "nonfinite_measurements": 0,
+      "rows_by_finite_measurement_count": {
+        "169": 222
+      },
+      "duplicate_rows_within_table": 0
+    },
+    "Figure3/2_5h_AllCells.txt": {
+      "git_blob_sha1": "c9fbf4fd4b67005058fa5e63784fa20eb492cca8",
+      "sha256": "69b08214a8a8ad98d0e0b03e431234274a008a0d188b6dbbcade05f695ff3815",
+      "bytes": 609727,
+      "trajectory_rows": 127,
+      "sample_columns": 300,
+      "finite_measurements": 38100,
+      "nonfinite_measurements": 0,
+      "rows_by_finite_measurement_count": {
+        "300": 127
+      },
+      "duplicate_rows_within_table": 0
+    },
+    "Figure3/4h_AllCells.txt": {
+      "git_blob_sha1": "6d91dc31450c37832b7a581a7353ad12d116f570",
+      "sha256": "b183430a2670c1ab08e68dfb7b18855a2eeb07aae8089ee7591381e08090844f",
+      "bytes": 283259,
+      "trajectory_rows": 59,
+      "sample_columns": 300,
+      "finite_measurements": 17700,
+      "nonfinite_measurements": 0,
+      "rows_by_finite_measurement_count": {
+        "300": 59
+      },
+      "duplicate_rows_within_table": 0
+    },
+    "Figure3/5_5h_AllCells.txt": {
+      "git_blob_sha1": "d19fa7c77be7da0c1584aaf6e50968d8467e8aad",
+      "sha256": "3bb05a1f08157adca20b3ccfb2990879bb5029d3f839cb437241b4d1aa842d75",
+      "bytes": 556916,
+      "trajectory_rows": 116,
+      "sample_columns": 300,
+      "finite_measurements": 34800,
+      "nonfinite_measurements": 0,
+      "rows_by_finite_measurement_count": {
+        "300": 116
+      },
+      "duplicate_rows_within_table": 0
+    },
+    "Figure3/7h_AllCells.txt": {
+      "git_blob_sha1": "760d60d313693f6a9f9d491a914ee32c34c06a1d",
+      "sha256": "269730fd878f971b1644816d56b15949c66fb93a9b74c29cea641aefb1c61b08",
+      "bytes": 1637780,
+      "trajectory_rows": 340,
+      "sample_columns": 301,
+      "finite_measurements": 102276,
+      "nonfinite_measurements": 64,
+      "rows_by_finite_measurement_count": {
+        "299": 32,
+        "301": 308
+      },
+      "duplicate_rows_within_table": 0
+    },
+    "Figure3/11h_AllCells.txt": {
+      "git_blob_sha1": "1bb14165fbadd55b4de2cb1d425322b3c5026b5c",
+      "sha256": "2542f464f8adef53168e3fa66433ae73e0dbb61f77e917c02b961eb6fc015e30",
+      "bytes": 907389,
+      "trajectory_rows": 189,
+      "sample_columns": 300,
+      "finite_measurements": 56700,
+      "nonfinite_measurements": 0,
+      "rows_by_finite_measurement_count": {
+        "300": 189
+      },
+      "duplicate_rows_within_table": 0
+    }
+  },
+  "published_readers": {
+    "Figure2/MakeFinalFigure_SingleTraces.ipynb": {
+      "git_blob_sha1": "ce16abac60fb92d1139fb0f51ce4541c565ac356",
+      "referenced_tables": [
+        "Figure2/Nutlin_1uM.txt"
+      ]
+    },
+    "Figure3/Figure3_ToTun.ipynb": {
+      "git_blob_sha1": "73c49c7c0689e2903e302af1a93942a3269c8f0e",
+      "referenced_tables": [
+        "Figure3/2_5h_AllCells.txt",
+        "Figure3/4h_AllCells.txt",
+        "Figure3/5_5h_AllCells.txt",
+        "Figure3/7h_AllCells.txt",
+        "Figure3/11h_AllCells.txt"
+      ]
+    }
+  },
+  "trajectory_rows": 1053,
+  "finite_measurements": 287094,
+  "original_matrix_eligibility": "The follow-up paper identifies the released measurements as its separate study at basal steady state. The matrices provide no per-row acquisition identifiers. The original experiment needs its measured trajectories, condition and clock mapping, and independent acquisition membership."
+}

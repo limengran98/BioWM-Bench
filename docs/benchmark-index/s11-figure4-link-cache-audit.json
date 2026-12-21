@@ -1,0 +1,28 @@
+{
+  "archive_sha256": "10c1e8232bb64c86ffe0bf5658e37b6d6887505b2dac0c3cb52677e2276803da",
+  "article": "https://link.springer.com/article/10.15252/msb.20156458",
+  "cached_link_part": "xl/externalLinks/externalLink1.xml",
+  "external_cache_sha256": "143627c47e77cf1084bc44f0f0e63d487e71eee20d6dcf1728437d611a61961d",
+  "figure4_publisher_archive": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156458/MediaObjects/44320_2015_BFMSB156458_MOESM10_ESM.zip",
+  "linked_workbook_filename": "Figure source data 5_multi pulse stimulation_for Figure 4 D-G.xlsx",
+  "nonempty_cached_sheets": [
+    {
+      "cached_cells": 5331,
+      "different_or_missing_published_cells": [],
+      "distinct_header_labels": 30,
+      "header_labels": 30,
+      "numeric_cells": 5301,
+      "numeric_time_cells": 171,
+      "same_value_same_coordinate": 5331,
+      "sheet_index_in_link": 6
+    }
+  ],
+  "published_worksheet_states": {
+    "visible": 22
+  },
+  "source": "S11",
+  "task": "A1",
+  "workbook_member": "SourceData_Figure_4/Source Data for Figure 4.xlsx",
+  "workbook_sha256": "47364e98680d6f32b51f7026cddeeab9c1695463c3ae309f1f5b47952a881e7d",
+  "worksheet_names_in_link": 16
+}

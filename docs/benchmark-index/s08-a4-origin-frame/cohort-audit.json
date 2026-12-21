@@ -1,0 +1,127 @@
+{
+  "checked_utc": "2026-12-04T18:36:58+00:00",
+  "source": "S08",
+  "task": "A4",
+  "variant": "nuclear_fluorescence_preorigin_reveal",
+  "status": "independent_prospective_cohort_counts_verified",
+  "a1_run_spec_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+  "tracking_member_zip_crc32": {
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_03C_1-tracks_small.csv.gz": "eeb25b33",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_03C_2-tracks_small.csv.gz": "9a736bf9",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_0C_1-tracks_small.csv.gz": "4e167b9b",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_0C_2-tracks_small.csv.gz": "db28c7e6",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_1C_1-tracks_small.csv.gz": "7590118b",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_1C_2-tracks_small.csv.gz": "4fd94d07",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_3C_1-tracks_small.csv.gz": "be9bfb07",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_3C_2-tracks_small.csv.gz": "0e1ef53f",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C03_1-tracks_small.csv.gz": "ff0e45b4",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C03_2-tracks_small.csv.gz": "c4df80a3",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C0_1-tracks_small.csv.gz": "d9aee5a6",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C0_2-tracks_small.csv.gz": "93474abc",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C1_1-tracks_small.csv.gz": "d0f29f4a",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C1_2-tracks_small.csv.gz": "e15b51fa",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C3_1-tracks_small.csv.gz": "70f248e7",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C3_2-tracks_small.csv.gz": "36e09ebf",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_B2B_1-tracks_small.csv.gz": "c76d7db8",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_B2B_2-tracks_small.csv.gz": "d925959d",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_CSA_1-tracks_small.csv.gz": "8865344a",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_CSA_2-tracks_small.csv.gz": "f3500ddc",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_criz_1-tracks_small.csv.gz": "38222155",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_criz_2-tracks_small.csv.gz": "e89bc373",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_trem_1-tracks_small.csv.gz": "836de048",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_trem_2-tracks_small.csv.gz": "1bd203c6",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_1-tracks_small.csv.gz": "45bf3768",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_2-tracks_small.csv.gz": "953a9d48",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_1-tracks_small.csv.gz": "7d5532bd",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_2-tracks_small.csv.gz": "1513b42e",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_1-tracks_small.csv.gz": "4aa2a005",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_2-tracks_small.csv.gz": "cfd1d4aa",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_1-tracks_small.csv.gz": "032e4aab",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_2-tracks_small.csv.gz": "e8c7c434",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_1-tracks_small.csv.gz": "b5592648",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_2-tracks_small.csv.gz": "1680f0e2",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_1-tracks_small.csv.gz": "99e79843",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_2-tracks_small.csv.gz": "c10d2890",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": "35a8a377",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": "9dbfb337",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_1-tracks_small.csv.gz": "c51b557a",
+    "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_2-tracks_small.csv.gz": "819ef718",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_1-tracks_small.csv.gz": "e1302bf9",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_2-tracks_small.csv.gz": "6ca4d804",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": "ca182066",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": "8c2bc2dd",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_1-tracks_small.csv.gz": "5bb5984e",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_2-tracks_small.csv.gz": "3c2d5cbe",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_1-tracks_small.csv.gz": "00634c36",
+    "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_2-tracks_small.csv.gz": "199ca749"
+  },
+  "eligibility": "One or more finite observations within the seven frames before the scheduled forecast origin. Current origin observation and future truth do not determine eligibility.",
+  "method": "Union forecast origins projected from finite prior frames on the existing 4-frame grid, then independently join origin and four subsequent frames by track identity within each well.",
+  "groups": {
+    "2024-07-30-STE1": {
+      "candidate_windows": 7667500,
+      "revealed_windows": 3847545,
+      "scored_windows": 3548185,
+      "scored_cells": 526734,
+      "observed_update_windows": 3548185
+    },
+    "2024-08-08-STE1": {
+      "candidate_windows": 10171537,
+      "revealed_windows": 4587213,
+      "scored_windows": 4133395,
+      "scored_cells": 840230,
+      "observed_update_windows": 4133395
+    },
+    "2024-10-22-BEAS2B": {
+      "candidate_windows": 1365905,
+      "revealed_windows": 969094,
+      "scored_windows": 943250,
+      "scored_cells": 49657,
+      "observed_update_windows": 943250
+    },
+    "2024-11-27-BEAS2B": {
+      "candidate_windows": 1947275,
+      "revealed_windows": 1597037,
+      "scored_windows": 1569296,
+      "scored_cells": 62215,
+      "observed_update_windows": 1569296
+    },
+    "2024-12-23-BEAS2B": {
+      "candidate_windows": 972732,
+      "revealed_windows": 839276,
+      "scored_windows": 829415,
+      "scored_cells": 23316,
+      "observed_update_windows": 829415
+    },
+    "2025-02-04-BEAS2B": {
+      "candidate_windows": 1166578,
+      "revealed_windows": 994128,
+      "scored_windows": 981507,
+      "scored_cells": 29157,
+      "observed_update_windows": 981507
+    }
+  },
+  "totals": {
+    "candidate_windows": 23291527,
+    "revealed_windows": 12834293,
+    "scored_windows": 12005048,
+    "scored_cells": 1531309,
+    "observed_update_windows": 12005048
+  },
+  "verified_candidate_fold_receipts": {
+    "B01": [
+      "B01/primary/fold-1.json",
+      "B01/primary/fold-2.json",
+      "B01/replay/fold-1.json",
+      "B01/replay/fold-2.json"
+    ],
+    "B02": [
+      "B02/primary/fold-1.json"
+    ],
+    "B03": [],
+    "B04": [],
+    "B05": [],
+    "B06": [],
+    "B08": []
+  }
+}

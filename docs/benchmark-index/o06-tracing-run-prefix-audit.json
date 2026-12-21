@@ -1,0 +1,171 @@
+{
+  "audit_script_sha256": "9b3e18affba4a5aff6ecec42a2b79171af464a565ed7abc846e42130bbcc755d",
+  "checked_utc": "2026-12-05T08:49:31.928027+00:00",
+  "counts_by_run": {
+    "SRR18735447": {
+      "complete_reads_sampled": 43593,
+      "compressed_prefix_sha256": "19691009eddd30067e721523bd91d814a525afdb65de2e9b57ce4bc1284de856",
+      "distinct_published_cells_observed": 3254,
+      "range_bytes": [
+        0,
+        2097151
+      ],
+      "read_1_url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR187/047/SRR18735447/SRR18735447_1.fastq.gz",
+      "read_length_counts": {
+        "150": 43593
+      },
+      "reads_matching_published_cells": 35289,
+      "whole_archive_bytes": 4813627235
+    },
+    "SRR18735448": {
+      "complete_reads_sampled": 22502,
+      "compressed_prefix_sha256": "1a1a42b9346121a9bcdece0128223812295af8665f7ee1bfd2f3d1ce157cee9c",
+      "distinct_published_cells_observed": 3066,
+      "range_bytes": [
+        0,
+        2097151
+      ],
+      "read_1_url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR187/048/SRR18735448/SRR18735448_1.fastq.gz",
+      "read_length_counts": {
+        "150": 22502
+      },
+      "reads_matching_published_cells": 16036,
+      "whole_archive_bytes": 9495377386
+    },
+    "SRR18735449": {
+      "complete_reads_sampled": 22422,
+      "compressed_prefix_sha256": "3c55efc3fa90e03a6ab38d073f6645c4c4ec6a4a6322ea46839984f29764baca",
+      "distinct_published_cells_observed": 3063,
+      "range_bytes": [
+        0,
+        2097151
+      ],
+      "read_1_url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR187/049/SRR18735449/SRR18735449_1.fastq.gz",
+      "read_length_counts": {
+        "150": 22422
+      },
+      "reads_matching_published_cells": 15678,
+      "whole_archive_bytes": 9929543840
+    },
+    "SRR18735450": {
+      "complete_reads_sampled": 22383,
+      "compressed_prefix_sha256": "bb867d9e2db4525a21afb35aa6e52d49507d0884b2ef59daf5828b08eb468e44",
+      "distinct_published_cells_observed": 3051,
+      "range_bytes": [
+        0,
+        2097151
+      ],
+      "read_1_url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR187/050/SRR18735450/SRR18735450_1.fastq.gz",
+      "read_length_counts": {
+        "150": 22383
+      },
+      "reads_matching_published_cells": 15941,
+      "whole_archive_bytes": 9308881042
+    }
+  },
+  "decision": "The four Tracing RNA runs have shared observed cell identities and cannot be assigned as independent cellular holdout groups by SRA run. The physical array or donor crosswalk for the published two-window cells remains unresolved.",
+  "ena_fastq_inventory_sha256": "b0b1351866a083f16bf04d8dfb5d4d2199389e43466ea684fe1fad2f1a4d9820",
+  "ena_fastq_inventory_url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRX14835578&result=read_run&fields=run_accession%2Cexperiment_accession%2Csample_accession%2Clibrary_layout%2Cread_count%2Cfastq_ftp%2Cfastq_bytes%2Csubmitted_ftp&format=tsv&download=false",
+  "geo_sha256": "84d9494cc8bc452e0ec84f230546c8c71a90f6d7939da70a3377b493174bb1a0",
+  "geo_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200690",
+  "metadata_crosscheck": {
+    "biosample_accessions": {
+      "SAMN27548465": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042329",
+        "sra_sample": "SRS12590808"
+      },
+      "SAMN27548466": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042328",
+        "sra_sample": "SRS12590807"
+      },
+      "SAMN27548467": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042327",
+        "sra_sample": "SRS12590806"
+      },
+      "SAMN27548468": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042326",
+        "sra_sample": "SRS12590804"
+      },
+      "SAMN27548469": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042325",
+        "sra_sample": "SRS12590805"
+      },
+      "SAMN27548470": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042324",
+        "sra_sample": "SRS12590803"
+      },
+      "SAMN27548471": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042323",
+        "sra_sample": "SRS12590802"
+      },
+      "SAMN27548472": {
+        "attribute_names": [
+          "cell type",
+          "source_name",
+          "tissue"
+        ],
+        "geo_library": "GSM6042322",
+        "sra_sample": "SRS12590801"
+      }
+    },
+    "cross_archive_run_records_in_agreement": 14,
+    "ena_run_inventory_sha256": "bf45c606ccf7d37bef4b4d6f561b39afcf66afc38112bdf463cf3d0c777b02dc",
+    "ncbi_biosample_xml_sha256": "8efd20cc3aedde1c8c64261bfa54de907094b25e64f26488c97990c58f9da125",
+    "ncbi_runinfo_sha256": "9caa4acb2693474083e099a74eddf910a5817a5058bd28c53d8c8a37eab060a0"
+  },
+  "ncbi_biosample_source": "https://www.ncbi.nlm.nih.gov/biosample/SAMN27548468",
+  "published_rna_cell_count": 3305,
+  "published_two_window_cell_count": 2965,
+  "published_two_window_labels_sha256": "22454fcb327fb61bc8684c2492a57a992722316103961b5a6d39f69834d7ff54",
+  "publisher_two_window_source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM8_ESM.xlsx",
+  "repeat_prefix_hashes_and_run_counts_identical": true,
+  "samn": "SAMN27548468",
+  "scope": "This audit samples an initial bounded range of each read 1 archive and reports aggregate matches to published cell identifiers. Counts are lower bounds for the four complete archives. Barcode strings and reads are not retained.",
+  "shared_cell_counts_by_run_pair": {
+    "SRR18735447__SRR18735448": 3036,
+    "SRR18735447__SRR18735449": 3029,
+    "SRR18735447__SRR18735450": 3020,
+    "SRR18735448__SRR18735449": 2883,
+    "SRR18735448__SRR18735450": 2876,
+    "SRR18735449__SRR18735450": 2858
+  },
+  "shared_published_cells_in_all_four_run_prefixes": 2705,
+  "shared_published_two_window_cells_in_all_four_run_prefixes": 2459,
+  "source": "O06",
+  "srx": "SRX14835578"
+}

@@ -1,0 +1,115 @@
+id,scope,source,model,task,regime,budget,folds,metric,evidence
+F237,original,O09,B11,selection,plate,16 of 32,14,energy distance,reports/reconstruction/paired_statistics.tsv
+F238,original,O09,B13,selection,plate,16 of 32,14,energy distance,reports/reconstruction/paired_statistics.tsv
+R001,expanded,S05,B01,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R002,expanded,S06,B01,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R003,expanded,S07,B01,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R004,expanded,S05,B02,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R005,expanded,S06,B02,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R006,expanded,S07,B02,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R007,expanded,S05,B03,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R008,expanded,S06,B03,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R009,expanded,S07,B03,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R010,expanded,S05,B04,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R011,expanded,S06,B04,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R012,expanded,S07,B04,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R013,expanded,S05,B05,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R014,expanded,S06,B05,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R015,expanded,S07,B05,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R016,expanded,S05,B06,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R017,expanded,S06,B06,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R018,expanded,S07,B06,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R019,expanded,S05,B07,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R020,expanded,S06,B07,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R021,expanded,S07,B07,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R022,expanded,S05,B08,selection,multi,half,2,nMAE,reports/decision_expanded/summary.csv
+R023,expanded,S06,B08,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R024,expanded,S07,B08,selection,multi,half,4,nMAE,reports/decision_expanded/summary.csv
+R025,expanded,S05,B01,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R026,expanded,S06,B01,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R027,expanded,S07,B01,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R028,expanded,S05,B02,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R029,expanded,S06,B02,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R030,expanded,S07,B02,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R031,expanded,S05,B03,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R032,expanded,S06,B03,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R033,expanded,S07,B03,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R034,expanded,S05,B04,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R035,expanded,S06,B04,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R036,expanded,S07,B04,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R037,expanded,S05,B05,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R038,expanded,S06,B05,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R039,expanded,S07,B05,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R040,expanded,S05,B06,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R041,expanded,S06,B06,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R042,expanded,S07,B06,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R043,expanded,S05,B07,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R044,expanded,S06,B07,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R045,expanded,S07,B07,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R046,expanded,S05,B08,selection,multi,one,2,nMAE,reports/decision_expanded/summary.csv
+R047,expanded,S06,B08,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R048,expanded,S07,B08,selection,multi,one,4,nMAE,reports/decision_expanded/summary.csv
+R049,expanded,S05,B01,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R050,expanded,S06,B01,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R051,expanded,S07,B01,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R052,expanded,S05,B02,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R053,expanded,S06,B02,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R054,expanded,S07,B02,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R055,expanded,S05,B03,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R056,expanded,S06,B03,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R057,expanded,S07,B03,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R058,expanded,S05,B04,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R059,expanded,S06,B04,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R060,expanded,S07,B04,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R061,expanded,S05,B05,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R062,expanded,S06,B05,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R063,expanded,S07,B05,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R064,expanded,S05,B06,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R065,expanded,S06,B06,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R066,expanded,S07,B06,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R067,expanded,S05,B07,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R068,expanded,S06,B07,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R069,expanded,S07,B07,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R070,expanded,S05,B08,selection,single,half,2,nMAE,reports/decision_expanded/summary.csv
+R071,expanded,S06,B08,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R072,expanded,S07,B08,selection,single,half,4,nMAE,reports/decision_expanded/summary.csv
+R073,expanded,S05,B01,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R074,expanded,S06,B01,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R075,expanded,S07,B01,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R076,expanded,S05,B02,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R077,expanded,S06,B02,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R078,expanded,S07,B02,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R079,expanded,S05,B03,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R080,expanded,S06,B03,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R081,expanded,S07,B03,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R082,expanded,S05,B04,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R083,expanded,S06,B04,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R084,expanded,S07,B04,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R085,expanded,S05,B05,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R086,expanded,S06,B05,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R087,expanded,S07,B05,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R088,expanded,S05,B06,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R089,expanded,S06,B06,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R090,expanded,S07,B06,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R091,expanded,S05,B07,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R092,expanded,S06,B07,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R093,expanded,S07,B07,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R094,expanded,S05,B08,selection,single,one,2,nMAE,reports/decision_expanded/summary.csv
+R095,expanded,S06,B08,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+R096,expanded,S07,B08,selection,single,one,4,nMAE,reports/decision_expanded/summary.csv
+H001,timing,S02,B01,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H002,timing,S02,B02,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H003,timing,S02,B03,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H004,timing,S02,B04,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H005,timing,S02,B05,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H006,timing,S02,B06,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H007,timing,S02,B07,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H008,timing,S02,B08,timing,timing,one image per field,5,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H009,timing,M03,B01,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H010,timing,M03,B02,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H011,timing,M03,B03,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H012,timing,M03,B04,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H013,timing,M03,B05,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H014,timing,M03,B06,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H015,timing,M03,B07,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv
+H016,timing,M03,B08,timing,timing,one frame per colony and channel,3,peak capture fraction,reports/decision_expanded/timing_settings.csv

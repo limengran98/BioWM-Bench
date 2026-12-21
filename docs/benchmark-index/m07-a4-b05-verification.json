@@ -1,0 +1,176 @@
+{
+  "a1_replay_checkpoint_sha256": {
+    "1": "ee32de3960a2a76f97940e1c5236078673f45f45eb5636a6e0f2d947a8c8e7f8",
+    "2": "4d35598fada0aaee519cf503b9b9f9cecd8247e71eb5ee87ed30b5a2c18e1278",
+    "3": "e8d5924041717d61cc9ab411334f25a65d8fad37b5c3aaebc9eca224de9fff83",
+    "4": "d8d1839a6f143116dc6fdf109290c52407f8eddd94058eeec284cc07c4fa428a",
+    "5": "debe5f80eaee9d84b7ca30a458d9737debeb7a1a26cc307196c3f54aa75805ca",
+    "6": "f3c26fff07a465fa22acc11c468f754e57ecef8cc8bb45e074ffd55e0012706e",
+    "7": "57f57eefc30a22a93ad2bedc66dd7083954067632f32d2a078605f3585203d38"
+  },
+  "fold_macro": {
+    "fold_sample_sd": 0.006389019966521317,
+    "folds_improved": 7,
+    "frozen": 0.1020510478420679,
+    "update_gain": 0.03786722693332444,
+    "updated": 0.06418382090874346,
+    "wins_vs_matched_persistence": {
+      "frozen": 3,
+      "updated": 7
+    }
+  },
+  "folds": {
+    "1": {
+      "acquisition": "2022-04-13",
+      "fold": 1,
+      "scored_cells": 3456,
+      "scored_windows": 152064,
+      "scores": {
+        "B05": {
+          "frozen": 0.08782896499512961,
+          "update_gain": 0.03201441879191561,
+          "updated": 0.055814546203214
+        },
+        "persistence": {
+          "frozen": 0.09768131174887566,
+          "update_gain": 0.02196973335621448,
+          "updated": 0.07571157839266118
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "2": {
+      "acquisition": "2022-04-15",
+      "fold": 2,
+      "scored_cells": 4133,
+      "scored_windows": 285177,
+      "scores": {
+        "B05": {
+          "frozen": 0.09808761858215424,
+          "update_gain": 0.03521788632241775,
+          "updated": 0.0628697322597365
+        },
+        "persistence": {
+          "frozen": 0.09161087246166769,
+          "update_gain": 0.018792033106764833,
+          "updated": 0.07281883935490285
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "3": {
+      "acquisition": "2022-04-19",
+      "fold": 3,
+      "scored_cells": 4141,
+      "scored_windows": 211191,
+      "scores": {
+        "B05": {
+          "frozen": 0.12461765310571508,
+          "update_gain": 0.04261281537270964,
+          "updated": 0.08200483773300545
+        },
+        "persistence": {
+          "frozen": 0.11486753419096259,
+          "update_gain": 0.022076392306341425,
+          "updated": 0.09279114188462116
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "4": {
+      "acquisition": "2022-04-21",
+      "fold": 4,
+      "scored_cells": 5527,
+      "scored_windows": 303985,
+      "scores": {
+        "B05": {
+          "frozen": 0.10092328461389456,
+          "update_gain": 0.03539747885280732,
+          "updated": 0.06552580576108724
+        },
+        "persistence": {
+          "frozen": 0.1142402097312908,
+          "update_gain": 0.02637881104810745,
+          "updated": 0.08786139868318335
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "5": {
+      "acquisition": "2022-04-22",
+      "fold": 5,
+      "scored_cells": 4158,
+      "scored_windows": 232848,
+      "scores": {
+        "B05": {
+          "frozen": 0.08991162510871317,
+          "update_gain": 0.04039596251325802,
+          "updated": 0.04951566259545515
+        },
+        "persistence": {
+          "frozen": 0.08199864102147036,
+          "update_gain": 0.018852357984726842,
+          "updated": 0.06314628303674352
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "6": {
+      "acquisition": "2022-04-23",
+      "fold": 6,
+      "scored_cells": 4151,
+      "scored_windows": 240758,
+      "scores": {
+        "B05": {
+          "frozen": 0.0951477690062872,
+          "update_gain": 0.030721784724551796,
+          "updated": 0.0644259842817354
+        },
+        "persistence": {
+          "frozen": 0.10089626059013615,
+          "update_gain": 0.023327491848243134,
+          "updated": 0.07756876874189302
+        }
+      },
+      "windows_without_truth": 0
+    },
+    "7": {
+      "acquisition": "2022-04-24",
+      "fold": 7,
+      "scored_cells": 4143,
+      "scored_windows": 194721,
+      "scores": {
+        "B05": {
+          "frozen": 0.11784041948258141,
+          "update_gain": 0.04871024195561097,
+          "updated": 0.06913017752697044
+        },
+        "persistence": {
+          "frozen": 0.11683562425631625,
+          "update_gain": 0.02627428297908846,
+          "updated": 0.09056134127722779
+        }
+      },
+      "windows_without_truth": 0
+    }
+  },
+  "matched_fold_sha256": {
+    "1": "a52901c21741e6db4cf6005027859fc2d0ec484685e12196ec9b4980e75fe041",
+    "2": "49e355b992e32727d4734e2c8cd1aae41b37cf75f527a911aeaccbfc0f382dfc",
+    "3": "9cb3ffce89b8d99a33331595b9d04eeb6fcea8007803d5d8ee662c3f8947f3ba",
+    "4": "f14b43e416c9cf288bc5014bf41fa849f2ef7d9e54638e2d08fe3a270425ca3b",
+    "5": "5b9791557120c92aa94270b1af64e09d41e28a4e96f0c5f85d2c9f655136515a",
+    "6": "9486fe74bf65bb96c99a1cdd936b1076ecd17e13c938f4e89bd04b8b222301a4",
+    "7": "30226a3c701ea0ffcee97f5f509e9a1e1abbca10d75fd4eb67b8d766f3dfb774"
+  },
+  "method": "B05",
+  "original_a4_receipt_sha256": "f263bc358507e503244cb433c59a9bd3148006aeafdb9c4128af48fb3b3b238e",
+  "reveal_minutes": 5.0,
+  "run_spec_sha256": "659036decc4f47b5880d1dc0c845c3606a41f5b6038b0b3a011183fe34291925",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "scored_windows": 1620744,
+  "source": "M07",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "fluorescence_origin_frame_reveal"
+}

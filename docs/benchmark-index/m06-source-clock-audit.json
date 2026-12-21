@@ -1,0 +1,106 @@
+{
+  "affected_cells": {
+    "B01": "source_audit_pending",
+    "B02": "source_audit_pending",
+    "B03": "source_audit_pending",
+    "B04": "source_audit_pending",
+    "B05": "source_audit_pending",
+    "B06": "source_audit_pending",
+    "B07": "source_audit_pending",
+    "B08": "source_audit_pending"
+  },
+  "affected_index_commit": "9032781895fcce5167ccf2877d3dd5f8b57ef92a",
+  "analysis_r_sha256": "88b6c950e0dd1f6cfca7289116975eefe88f798099cec8238fd7c63b8eddf1eb",
+  "archive": "https://doi.org/10.5281/zenodo.10471016",
+  "archive_sha256": "8044009c9ab5e96c6bdd9331931595610fe4f213dfeede438a7b359e0ae4c364",
+  "calibration": {
+    "file": "Data.Figure.1.Supplement.1.txt",
+    "position_counts": {
+      "Border": 410,
+      "Channel": 410
+    },
+    "rows": 820,
+    "sha256": "9379c9f3b4562890178af654e3998bb01043d9078cf5bcc2072ef4b0a25f11af",
+    "source_caption_confirms_dye": true
+  },
+  "checked_utc": "2026-12-05T01:02:58+00:00",
+  "figure_tables": {
+    "Data.Figure.6.Supplement.1a.txt": {
+      "experiment_row_counts": {
+        "73": 595
+      },
+      "rows": 595,
+      "sha256": "ad0941ab2c9dab73697f3438fba45e75b210636a580e4a1a45f74b95e8d6f7a0",
+      "valve_status_counts": {}
+    },
+    "Data.Figure.6.Supplement.1b.txt": {
+      "experiment_row_counts": {
+        "74": 1190
+      },
+      "rows": 1190,
+      "sha256": "20e30f24069383fbe3e474bf94e085aca6750e0b1282980980f2cf4c90cbd2ca",
+      "valve_status_counts": {
+        "OFF": 790,
+        "ON": 400
+      }
+    },
+    "Data.Figure.6c.txt": {
+      "experiment_row_counts": {
+        "73": 357
+      },
+      "rows": 357,
+      "sha256": "d23b5ec868cc79023bf43e50696443b93c26b1bcaf4c2696178e649646ebe5eb",
+      "valve_status_counts": {}
+    },
+    "Data.Figure.6d.txt": {
+      "experiment_row_counts": {
+        "73": 357
+      },
+      "rows": 357,
+      "sha256": "2d1d502d68c39f865a8fb5c43432b358dbaeff888608a888f51f20a3b9bc0f3e",
+      "valve_status_counts": {}
+    },
+    "Data.Figure.7b.txt": {
+      "experiment_row_counts": {
+        "87": 2856
+      },
+      "rows": 2856,
+      "sha256": "8ab238e6d0b1b51779e8fc30d064a274ec735fb34d8658c187a8e610fe4e40ed",
+      "valve_status_counts": {
+        "OFF": 1515,
+        "ON": 1341
+      }
+    },
+    "Data.Figure.7c.txt": {
+      "experiment_row_counts": {
+        "84": 2380
+      },
+      "rows": 2380,
+      "sha256": "b8c1e31ac6ad82f8b419ef426f00d92714b66c2b3056ea98b9078b5b49652728",
+      "valve_status_counts": {
+        "OFF": 1338,
+        "ON": 1042
+      }
+    }
+  },
+  "impacted_published_rows_identifiable_without_raw_valve_log": false,
+  "matched_nominal_clock_rows": 7735,
+  "nearest_absolute_time_matches_in_analysis_r": [
+    4531,
+    5441
+  ],
+  "nearest_match_may_choose_future_log_entry": true,
+  "nominal_clock_formula": "Time = 360 * (Frame - 1) + 9 * (Position - 1), seconds.",
+  "publication": "https://doi.org/10.7554/eLife.88750.3",
+  "relative_time_offset_by_experiment_seconds": {
+    "73": -3689,
+    "74": -3820,
+    "84": -3601,
+    "87": -3687
+  },
+  "scope": "Confirmed field-level nominal times and the matching code. Prospective observed inputs require measured frame and valve logs and the original temporally indexed cell tracks.",
+  "source": "M06",
+  "status": "waiting_for_cell_tracks_and_observed_timing",
+  "unique_experiment_position_frames": 7259,
+  "valve_status_labeled_rows": 6426
+}

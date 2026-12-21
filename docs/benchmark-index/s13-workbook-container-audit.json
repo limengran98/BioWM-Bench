@@ -1,0 +1,124 @@
+{
+  "article": "https://elifesciences.org/articles/88189",
+  "audit_script_sha256": "a7daf7730bf23c3774a1e35b433397b8c5a2387c00970dcbaa3e52e854b2a5a4",
+  "checked_utc": "2026-12-05T05:19:02.194775+00:00",
+  "decision": "Workbook attachments and published external caches did not supply a per-movie ROI-to-animal map or measured solution transition timestamps. Eight original cells retain source audit status.",
+  "dryad_doi": "https://doi.org/10.5061/dryad.j0zpc86jc",
+  "excel_lock_files_excluded": [
+    "raw_data/Perifusion_data/~$Founder_ins_elisa_results_12.7.21done_1.7.22.xlsx",
+    "Supplemental_data/correlations/~$Proteins_to_calcium.xlsx"
+  ],
+  "nis_comment_parts": 0,
+  "nis_drawing_containers": 268,
+  "nis_drawing_text_nodes": 0,
+  "nis_drawings_with_chart_anchors": 2,
+  "nis_embedded_objects_or_tables": 0,
+  "nis_hidden_sheets": 0,
+  "nis_sheet_names_and_counts": {
+    "Excel_fura_ratio": 72,
+    "Excel_fura_ratio_1": 1,
+    "Excel_fura_ratio_2": 1,
+    "Excel_fura_ratio_M1": 1,
+    "Excel_fura_ratio_M2": 1,
+    "Excel_fura_ratio_bkgrd_subtr": 1,
+    "Excel_fura_ratio_combined": 3,
+    "Fura_Bound": 3,
+    "Fura_Free": 3,
+    "Fura_bound": 69,
+    "Fura_bound_1": 2,
+    "Fura_bound_2": 2,
+    "Fura_bound_M1": 1,
+    "Fura_bound_M2": 1,
+    "Fura_bound_bkgrd_subtr": 1,
+    "Fura_free": 68,
+    "Fura_free_1": 2,
+    "Fura_free_2": 2,
+    "Fura_free_M1": 1,
+    "Fura_free_M2": 1,
+    "Fura_free_bkgrd_subtr": 1,
+    "Fura_ratio": 1,
+    "NADH_M1": 1,
+    "NADH_M2": 1,
+    "NIS_fura_ratio": 69,
+    "NIS_fura_ratio_1": 2,
+    "NIS_fura_ratio_2": 2,
+    "NIS_fura_ratio_M1": 1,
+    "NIS_fura_ratio_M2": 1
+  },
+  "nis_workbooks": 75,
+  "nis_workbooks_with_named_dir_sheet": 0,
+  "published_movie_index": {
+    "bytes": 16930,
+    "dataset_page": "https://datadryad.org/dataset/doi:10.5061/dryad.j0zpc86jc",
+    "dataset_page_sha256": "8e208dd4791b810783e9af382bf203308a596967993cd98e3a95a9063dd31ba4",
+    "direct_get_status": 403,
+    "download_url": "https://datadryad.org/downloads/file_stream/2613574",
+    "listing_file_id": 2613574,
+    "public_preview_offered_in_listing": false
+  },
+  "raw_book_count": 86,
+  "raw_external_link_parts": 0,
+  "raw_zip_sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+  "repeat_byte_identical": true,
+  "source": "S13",
+  "supplemental_book_count": 14,
+  "supplemental_doi": "https://doi.org/10.5281/zenodo.7776230",
+  "supplemental_external_link_parts": 7,
+  "supplemental_unique_nonempty_caches": [
+    {
+      "cache_sha256": "bd1dedbe9606d72e7d2a6087455dbe1237e552211df435341eea6719bc236b96",
+      "cell_types": {
+        "n": 255762
+      },
+      "cells": 255762,
+      "link": "xl/externalLinks/externalLink1.xml",
+      "sheet": "Islet_prot._raw_data_byan",
+      "workbooks": [
+        "Supplemental_data/initial_processing/Islet_proteomic_data_noNZOM.xlsx"
+      ]
+    },
+    {
+      "cache_sha256": "640f2dbe093a17a5039dafa6a26569706d51bab587542c74f0f2fd6f9d90e9be",
+      "cell_types": {
+        "n": 81,
+        "str": 223
+      },
+      "cells": 304,
+      "link": "xl/externalLinks/externalLink1.xml",
+      "sheet": "clinical phenotypes",
+      "workbooks": [
+        "Supplemental_data/initial_processing/clinical_exvivo_traits_noNZOm_mitoketal.xlsx",
+        "Supplemental_data/initial_processing/clinical_traits_all_mitok_etal.xlsx"
+      ]
+    },
+    {
+      "cache_sha256": "23d30bac27ce1ba36c2a96695dea1f5f623685a1941db92500dae6877df4bff4",
+      "cell_types": {
+        "n": 8,
+        "str": 12149
+      },
+      "cells": 12157,
+      "link": "xl/externalLinks/externalLink1.xml",
+      "sheet": "list",
+      "workbooks": [
+        "Supplemental_data/correlations/Proteins_to_calcium.xlsx",
+        "Supplemental_data/correlations/Proteins_to_clinical_exvivo.xlsx"
+      ]
+    },
+    {
+      "cache_sha256": "b435f1c6d240abe3a9aa93b6e2d061182fc238ef73f59a5c63b6ab184ba3c538",
+      "cell_types": {
+        "str": 8024
+      },
+      "cells": 8024,
+      "link": "xl/externalLinks/externalLink2.xml",
+      "sheet": "mart_export_protein_ENSEMBLIDs",
+      "workbooks": [
+        "Supplemental_data/correlations/Proteins_to_calcium.xlsx",
+        "Supplemental_data/correlations/Proteins_to_clinical_exvivo.xlsx"
+      ]
+    }
+  ],
+  "supplemental_workbooks_with_external_links": 5,
+  "supplemental_zip_sha256": "52fe67802defd1a00f4644b0d292fa2606bc9e63eeb751e9c000fb5fddf670f8"
+}

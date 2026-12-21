@@ -1,0 +1,1061 @@
+{
+  "budgets": [
+    0,
+    8,
+    16,
+    32
+  ],
+  "candidate_groups": 224,
+  "cost_per_candidate": 2,
+  "curves": {
+    "0": {
+      "fit_rank": 0,
+      "fit_rank_wins": 0,
+      "paired_fit_rank_delta": 0,
+      "paired_sample_sd": 0.0,
+      "random": 0
+    },
+    "8": {
+      "fit_rank": 0.14285714285714285,
+      "fit_rank_wins": 1,
+      "paired_fit_rank_delta": 0.14285714285714285,
+      "paired_sample_sd": 0.5345224838248488,
+      "random": 0
+    },
+    "16": {
+      "fit_rank": 0.42857142857142855,
+      "fit_rank_wins": 1,
+      "paired_fit_rank_delta": 0.2857142857142857,
+      "paired_sample_sd": 1.0690449676496976,
+      "random": 0.14285714285714285
+    },
+    "32": {
+      "fit_rank": 0.42857142857142855,
+      "fit_rank_wins": 0,
+      "paired_fit_rank_delta": 0,
+      "paired_sample_sd": 0.0,
+      "random": 0.42857142857142855
+    }
+  },
+  "folds": {
+    "plate1": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate10": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate11": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate12": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate13": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate14": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate2": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate3": {
+      "available_confirmed_hits": 6,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": 4,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": 2.5439114931661173,
+              "budget": 8,
+              "confirmed_hits": 2,
+              "queried_candidates": 4,
+              "simple_regret": 0.15543099522696835
+            },
+            {
+              "best_confirmed_utility": 2.6993424883930857,
+              "budget": 16,
+              "confirmed_hits": 6,
+              "queried_candidates": 8,
+              "simple_regret": 0.0
+            },
+            {
+              "best_confirmed_utility": 2.6993424883930857,
+              "budget": 32,
+              "confirmed_hits": 6,
+              "queried_candidates": 16,
+              "simple_regret": 0.0
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": 14,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": 2.5711875247814913,
+              "budget": 16,
+              "confirmed_hits": 2,
+              "queried_candidates": 8,
+              "simple_regret": 0.1281549636115944
+            },
+            {
+              "best_confirmed_utility": 2.6993424883930857,
+              "budget": 32,
+              "confirmed_hits": 6,
+              "queried_candidates": 16,
+              "simple_regret": 0.0
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 2.4240521562577175
+    },
+    "plate4": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate5": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate6": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate7": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate8": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    },
+    "plate9": {
+      "available_confirmed_hits": 0,
+      "orders": {
+        "fit_rank": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        },
+        "random": {
+          "budget_to_first_hit": null,
+          "points": [
+            {
+              "best_confirmed_utility": null,
+              "budget": 0,
+              "confirmed_hits": 0,
+              "queried_candidates": 0,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 8,
+              "confirmed_hits": 0,
+              "queried_candidates": 4,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 16,
+              "confirmed_hits": 0,
+              "queried_candidates": 8,
+              "simple_regret": null
+            },
+            {
+              "best_confirmed_utility": null,
+              "budget": 32,
+              "confirmed_hits": 0,
+              "queried_candidates": 16,
+              "simple_regret": null
+            }
+          ]
+        }
+      },
+      "vehicle_threshold": 3.2686362955071537
+    }
+  },
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "hit_rule": "Both measured plate distances exceed the maximum fit-only matched vehicle-well distance.",
+  "mode": "discovery",
+  "query_plates": 14,
+  "run_spec_sha256": "6beee357f18d6c3b5a7800a588b90dc0aa45095b50c4909d8f6d9b63d194a76c",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "O09",
+  "source_version": "Tahoe-100M-349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "status": "accepted_independent_h100_replay",
+  "task": "D",
+  "variant": "independent_plate_discovery_v1"
+}

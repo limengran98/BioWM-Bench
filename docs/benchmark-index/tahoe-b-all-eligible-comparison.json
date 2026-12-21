@@ -1,0 +1,512 @@
+{
+  "groups_shared_with_original_protocol": 224,
+  "models": {
+    "B11": {
+      "added_support": {
+        "mean": -1.1547446433760034,
+        "sample_sd": 0.4553975924712277,
+        "wins": 14
+      },
+      "auc": 7.540603293828911,
+      "budgets": [
+        8.117975615516913,
+        6.963230972140909
+      ],
+      "expanded_fit_original_groups_auc": 7.458053898090483,
+      "method": "B11",
+      "original_scope_auc": 14.815163400606222,
+      "rows": [
+        {
+          "auc": 7.10231315638701,
+          "budgets": [
+            7.718443242118062,
+            6.486183070655957
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 14.760584587348504,
+          "parent_vehicle_auc": 1.4872776947777115,
+          "plate": "plate1",
+          "shared_auc": 7.183898454108826,
+          "train_mean_auc": 8.573257305609237,
+          "vehicle_auc": 1.5697089518319634
+        },
+        {
+          "auc": 7.937011655732867,
+          "budgets": [
+            8.636951915700758,
+            7.237071395764976
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 14.907829174417943,
+          "parent_vehicle_auc": 1.4499228099379557,
+          "plate": "plate10",
+          "shared_auc": 7.6998482903074,
+          "train_mean_auc": 8.789059604330497,
+          "vehicle_auc": 1.4434393935395504
+        },
+        {
+          "auc": 7.669456286589355,
+          "budgets": [
+            8.467060832842861,
+            6.871851740335848
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 15.140133056051646,
+          "parent_vehicle_auc": 1.5529068986398173,
+          "plate": "plate11",
+          "shared_auc": 7.5775538595077165,
+          "train_mean_auc": 8.811932271969674,
+          "vehicle_auc": 1.5398292214650553
+        },
+        {
+          "auc": 7.8858282333276675,
+          "budgets": [
+            8.759832507165699,
+            7.011823959489636
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 15.48424706711923,
+          "parent_vehicle_auc": 1.4178438705534424,
+          "plate": "plate12",
+          "shared_auc": 7.701052444383857,
+          "train_mean_auc": 8.426251701835579,
+          "vehicle_auc": 1.4910433780244317
+        },
+        {
+          "auc": 7.2924852430386515,
+          "budgets": [
+            7.525662568212372,
+            7.05930791786493
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 15.794883162197277,
+          "parent_vehicle_auc": 1.8541938105856621,
+          "plate": "plate13",
+          "shared_auc": 7.355644104931061,
+          "train_mean_auc": 8.488323511340816,
+          "vehicle_auc": 1.81641053211078
+        },
+        {
+          "auc": 8.32213798684925,
+          "budgets": [
+            8.582565660354607,
+            8.061710313343895
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 14.832766482401228,
+          "parent_vehicle_auc": 1.640483875523793,
+          "plate": "plate14",
+          "shared_auc": 8.038961441109532,
+          "train_mean_auc": 9.454777944359181,
+          "vehicle_auc": 1.6597780313833161
+        },
+        {
+          "auc": 7.055230415083369,
+          "budgets": [
+            7.672037216964373,
+            6.438423613202366
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 15.354219250972887,
+          "parent_vehicle_auc": 1.6461692899668978,
+          "plate": "plate2",
+          "shared_auc": 7.065673023956762,
+          "train_mean_auc": 8.252413907640136,
+          "vehicle_auc": 1.6083891782951623
+        },
+        {
+          "auc": 7.69812591797946,
+          "budgets": [
+            8.020045689470875,
+            7.376206146488045
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 15.298386132192672,
+          "parent_vehicle_auc": 2.1127264605575395,
+          "plate": "plate3",
+          "shared_auc": 7.725179453834441,
+          "train_mean_auc": 9.164182718891876,
+          "vehicle_auc": 2.0647166080318407
+        },
+        {
+          "auc": 7.622821993106385,
+          "budgets": [
+            8.266123630916422,
+            6.979520355296348
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 15.067460841858988,
+          "parent_vehicle_auc": 1.520795698466409,
+          "plate": "plate4",
+          "shared_auc": 7.264190314062919,
+          "train_mean_auc": 8.601664009359617,
+          "vehicle_auc": 1.5058515053077106
+        },
+        {
+          "auc": 7.581472302959995,
+          "budgets": [
+            8.481809924434728,
+            6.68113468148526
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 10.430638196137282,
+          "parent_vehicle_auc": 1.4897778027389408,
+          "plate": "plate5",
+          "shared_auc": 7.316606696764797,
+          "train_mean_auc": 8.591925482945356,
+          "vehicle_auc": 1.4847417843685196
+        },
+        {
+          "auc": 7.115557549004517,
+          "budgets": [
+            7.863314232329167,
+            6.367800865679866
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 15.315612389138389,
+          "parent_vehicle_auc": 1.374226376000681,
+          "plate": "plate6",
+          "shared_auc": 6.872919615234442,
+          "train_mean_auc": 8.11780924235671,
+          "vehicle_auc": 1.4374789056971116
+        },
+        {
+          "auc": 7.307471048359524,
+          "budgets": [
+            7.793752262035741,
+            6.821189834683307
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 15.124132558132624,
+          "parent_vehicle_auc": 1.7546953251663902,
+          "plate": "plate7",
+          "shared_auc": 7.499210919900088,
+          "train_mean_auc": 9.282322945527659,
+          "vehicle_auc": 1.7698439193588866
+        },
+        {
+          "auc": 7.392377683586494,
+          "budgets": [
+            7.997979248233055,
+            6.786776118939933
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 14.785055317886394,
+          "parent_vehicle_auc": 1.719504671242068,
+          "plate": "plate8",
+          "shared_auc": 7.443742056940483,
+          "train_mean_auc": 8.724388243355705,
+          "vehicle_auc": 1.7260894700090237
+        },
+        {
+          "auc": 7.586156641600214,
+          "budgets": [
+            7.866079686458059,
+            7.306233596742367
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 15.116339392632053,
+          "parent_vehicle_auc": 1.699704679196048,
+          "plate": "plate9",
+          "shared_auc": 7.668273898224445,
+          "train_mean_auc": 9.009237188214374,
+          "vehicle_auc": 1.7096329550999791
+        }
+      ],
+      "shared_groups_vs_original_model": {
+        "mean": -7.357109502515739,
+        "sample_sd": 1.3055595826776831,
+        "wins": 14
+      },
+      "shared_groups_vs_vehicle": {
+        "mean": 5.83518037927953,
+        "sample_sd": 0.3087134805687252,
+        "wins": 0
+      },
+      "vs_train_mean": {
+        "mean": -1.1942214260094042,
+        "sample_sd": 0.3395974270528343,
+        "wins": 14
+      },
+      "vs_vehicle": {
+        "mean": 5.910106591362959,
+        "sample_sd": 0.4059425654352755,
+        "wins": 0
+      }
+    },
+    "B13": {
+      "added_support": {
+        "mean": 0.19612390297099863,
+        "sample_sd": 0.4945372166987795,
+        "wins": 6
+      },
+      "auc": 2.51341286849171,
+      "budgets": [
+        2.4153509170062106,
+        2.611474819977209
+      ],
+      "expanded_fit_original_groups_auc": 2.5227020930603268,
+      "method": "B13",
+      "original_scope_auc": 2.4937571635993794,
+      "rows": [
+        {
+          "auc": 2.414558172582346,
+          "budgets": [
+            2.617709577921959,
+            2.211406767242733
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.489310227780395,
+          "parent_vehicle_auc": 1.4872776947777115,
+          "plate": "plate1",
+          "shared_auc": 2.362521025355045,
+          "train_mean_auc": 8.573257305609237,
+          "vehicle_auc": 1.5697089518319634
+        },
+        {
+          "auc": 2.5614275401633346,
+          "budgets": [
+            2.3653708915990608,
+            2.757484188727608
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.6241181188035583,
+          "parent_vehicle_auc": 1.4499228099379557,
+          "plate": "plate10",
+          "shared_auc": 2.519325754271024,
+          "train_mean_auc": 8.789059604330497,
+          "vehicle_auc": 1.4434393935395504
+        },
+        {
+          "auc": 2.4857932851565705,
+          "budgets": [
+            2.5327558242665162,
+            2.4388307460466248
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.366458801008286,
+          "parent_vehicle_auc": 1.5529068986398173,
+          "plate": "plate11",
+          "shared_auc": 2.4630709958532773,
+          "train_mean_auc": 8.811932271969674,
+          "vehicle_auc": 1.5398292214650553
+        },
+        {
+          "auc": 2.6473170487350135,
+          "budgets": [
+            2.26711547824206,
+            3.027518619227967
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.542921709367025,
+          "parent_vehicle_auc": 1.4178438705534424,
+          "plate": "plate12",
+          "shared_auc": 2.5925148045973643,
+          "train_mean_auc": 8.426251701835579,
+          "vehicle_auc": 1.4910433780244317
+        },
+        {
+          "auc": 2.709654551144677,
+          "budgets": [
+            2.463295372511034,
+            2.9560137297783204
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.539710126244557,
+          "parent_vehicle_auc": 1.8541938105856621,
+          "plate": "plate13",
+          "shared_auc": 2.739009527556834,
+          "train_mean_auc": 8.488323511340816,
+          "vehicle_auc": 1.81641053211078
+        },
+        {
+          "auc": 3.388777257893218,
+          "budgets": [
+            2.691172701967723,
+            4.086381813818713
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 3.5940626237991804,
+          "parent_vehicle_auc": 1.640483875523793,
+          "plate": "plate14",
+          "shared_auc": 3.50944499009973,
+          "train_mean_auc": 9.454777944359181,
+          "vehicle_auc": 1.6597780313833161
+        },
+        {
+          "auc": 2.5259671594831117,
+          "budgets": [
+            2.7201928099671977,
+            2.331741508999026
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.602983616677671,
+          "parent_vehicle_auc": 1.6461692899668978,
+          "plate": "plate2",
+          "shared_auc": 2.629523236821789,
+          "train_mean_auc": 8.252413907640136,
+          "vehicle_auc": 1.6083891782951623
+        },
+        {
+          "auc": 2.652956892410593,
+          "budgets": [
+            2.503601620324477,
+            2.8023121644967093
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.6237506429607347,
+          "parent_vehicle_auc": 2.1127264605575395,
+          "plate": "plate3",
+          "shared_auc": 2.6917800175093807,
+          "train_mean_auc": 9.164182718891876,
+          "vehicle_auc": 2.0647166080318407
+        },
+        {
+          "auc": 2.3511989557723716,
+          "budgets": [
+            2.1300795667662826,
+            2.572318344778461
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.192969926520925,
+          "parent_vehicle_auc": 1.520795698466409,
+          "plate": "plate4",
+          "shared_auc": 2.278641274551227,
+          "train_mean_auc": 8.601664009359617,
+          "vehicle_auc": 1.5058515053077106
+        },
+        {
+          "auc": 2.2142570075077437,
+          "budgets": [
+            2.2204080554931642,
+            2.208105959522323
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.1370309008348602,
+          "parent_vehicle_auc": 1.4897778027389408,
+          "plate": "plate5",
+          "shared_auc": 2.2646692021799404,
+          "train_mean_auc": 8.591925482945356,
+          "vehicle_auc": 1.4847417843685196
+        },
+        {
+          "auc": 2.299136231656238,
+          "budgets": [
+            2.2216046031356567,
+            2.376667860176819
+          ],
+          "groups": 48,
+          "overlapping_groups": 16,
+          "parent_auc": 2.184263033024319,
+          "parent_vehicle_auc": 1.374226376000681,
+          "plate": "plate6",
+          "shared_auc": 2.296527788488117,
+          "train_mean_auc": 8.11780924235671,
+          "vehicle_auc": 1.4374789056971116
+        },
+        {
+          "auc": 2.4466282176346867,
+          "budgets": [
+            2.5891948992830613,
+            2.304061535986312
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.4581307151229748,
+          "parent_vehicle_auc": 1.7546953251663902,
+          "plate": "plate7",
+          "shared_auc": 2.4206368025589997,
+          "train_mean_auc": 9.282322945527659,
+          "vehicle_auc": 1.7698439193588866
+        },
+        {
+          "auc": 2.234599054799509,
+          "budgets": [
+            2.3366352559092958,
+            2.1325628536897225
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.3263243702844223,
+          "parent_vehicle_auc": 1.719504671242068,
+          "plate": "plate8",
+          "shared_auc": 2.2730265093127002,
+          "train_mean_auc": 8.724388243355705,
+          "vehicle_auc": 1.7260894700090237
+        },
+        {
+          "auc": 2.2555087839445225,
+          "budgets": [
+            2.155776180699458,
+            2.3552413871895874
+          ],
+          "groups": 96,
+          "overlapping_groups": 16,
+          "parent_auc": 2.2305654779624,
+          "parent_vehicle_auc": 1.699704679196048,
+          "plate": "plate9",
+          "shared_auc": 2.2771373736891487,
+          "train_mean_auc": 9.009237188214374,
+          "vehicle_auc": 1.7096329550999791
+        }
+      ],
+      "shared_groups_vs_original_model": {
+        "mean": 0.02894492946094775,
+        "sample_sd": 0.0968677283148804,
+        "wins": 5
+      },
+      "shared_groups_vs_vehicle": {
+        "mean": 0.8998285742493729,
+        "sample_sd": 0.33617366664827786,
+        "wins": 0
+      },
+      "vs_train_mean": {
+        "mean": -6.2214118513466055,
+        "sample_sd": 0.35949445981711103,
+        "wins": 14
+      },
+      "vs_vehicle": {
+        "mean": 0.8829161660257575,
+        "sample_sd": 0.3114566073496964,
+        "wins": 0
+      }
+    }
+  },
+  "overlap_note": "Query plates are held out within each fold; fitted or support measurements can recur between folds.",
+  "paired_effect_direction": "model minus comparator; lower energy distance is better",
+  "query_groups": 1008,
+  "query_plates": 14,
+  "receipts_sha256": {
+    "tahoe-b-all-eligible-cpa.json": "9d4bd54d3f61b270b6af7ab69b015ce7b449349d1327c1047695bd084e8ca71e",
+    "tahoe-b-all-eligible-reference.json": "7ee677816d8bed2122d323f8ef473f4651aeea1bbd9907f180372d9615b5c658",
+    "tahoe-b-all-eligible-state.json": "ea58dd07d0c43a99c49a2024b2a783c495cfd896bdc5314ffda18577656e6807"
+  },
+  "source": "O09",
+  "statistical_unit": "held-out query plate",
+  "task": "B",
+  "variant": "known_condition_plate_all_eligible_v1"
+}

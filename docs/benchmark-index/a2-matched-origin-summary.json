@@ -1,0 +1,1001 @@
+{
+  "fold_comparisons": 48,
+  "folds_with_lower_model_error": 2,
+  "median_of_six_source_medians": 4.819991670661572,
+  "scope": "Paired observed-origin comparisons. M04 and O03 use their protocol's sole visible origin. The other sources use the latest snapshot. Matched-origin rescoring reuses accepted model weights. Sampling draws are averaged within each holdout.",
+  "source_method_comparisons": 24,
+  "source_methods_with_lower_fold_mean": 0,
+  "sources": {
+    "M04": {
+      "median_method_to_persistence_ratio": 2.7028879966115653,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B09-h100-replay",
+                "run": "M04/a2-well-clock-v1/B09-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B09",
+              "model_energy_distance": 7.963838525634996,
+              "persistence_energy_distance": 1.943724931758373,
+              "source": "M04"
+            },
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B09-h100-replay",
+                "run": "M04/a2-well-clock-v1/B09-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B09",
+              "model_energy_distance": 7.731788533097916,
+              "persistence_energy_distance": 1.749223417005385,
+              "source": "M04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -6.001339354984577,
+          "model_fold_mean": 7.847813529366456,
+          "model_to_persistence_ratio": 4.250161544768733,
+          "paired_improvement_fold_sample_sd": 0.026550783264364185,
+          "persistence_fold_mean": 1.8464741743818789
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B10-h100-replay",
+                "run": "M04/a2-well-clock-v1/B10-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B10",
+              "model_energy_distance": 2.641634056243529,
+              "persistence_energy_distance": 1.943724931758373,
+              "source": "M04"
+            },
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B10-h100-replay",
+                "run": "M04/a2-well-clock-v1/B10-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B10",
+              "model_energy_distance": 1.404262184351938,
+              "persistence_energy_distance": 1.749223417005385,
+              "source": "M04"
+            }
+          ],
+          "folds_with_lower_model_error": 1,
+          "mean_paired_improvement": -0.17647394591585464,
+          "model_fold_mean": 2.0229481202977335,
+          "model_to_persistence_ratio": 1.0955734709774267,
+          "paired_improvement_fold_sample_sd": 0.737420701431143,
+          "persistence_fold_mean": 1.8464741743818789
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B11-elapsed-h100-replay",
+                "run": "M04/a2-well-clock-v1/B11-elapsed-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B11",
+              "model_energy_distance": 2.0740035357707245,
+              "persistence_energy_distance": 1.943724931758373,
+              "source": "M04"
+            },
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B11-elapsed-h100-replay",
+                "run": "M04/a2-well-clock-v1/B11-elapsed-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B11",
+              "model_energy_distance": 2.1936209334564873,
+              "persistence_energy_distance": 1.749223417005385,
+              "source": "M04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -0.2873380602317269,
+          "model_fold_mean": 2.1338122346136057,
+          "model_to_persistence_ratio": 1.1556144484543984,
+          "paired_improvement_fold_sample_sd": 0.22211561308438396,
+          "persistence_fold_mean": 1.8464741743818789
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B13-h100-replay",
+                "run": "M04/a2-well-clock-v1/B13-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B13",
+              "model_energy_distance": 64.57729201656373,
+              "persistence_energy_distance": 1.943724931758373,
+              "source": "M04"
+            },
+            {
+              "evidence": {
+                "reference_run": "M04/a2-well-clock-v1/B09-h100",
+                "replay": "M04/a2-well-clock-v1/B13-h100-replay",
+                "run": "M04/a2-well-clock-v1/B13-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "first_measured_frame_per_well",
+              "forecast_origin_minute": null,
+              "method": "B13",
+              "model_energy_distance": 1.6997522789368122,
+              "persistence_energy_distance": 1.749223417005385,
+              "source": "M04"
+            }
+          ],
+          "folds_with_lower_model_error": 1,
+          "mean_paired_improvement": -31.29204797336839,
+          "model_fold_mean": 33.13852214775027,
+          "model_to_persistence_ratio": 17.94691883997979,
+          "paired_improvement_fold_sample_sd": 44.32360139276971,
+          "persistence_fold_mean": 1.8464741743818789
+        }
+      }
+    },
+    "O01": {
+      "median_method_to_persistence_ratio": 18.354952420213802,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B09-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B09",
+                "run": "O01/a2-a549-v1/B09"
+              },
+              "fold": "480",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B09",
+              "model_energy_distance": 2.276231623313514,
+              "persistence_energy_distance": 0.15944883784307157,
+              "source": "O01"
+            },
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B09-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B09",
+                "run": "O01/a2-a549-v1/B09"
+              },
+              "fold": "600",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 480,
+              "method": "B09",
+              "model_energy_distance": 2.163213960975898,
+              "persistence_energy_distance": 0.153689176366819,
+              "source": "O01"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -2.0631537850397605,
+          "model_fold_mean": 2.219722792144706,
+          "model_to_persistence_ratio": 14.177280888400007,
+          "paired_improvement_fold_sample_sd": 0.07584285974558252,
+          "persistence_fold_mean": 0.15656900710494528
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B10-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B10",
+                "run": "O01/a2-a549-v1/B10"
+              },
+              "fold": "480",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B10",
+              "model_energy_distance": 1.9547130897553937,
+              "persistence_energy_distance": 0.15944883784307157,
+              "source": "O01"
+            },
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B10-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B10",
+                "run": "O01/a2-a549-v1/B10"
+              },
+              "fold": "600",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 480,
+              "method": "B10",
+              "model_energy_distance": 2.347930397466082,
+              "persistence_energy_distance": 0.153689176366819,
+              "source": "O01"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -1.9947527365057927,
+          "model_fold_mean": 2.1513217436107377,
+          "model_to_persistence_ratio": 13.7404061211728,
+          "paired_improvement_fold_sample_sd": 0.2821193204493423,
+          "persistence_fold_mean": 0.15656900710494528
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B11-elapsed-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B11",
+                "run": "O01/a2-a549-v1/B11-elapsed-h100"
+              },
+              "fold": "480",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B11",
+              "model_energy_distance": 6.0899868567721525,
+              "persistence_energy_distance": 0.15944883784307157,
+              "source": "O01"
+            },
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B11-elapsed-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B11",
+                "run": "O01/a2-a549-v1/B11-elapsed-h100"
+              },
+              "fold": "600",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 480,
+              "method": "B11",
+              "model_energy_distance": 4.298178663640312,
+              "persistence_energy_distance": 0.153689176366819,
+              "source": "O01"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -5.037513753101287,
+          "model_fold_mean": 5.194082760206232,
+          "model_to_persistence_ratio": 33.174399303207785,
+          "paired_improvement_fold_sample_sd": 1.2629270282619425,
+          "persistence_fold_mean": 0.15656900710494528
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B13",
+                "run": "O01/a2-a549-v1/B13-time-h100"
+              },
+              "fold": "480",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B13",
+              "model_energy_distance": 3.577883981152354,
+              "persistence_energy_distance": 0.15944883784307157,
+              "source": "O01"
+            },
+            {
+              "evidence": {
+                "reference_run": "O01/a2-a549-v1/B09",
+                "replay": "O01/a2-a549-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B13",
+                "run": "O01/a2-a549-v1/B13-time-h100"
+              },
+              "fold": "600",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 480,
+              "method": "B13",
+              "model_energy_distance": 3.4779371381237834,
+              "persistence_energy_distance": 0.153689176366819,
+              "source": "O01"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -3.3713415525331234,
+          "model_fold_mean": 3.5279105596380687,
+          "model_to_persistence_ratio": 22.532623952027595,
+          "paired_improvement_fold_sample_sd": 0.06660039477649245,
+          "persistence_fold_mean": 0.15656900710494528
+        }
+      }
+    },
+    "O02": {
+      "median_method_to_persistence_ratio": 5.922927714826175,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B09-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B09",
+                "run": "O02/a2-kcl-v1/B09"
+              },
+              "fold": "60",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 30,
+              "method": "B09",
+              "model_energy_distance": 3.990187751676846,
+              "persistence_energy_distance": 0.8380579913082473,
+              "source": "O02"
+            },
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B09-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B09",
+                "run": "O02/a2-kcl-v1/B09"
+              },
+              "fold": "120",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B09",
+              "model_energy_distance": 5.784800598647006,
+              "persistence_energy_distance": 1.2000409299935706,
+              "source": "O02"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -3.8684447145110172,
+          "model_fold_mean": 4.887494175161926,
+          "model_to_persistence_ratio": 4.796130476375585,
+          "paired_improvement_fold_sample_sd": 1.01302232307887,
+          "persistence_fold_mean": 1.0190494606509088
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B10-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B10",
+                "run": "O02/a2-kcl-v1/B10"
+              },
+              "fold": "60",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 30,
+              "method": "B10",
+              "model_energy_distance": 3.4818460839509795,
+              "persistence_energy_distance": 0.8380579913082473,
+              "source": "O02"
+            },
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B10-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B10",
+                "run": "O02/a2-kcl-v1/B10"
+              },
+              "fold": "120",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B10",
+              "model_energy_distance": 10.8861907387969,
+              "persistence_energy_distance": 1.2000409299935706,
+              "source": "O02"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -6.164968950723031,
+          "model_fold_mean": 7.184018411373939,
+          "model_to_persistence_ratio": 7.049724953276764,
+          "paired_improvement_fold_sample_sd": 4.9797017250656905,
+          "persistence_fold_mean": 1.0190494606509088
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B11-elapsed-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B11",
+                "run": "O02/a2-kcl-v1/B11-elapsed-h100"
+              },
+              "fold": "60",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 30,
+              "method": "B11",
+              "model_energy_distance": 10.333536925529314,
+              "persistence_energy_distance": 0.8380579913082473,
+              "source": "O02"
+            },
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B11-elapsed-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B11",
+                "run": "O02/a2-kcl-v1/B11-elapsed-h100"
+              },
+              "fold": "120",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B11",
+              "model_energy_distance": 6.900197163764866,
+              "persistence_energy_distance": 1.2000409299935706,
+              "source": "O02"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -7.597817583996181,
+          "model_fold_mean": 8.61686704464709,
+          "model_to_persistence_ratio": 8.45578882809392,
+          "paired_improvement_fold_sample_sd": 2.683698418279273,
+          "persistence_fold_mean": 1.0190494606509088
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B13",
+                "run": "O02/a2-kcl-v1/B13-time-h100"
+              },
+              "fold": "60",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 30,
+              "method": "B13",
+              "model_energy_distance": 1.907493787678149,
+              "persistence_energy_distance": 0.8380579913082473,
+              "source": "O02"
+            },
+            {
+              "evidence": {
+                "reference_run": "O02/a2-kcl-v1/B09",
+                "replay": "O02/a2-kcl-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/forecast-information-v1/A2/B13",
+                "run": "O02/a2-kcl-v1/B13-time-h100"
+              },
+              "fold": "120",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B13",
+              "model_energy_distance": 3.9954304094048205,
+              "persistence_energy_distance": 1.2000409299935706,
+              "source": "O02"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -1.9324126378905757,
+          "model_fold_mean": 2.9514620985414846,
+          "model_to_persistence_ratio": 2.896289348562399,
+          "paired_improvement_fold_sample_sd": 1.2204335532924344,
+          "persistence_fold_mean": 1.0190494606509088
+        }
+      }
+    },
+    "O03": {
+      "median_method_to_persistence_ratio": 3.7170556264969696,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B09-h100-replay",
+                "run": "O03/a2-untargeted-v1/B09-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B09",
+              "model_energy_distance": 3.9566022259529428,
+              "persistence_energy_distance": 0.8889439798270171,
+              "source": "O03"
+            },
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B09-h100-replay",
+                "run": "O03/a2-untargeted-v1/B09-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B09",
+              "model_energy_distance": 4.3387776206852795,
+              "persistence_energy_distance": 1.1338767566091306,
+              "source": "O03"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -3.136279555101037,
+          "model_fold_mean": 4.147689923319112,
+          "model_to_persistence_ratio": 4.100897176510665,
+          "paired_improvement_fold_sample_sd": 0.09704518582039733,
+          "persistence_fold_mean": 1.011410368218074
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B10-h100-replay",
+                "run": "O03/a2-untargeted-v1/B10-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B10",
+              "model_energy_distance": 8.183116596667746,
+              "persistence_energy_distance": 0.8889439798270171,
+              "source": "O03"
+            },
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B10-h100-replay",
+                "run": "O03/a2-untargeted-v1/B10-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B10",
+              "model_energy_distance": 16.289877974055372,
+              "persistence_energy_distance": 1.1338767566091306,
+              "source": "O03"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -11.225086917143486,
+          "model_fold_mean": 12.236497285361558,
+          "model_to_persistence_ratio": 12.098449521453988,
+          "paired_improvement_fold_sample_sd": 5.5591523160145035,
+          "persistence_fold_mean": 1.011410368218074
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B11-elapsed-h100-replay",
+                "run": "O03/a2-untargeted-v1/B11-elapsed-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B11",
+              "model_energy_distance": 3.054684656142368,
+              "persistence_energy_distance": 0.8889439798270171,
+              "source": "O03"
+            },
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B11-elapsed-h100-replay",
+                "run": "O03/a2-untargeted-v1/B11-elapsed-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B11",
+              "model_energy_distance": 3.6878098967488624,
+              "persistence_energy_distance": 1.1338767566091306,
+              "source": "O03"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -2.359836908227541,
+          "model_fold_mean": 3.371247276445615,
+          "model_to_persistence_ratio": 3.333214076483274,
+          "paired_improvement_fold_sample_sd": 0.2744935235757332,
+          "persistence_fold_mean": 1.011410368218074
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B13-h100-replay",
+                "run": "O03/a2-untargeted-v1/B13-h100"
+              },
+              "fold": "1",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B13",
+              "model_energy_distance": 1.8857360193274717,
+              "persistence_energy_distance": 0.8889439798270171,
+              "source": "O03"
+            },
+            {
+              "evidence": {
+                "reference_run": "O03/a2-untargeted-v1/B09-h100",
+                "replay": "O03/a2-untargeted-v1/B13-h100-replay",
+                "run": "O03/a2-untargeted-v1/B13-h100"
+              },
+              "fold": "2",
+              "forecast_origin": "query_replicate_6h_population",
+              "forecast_origin_minute": 360,
+              "method": "B13",
+              "model_energy_distance": 3.7234171105331257,
+              "persistence_energy_distance": 1.1338767566091306,
+              "source": "O03"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -1.793166196712225,
+          "model_fold_mean": 2.804576564930299,
+          "model_to_persistence_ratio": 2.7729363402428495,
+          "paired_improvement_fold_sample_sd": 1.126243133852329,
+          "persistence_fold_mean": 1.011410368218074
+        }
+      }
+    },
+    "O04": {
+      "median_method_to_persistence_ratio": 18.128485428951635,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B09-time-h100-replay",
+                "run": "O04/a2-timecourse-wells-v1/B09-time-h100"
+              },
+              "fold": "5760",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 4320,
+              "method": "B09",
+              "model_energy_distance": 5.172846001567412,
+              "persistence_energy_distance": 0.48219374236227,
+              "source": "O04"
+            },
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B09-time-h100-replay",
+                "run": "O04/a2-timecourse-wells-v1/B09-time-h100"
+              },
+              "fold": "7200",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 5760,
+              "method": "B09",
+              "model_energy_distance": 5.8776361170582385,
+              "persistence_energy_distance": 0.16271427235282943,
+              "source": "O04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -5.2027870519552755,
+          "model_fold_mean": 5.525241059312825,
+          "model_to_persistence_ratio": 17.134974083873676,
+          "paired_improvement_fold_sample_sd": 0.7242679696703732,
+          "persistence_fold_mean": 0.3224540073575497
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B10-time-h100-replay",
+                "run": "O04/a2-timecourse-wells-v1/B10-time-h100"
+              },
+              "fold": "5760",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 4320,
+              "method": "B10",
+              "model_energy_distance": 2.36743442869237,
+              "persistence_energy_distance": 0.48219374236227,
+              "source": "O04"
+            },
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B10-time-h100-replay",
+                "run": "O04/a2-timecourse-wells-v1/B10-time-h100"
+              },
+              "fold": "7200",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 5760,
+              "method": "B10",
+              "model_energy_distance": 1.990488215384067,
+              "persistence_energy_distance": 0.16271427235282943,
+              "source": "O04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -1.8565073146806688,
+          "model_fold_mean": 2.1789613220382185,
+          "model_to_persistence_ratio": 6.7574329123536065,
+          "paired_improvement_fold_sample_sd": 0.04063512387933209,
+          "persistence_fold_mean": 0.3224540073575497
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B11-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B11",
+                "run": "O04/a2-timecourse-wells-v1/B11-time-h100"
+              },
+              "fold": "5760",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 4320,
+              "method": "B11",
+              "model_energy_distance": 21.245965777441413,
+              "persistence_energy_distance": 0.5222759193392986,
+              "source": "O04"
+            },
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B11-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B11",
+                "run": "O04/a2-timecourse-wells-v1/B11-time-h100"
+              },
+              "fold": "7200",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 5760,
+              "method": "B11",
+              "model_energy_distance": 8.595350083936689,
+              "persistence_energy_distance": 0.1738045515177271,
+              "source": "O04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -14.572617695260536,
+          "model_fold_mean": 14.92065793068905,
+          "model_to_persistence_ratio": 42.870497177771675,
+          "paired_improvement_fold_sample_sd": 8.698929675826164,
+          "persistence_fold_mean": 0.34804023542851287
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B13",
+                "run": "O04/a2-timecourse-wells-v1/B13-time-h100"
+              },
+              "fold": "5760",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 4320,
+              "method": "B13",
+              "model_energy_distance": 6.146962341592962,
+              "persistence_energy_distance": 0.5222759193392986,
+              "source": "O04"
+            },
+            {
+              "evidence": {
+                "reference_run": "O04/a2-timecourse-wells-v1/B09-time-h100",
+                "replay": "O04/a2-timecourse-wells-v1/B13-time-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B13",
+                "run": "O04/a2-timecourse-wells-v1/B13-time-h100"
+              },
+              "fold": "7200",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 5760,
+              "method": "B13",
+              "model_energy_distance": 7.163486176600087,
+              "persistence_energy_distance": 0.1738045515177271,
+              "source": "O04"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -6.307184023668012,
+          "model_fold_mean": 6.655224259096524,
+          "model_to_persistence_ratio": 19.121996774029597,
+          "paired_improvement_fold_sample_sd": 0.9651973642072782,
+          "persistence_fold_mean": 0.34804023542851287
+        }
+      }
+    },
+    "O06": {
+      "median_method_to_persistence_ratio": 3.295491804643429,
+      "methods": {
+        "B09": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B09-h100-replay",
+                "run": "O06/a2-endpoint-pool-v1/B09-h100"
+              },
+              "fold": "360",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B09",
+              "model_energy_distance": 5.581424069279251,
+              "persistence_energy_distance": 2.321479863617107,
+              "source": "O06"
+            },
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B09-h100-replay",
+                "run": "O06/a2-endpoint-pool-v1/B09-h100"
+              },
+              "fold": "960",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B09",
+              "model_energy_distance": 6.959375568649762,
+              "persistence_energy_distance": 2.337172144401414,
+              "source": "O06"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -3.941073814955246,
+          "model_fold_mean": 6.270399818964506,
+          "model_to_persistence_ratio": 2.6919374137290477,
+          "paired_improvement_fold_sample_sd": 0.9632627311961917,
+          "persistence_fold_mean": 2.3293260040092605
+        },
+        "B10": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B10-h100-replay",
+                "run": "O06/a2-endpoint-pool-v1/B10-h100"
+              },
+              "fold": "360",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B10",
+              "model_energy_distance": 77.96872372897684,
+              "persistence_energy_distance": 2.321479863617107,
+              "source": "O06"
+            },
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B10-h100-replay",
+                "run": "O06/a2-endpoint-pool-v1/B10-h100"
+              },
+              "fold": "960",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B10",
+              "model_energy_distance": 2393.3877133151273,
+              "persistence_energy_distance": 2.337172144401414,
+              "source": "O06"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -1233.3488925180427,
+          "model_fold_mean": 1235.678218522052,
+          "model_to_persistence_ratio": 530.4874527632412,
+          "paired_improvement_fold_sample_sd": 1637.2373727063161,
+          "persistence_fold_mean": 2.3293260040092605
+        },
+        "B11": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B11-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B11",
+                "run": "O06/a2-endpoint-pool-v1/B11-h100"
+              },
+              "fold": "360",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B11",
+              "model_energy_distance": 7.653870901700012,
+              "persistence_energy_distance": 2.3499864053245303,
+              "source": "O06"
+            },
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B11-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B11",
+                "run": "O06/a2-endpoint-pool-v1/B11-h100"
+              },
+              "fold": "960",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B11",
+              "model_energy_distance": 10.756468677512215,
+              "persistence_energy_distance": 2.3717682638525512,
+              "source": "O06"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -6.844292455017572,
+          "model_fold_mean": 9.205169789606114,
+          "model_to_persistence_ratio": 3.89904619555781,
+          "paired_improvement_fold_sample_sd": 2.178465826699099,
+          "persistence_fold_mean": 2.3608773345885408
+        },
+        "B13": {
+          "folds": [
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B13-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B13",
+                "run": "O06/a2-endpoint-pool-v1/B13-h100"
+              },
+              "fold": "360",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 60,
+              "method": "B13",
+              "model_energy_distance": 4.719413204311512,
+              "persistence_energy_distance": 2.3499864053245303,
+              "source": "O06"
+            },
+            {
+              "evidence": {
+                "reference_run": "O06/a2-endpoint-pool-v1/B09-h100",
+                "replay": "O06/a2-endpoint-pool-v1/B13-h100-replay",
+                "resampling_draws": 32,
+                "rescoring_run": "pilot-runs/a2-o04-o06-matched-origins-v1/B13",
+                "run": "O06/a2-endpoint-pool-v1/B13-h100"
+              },
+              "fold": "960",
+              "forecast_origin": "latest_visible_snapshot",
+              "forecast_origin_minute": 360,
+              "method": "B13",
+              "model_energy_distance": 7.178613188010152,
+              "persistence_energy_distance": 2.3717682638525512,
+              "source": "O06"
+            }
+          ],
+          "folds_with_lower_model_error": 0,
+          "mean_paired_improvement": -3.588135861572291,
+          "model_fold_mean": 5.949013196160832,
+          "model_to_persistence_ratio": 2.519831551179528,
+          "paired_improvement_fold_sample_sd": 1.7235148848951454,
+          "persistence_fold_mean": 2.3608773345885408
+        }
+      }
+    }
+  },
+  "task": "A2"
+}

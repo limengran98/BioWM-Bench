@@ -1,0 +1,422 @@
+{
+  "followup_archive_sha256": "69bf49aafa8b77c6785cfd3d2350cbc3cf4ec895536d910fd66c76540287c75d",
+  "followup_shared_recordings": {
+    "492": {
+      "followup_date": "2016-08-01",
+      "followup_rows": 258,
+      "table": {
+        "cells": 304,
+        "data_points": 62297,
+        "frames": 139,
+        "table_row": 54
+      }
+    },
+    "779": {
+      "followup_date": "2017-12-22",
+      "followup_rows": 561,
+      "table": {
+        "cells": 584,
+        "data_points": 117660,
+        "frames": 211,
+        "table_row": 50
+      }
+    }
+  },
+  "main_frames_by_recording_count": {
+    "249": 2,
+    "258": 1,
+    "259": 26
+  },
+  "main_published_cells": 12203,
+  "main_published_data_points": 3002893,
+  "main_recording_count": 29,
+  "main_recordings_missing_in_mat": [
+    335,
+    341,
+    352
+  ],
+  "mat_fully_finite_rows": 8695,
+  "mat_recording_count": 27,
+  "mat_recordings_missing_in_main_table": [
+    281
+  ],
+  "mat_rows": 11545,
+  "numeric_mat_sha256": "403ff5cd78102d0d8b2b837f47c26930d6a48b3e4c71188a63b08fbe694a874d",
+  "paper": "https://doi.org/10.1016/j.immuni.2021.04.011",
+  "published_recording_count": 46,
+  "scope": "Recording IDs support inventory joins. Differences in row counts and frame axes require cell-level provenance and a valid observation clock before freezing forecasts.",
+  "shared_recordings": {
+    "274": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 171,
+        "finite_values": 78261,
+        "rows": 374
+      },
+      "table": {
+        "cells": 229,
+        "data_points": 51274,
+        "frames": 259,
+        "table_row": 2
+      }
+    },
+    "282": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 261,
+        "finite_values": 82973,
+        "rows": 356
+      },
+      "table": {
+        "cells": 347,
+        "data_points": 85101,
+        "frames": 259,
+        "table_row": 3
+      }
+    },
+    "283": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 332,
+        "finite_values": 95860,
+        "rows": 396
+      },
+      "table": {
+        "cells": 392,
+        "data_points": 98262,
+        "frames": 259,
+        "table_row": 4
+      }
+    },
+    "284": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 373,
+        "finite_values": 102888,
+        "rows": 418
+      },
+      "table": {
+        "cells": 423,
+        "data_points": 107752,
+        "frames": 259,
+        "table_row": 5
+      }
+    },
+    "285": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 243,
+        "finite_values": 69174,
+        "rows": 285
+      },
+      "table": {
+        "cells": 296,
+        "data_points": 74549,
+        "frames": 259,
+        "table_row": 6
+      }
+    },
+    "289": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 191,
+        "finite_values": 71256,
+        "rows": 330
+      },
+      "table": {
+        "cells": 301,
+        "data_points": 69536,
+        "frames": 259,
+        "table_row": 7
+      }
+    },
+    "290": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 402,
+        "finite_values": 124358,
+        "rows": 540
+      },
+      "table": {
+        "cells": 488,
+        "data_points": 119215,
+        "frames": 259,
+        "table_row": 8
+      }
+    },
+    "291": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 318,
+        "finite_values": 100111,
+        "rows": 427
+      },
+      "table": {
+        "cells": 416,
+        "data_points": 102095,
+        "frames": 259,
+        "table_row": 9
+      }
+    },
+    "292": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 337,
+        "finite_values": 101739,
+        "rows": 428
+      },
+      "table": {
+        "cells": 433,
+        "data_points": 106838,
+        "frames": 259,
+        "table_row": 10
+      }
+    },
+    "293": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 314,
+        "finite_values": 99284,
+        "rows": 429
+      },
+      "table": {
+        "cells": 423,
+        "data_points": 103614,
+        "frames": 259,
+        "table_row": 11
+      }
+    },
+    "294": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 263,
+        "finite_values": 80177,
+        "rows": 339
+      },
+      "table": {
+        "cells": 346,
+        "data_points": 85453,
+        "frames": 259,
+        "table_row": 12
+      }
+    },
+    "295": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 253,
+        "finite_values": 84689,
+        "rows": 376
+      },
+      "table": {
+        "cells": 370,
+        "data_points": 87751,
+        "frames": 259,
+        "table_row": 13
+      }
+    },
+    "296": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 314,
+        "finite_values": 99121,
+        "rows": 427
+      },
+      "table": {
+        "cells": 423,
+        "data_points": 103792,
+        "frames": 259,
+        "table_row": 14
+      }
+    },
+    "298": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 373,
+        "finite_values": 104716,
+        "rows": 429
+      },
+      "table": {
+        "cells": 448,
+        "data_points": 113463,
+        "frames": 259,
+        "table_row": 15
+      }
+    },
+    "300": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 301,
+        "finite_values": 113131,
+        "rows": 519
+      },
+      "table": {
+        "cells": 458,
+        "data_points": 106871,
+        "frames": 259,
+        "table_row": 16
+      }
+    },
+    "302": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 342,
+        "finite_values": 106491,
+        "rows": 454
+      },
+      "table": {
+        "cells": 449,
+        "data_points": 110748,
+        "frames": 259,
+        "table_row": 17
+      }
+    },
+    "303": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 530,
+        "finite_values": 149638,
+        "rows": 605
+      },
+      "table": {
+        "cells": 617,
+        "data_points": 155766,
+        "frames": 259,
+        "table_row": 18
+      }
+    },
+    "304": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 491,
+        "finite_values": 138947,
+        "rows": 562
+      },
+      "table": {
+        "cells": 579,
+        "data_points": 146270,
+        "frames": 259,
+        "table_row": 19
+      }
+    },
+    "305": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 301,
+        "finite_values": 92159,
+        "rows": 397
+      },
+      "table": {
+        "cells": 360,
+        "data_points": 88191,
+        "frames": 259,
+        "table_row": 20
+      }
+    },
+    "306": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 280,
+        "finite_values": 87699,
+        "rows": 371
+      },
+      "table": {
+        "cells": 359,
+        "data_points": 88831,
+        "frames": 259,
+        "table_row": 21
+      }
+    },
+    "309": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 386,
+        "finite_values": 112806,
+        "rows": 470
+      },
+      "table": {
+        "cells": 467,
+        "data_points": 116836,
+        "frames": 259,
+        "table_row": 22
+      }
+    },
+    "310": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 529,
+        "finite_values": 142042,
+        "finite_values_after_table_frame_count": 3252,
+        "rows": 565,
+        "rows_with_finite_values_after_table_frame_count": 542
+      },
+      "table": {
+        "cells": 577,
+        "data_points": 142330,
+        "frames": 249,
+        "table_row": 23
+      }
+    },
+    "311": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 488,
+        "finite_values": 134586,
+        "finite_values_after_table_frame_count": 3040,
+        "rows": 539,
+        "rows_with_finite_values_after_table_frame_count": 507
+      },
+      "table": {
+        "cells": 546,
+        "data_points": 134378,
+        "frames": 249,
+        "table_row": 24
+      }
+    },
+    "325": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 263,
+        "finite_values": 90308,
+        "rows": 405
+      },
+      "table": {
+        "cells": 375,
+        "data_points": 88425,
+        "frames": 259,
+        "table_row": 25
+      }
+    },
+    "326": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 208,
+        "finite_values": 78278,
+        "rows": 359
+      },
+      "table": {
+        "cells": 287,
+        "data_points": 66754,
+        "frames": 259,
+        "table_row": 26
+      }
+    },
+    "327": {
+      "mat": {
+        "columns": 255,
+        "complete_rows": 222,
+        "finite_values": 81190,
+        "rows": 367
+      },
+      "table": {
+        "cells": 354,
+        "data_points": 83585,
+        "frames": 259,
+        "table_row": 27
+      }
+    }
+  },
+  "shared_recordings_with_equal_cell_counts": [],
+  "source": "S10",
+  "table_s2": "https://www.ebi.ac.uk/biostudies/files/S-EPMC8184127/NIHMS1708596-supplement-4.xlsx",
+  "table_sha256": "82ff3c30a45e35c7e3dbbfe866c833989f6ea63fda84c4e3199601a00596446c"
+}

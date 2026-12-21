@@ -1,0 +1,669 @@
+{
+  "code_sha256": {
+    "bergen_benchmark.py": "459b06aa5b49a764f2ff3d6e509163e902fa4a89749dd01c9e293efcf1bda8f4",
+    "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+    "prefix_models.py": "64850af50abbbf38ffa6843fd18c8d0480cf76609c16430a5e2b88e88bdd1ac5",
+    "run_s08_background_transfer.py": "bb8bca8b32c3e0f0c6afeaf2725cc27f61421c6b967641e49c72a1b25688ee8b",
+    "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+    "s13_strain_prefix.py": "fd93b572d11c23427f3136de2a79ac07317470c6d3645a0309daf74ffb7a4a74",
+    "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+  },
+  "fit": {
+    "0": {
+      "coefficient": [
+        [
+          0.0013255496742203832,
+          -0.0006799352704547346,
+          0.0008009412558749318,
+          0.00026495405472815037,
+          0.0027875499799847603,
+          0.00011783231457229704,
+          0.9958235621452332,
+          6.828107523837446e-11
+        ]
+      ],
+      "intercept": [
+        0.0017478701192885637
+      ],
+      "training_windows": 8438590
+    },
+    "1": {
+      "coefficient": [
+        [
+          0.0013035543961450458,
+          -0.0006763499113731086,
+          0.0007720400462858379,
+          0.00028175185434520245,
+          0.0027095391415059566,
+          0.00018555193673819304,
+          0.9960164427757263,
+          4.494474237226598e-11
+        ]
+      ],
+      "intercept": [
+        0.001579059287905693
+      ],
+      "training_windows": 9408631
+    }
+  },
+  "query": {
+    "2024-12-23-BEAS2B": {
+      "condition_nmae": {
+        "null": {
+          "0": {
+            "B01": 0.008605270804096959,
+            "persistence": 0.0074079334239643465
+          },
+          "1": {
+            "B01": 0.008454833018792626,
+            "persistence": 0.0074079334239643465
+          }
+        },
+        "{\"cyclosporin\":1.0,\"trametinib\":0.5}": {
+          "0": {
+            "B01": 0.006018092417250391,
+            "persistence": 0.004402602735164623
+          },
+          "1": {
+            "B01": 0.005814226745576275,
+            "persistence": 0.004402602735164623
+          }
+        },
+        "{\"cyclosporin\":1.0}": {
+          "0": {
+            "B01": 0.007406590639509318,
+            "persistence": 0.0063286724618127335
+          },
+          "1": {
+            "B01": 0.007255532377924829,
+            "persistence": 0.0063286724618127335
+          }
+        },
+        "{\"trametinib\":0.5}": {
+          "0": {
+            "B01": 0.006315776129946862,
+            "persistence": 0.004619223044633039
+          },
+          "1": {
+            "B01": 0.0061096556354554256,
+            "persistence": 0.004619223044633039
+          }
+        }
+      },
+      "wells": {
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3223,
+            "windows": 105237,
+            "windows_without_truth": 2040
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.007909189869473752,
+              "persistence": 0.006827063872598808
+            },
+            "1": {
+              "B01": 0.007763171236319066,
+              "persistence": 0.006827063872598808
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 2909,
+            "windows": 111159,
+            "windows_without_truth": 1857
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.006903991409544885,
+              "persistence": 0.005830281051026659
+            },
+            "1": {
+              "B01": 0.006747893519530591,
+              "persistence": 0.005830281051026659
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4169,
+            "windows": 127117,
+            "windows_without_truth": 2383
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.006843635635888511,
+              "persistence": 0.005587724386012275
+            },
+            "1": {
+              "B01": 0.006673643415270018,
+              "persistence": 0.005587724386012275
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3445,
+            "windows": 94700,
+            "windows_without_truth": 2272
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.005192549198612273,
+              "persistence": 0.0032174810843169713
+            },
+            "1": {
+              "B01": 0.004954810075882532,
+              "persistence": 0.0032174810843169713
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4110,
+            "windows": 99083,
+            "windows_without_truth": 2948
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.006908952678664571,
+              "persistence": 0.0053215809216086395
+            },
+            "1": {
+              "B01": 0.006718514858683767,
+              "persistence": 0.0053215809216086395
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3304,
+            "windows": 107241,
+            "windows_without_truth": 2241
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.010301588929529348,
+              "persistence": 0.009494285926320054
+            },
+            "1": {
+              "B01": 0.010191151178901483,
+              "persistence": 0.009494285926320054
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4575,
+            "windows": 103139,
+            "windows_without_truth": 2938
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.005370698906349449,
+              "persistence": 0.0034871248267787217
+            },
+            "1": {
+              "B01": 0.005138921210301637,
+              "persistence": 0.0034871248267787217
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3805,
+            "windows": 92094,
+            "windows_without_truth": 2568
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.007260853353544275,
+              "persistence": 0.005751321262487357
+            },
+            "1": {
+              "B01": 0.0070803900606092145,
+              "persistence": 0.005751321262487357
+            }
+          }
+        }
+      }
+    },
+    "2025-02-04-BEAS2B": {
+      "condition_nmae": {
+        "null": {
+          "0": {
+            "B01": 0.008213772986570007,
+            "persistence": 0.0068230690474139054
+          },
+          "1": {
+            "B01": 0.008040626845706611,
+            "persistence": 0.0068230690474139054
+          }
+        },
+        "{\"cyclosporin\":1.0,\"trametinib\":0.5}": {
+          "0": {
+            "B01": 0.007933309499219377,
+            "persistence": 0.006614717653144402
+          },
+          "1": {
+            "B01": 0.007765050333776061,
+            "persistence": 0.006614717653144402
+          }
+        },
+        "{\"cyclosporin\":1.0}": {
+          "0": {
+            "B01": 0.007914516439989595,
+            "persistence": 0.006618130623829295
+          },
+          "1": {
+            "B01": 0.007744546384763815,
+            "persistence": 0.006618130623829295
+          }
+        },
+        "{\"trametinib\":0.5}": {
+          "0": {
+            "B01": 0.00686583850877895,
+            "persistence": 0.005197791686093654
+          },
+          "1": {
+            "B01": 0.006657220629478387,
+            "persistence": 0.005197791686093654
+          }
+        }
+      },
+      "wells": {
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 5444,
+            "windows": 150183,
+            "windows_without_truth": 3572
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.00605880768662353,
+              "persistence": 0.004479352798536783
+            },
+            "1": {
+              "B01": 0.005855158009599086,
+              "persistence": 0.004479352798536783
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3755,
+            "windows": 119293,
+            "windows_without_truth": 2462
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.00977022519335566,
+              "persistence": 0.008756908449121806
+            },
+            "1": {
+              "B01": 0.009633934759928544,
+              "persistence": 0.008756908449121806
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4045,
+            "windows": 101029,
+            "windows_without_truth": 2758
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.00689008164813484,
+              "persistence": 0.005245588980618866
+            },
+            "1": {
+              "B01": 0.006692248485017831,
+              "persistence": 0.005245588980618866
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4172,
+            "windows": 114404,
+            "windows_without_truth": 2579
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.009537464325005173,
+              "persistence": 0.008400549114208945
+            },
+            "1": {
+              "B01": 0.009389005206395393,
+              "persistence": 0.008400549114208945
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 4872,
+            "windows": 122223,
+            "windows_without_truth": 3559
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.004505227355448822,
+              "persistence": 0.0023191203596771444
+            },
+            "1": {
+              "B01": 0.004240821230562946,
+              "persistence": 0.0023191203596771444
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 3752,
+            "windows": 111777,
+            "windows_without_truth": 2504
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.009226449662109079,
+              "persistence": 0.008076463012510164
+            },
+            "1": {
+              "B01": 0.009073620028393828,
+              "persistence": 0.008076463012510164
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 5644,
+            "windows": 144531,
+            "windows_without_truth": 3729
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.008676058213854731,
+              "persistence": 0.007484131126184883
+            },
+            "1": {
+              "B01": 0.008520305719918625,
+              "persistence": 0.007484131126184883
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 5269,
+            "windows": 130923,
+            "windows_without_truth": 3620
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.007190560784584022,
+              "persistence": 0.005745304180103923
+            },
+            "1": {
+              "B01": 0.0070097949476334975,
+              "persistence": 0.005745304180103923
+            }
+          }
+        }
+      }
+    }
+  },
+  "query_strata": {
+    "background_changed_condition_seen_in_source": {
+      "budget_auc": {
+        "B01": 0.008328625913791552,
+        "persistence": 0.007115501235689126
+      },
+      "nmae": {
+        "0": {
+          "B01": 0.008409521895333484,
+          "persistence": 0.007115501235689126
+        },
+        "1": {
+          "B01": 0.008247729932249618,
+          "persistence": 0.007115501235689126
+        }
+      }
+    },
+    "condition_seen_only_in_target_support": {
+      "budget_auc": {
+        "B01": 0.0070337095932308975,
+        "persistence": 0.00569095445409218
+      },
+      "nmae": {
+        "0": {
+          "B01": 0.007125680429556181,
+          "persistence": 0.00569095445409218
+        },
+        "1": {
+          "B01": 0.006941738756905614,
+          "persistence": 0.00569095445409218
+        }
+      }
+    },
+    "condition_unseen_in_source_or_support": {
+      "budget_auc": {
+        "B01": 0.006882669748955526,
+        "persistence": 0.005508660194154512
+      },
+      "nmae": {
+        "0": {
+          "B01": 0.006975700958234884,
+          "persistence": 0.005508660194154512
+        },
+        "1": {
+          "B01": 0.006789638539676168,
+          "persistence": 0.005508660194154512
+        }
+      }
+    }
+  },
+  "run_spec_sha256": "98877b8049fef08882ca16c4b648e0ee14b8446e4a5d1168378747c23bce4390",
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.3.1+cu121"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "source_center": 1006.9723540435443,
+  "source_scale": 847.6215093747443,
+  "validation": {
+    "2024-11-27-BEAS2B": {
+      "condition_nmae": {
+        "null": {
+          "0": {
+            "B01": 0.01129251276529242,
+            "persistence": 0.010610498974395005
+          },
+          "1": {
+            "B01": 0.01119239047028835,
+            "persistence": 0.010610498974395005
+          }
+        },
+        "{\"crizotinib\":0.3}": {
+          "0": {
+            "B01": 0.010805421436316607,
+            "persistence": 0.01002970767989372
+          },
+          "1": {
+            "B01": 0.010696358910624697,
+            "persistence": 0.01002970767989372
+          }
+        },
+        "{\"cyclosporin\":1.0}": {
+          "0": {
+            "B01": 0.011677767171908996,
+            "persistence": 0.011086078543905871
+          },
+          "1": {
+            "B01": 0.011585250969714442,
+            "persistence": 0.011086078543905871
+          }
+        },
+        "{\"trametinib\":0.5}": {
+          "0": {
+            "B01": 0.010380769735148359,
+            "persistence": 0.009373355497484633
+          },
+          "1": {
+            "B01": 0.010249184736511544,
+            "persistence": 0.009373355497484633
+          }
+        }
+      },
+      "wells": {
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 12083,
+            "windows": 176460,
+            "windows_without_truth": 8872
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.009721258610369102,
+              "persistence": 0.008790218640784454
+            },
+            "1": {
+              "B01": 0.009596832857934279,
+              "persistence": 0.008790218640784454
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 8761,
+            "windows": 133364,
+            "windows_without_truth": 5642
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.011889584262264113,
+              "persistence": 0.011269196719002984
+            },
+            "1": {
+              "B01": 0.011795884963315115,
+              "persistence": 0.011269196719002984
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 7943,
+            "windows": 208442,
+            "windows_without_truth": 4605
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.012833453075695476,
+              "persistence": 0.012346456660879713
+            },
+            "1": {
+              "B01": 0.012754571353103221,
+              "persistence": 0.012346456660879713
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 14641,
+            "windows": 280211,
+            "windows_without_truth": 9929
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.010522081268122515,
+              "persistence": 0.009825700426932028
+            },
+            "1": {
+              "B01": 0.010415930586325665,
+              "persistence": 0.009825700426932028
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 12671,
+            "windows": 245150,
+            "windows_without_truth": 7556
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.0089593567229556,
+              "persistence": 0.007841910016070262
+            },
+            "1": {
+              "B01": 0.008813134544638336,
+              "persistence": 0.007841910016070262
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 12302,
+            "windows": 271179,
+            "windows_without_truth": 7086
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.011802182747341117,
+              "persistence": 0.010904800978899003
+            },
+            "1": {
+              "B01": 0.01168523492838475,
+              "persistence": 0.010904800978899003
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_1-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 5427,
+            "windows": 114377,
+            "windows_without_truth": 2991
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.011367904655145209,
+              "persistence": 0.010640078749525508
+            },
+            "1": {
+              "B01": 0.011260001655489443,
+              "persistence": 0.010640078749525508
+            }
+          }
+        },
+        "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_2-tracks_small.csv.gz": {
+          "counts": {
+            "scored_rois": 6001,
+            "windows": 168941,
+            "windows_without_truth": 3319
+          },
+          "nmae": {
+            "0": {
+              "B01": 0.011217120875439635,
+              "persistence": 0.010580919199264502
+            },
+            "1": {
+              "B01": 0.011124779285087255,
+              "persistence": 0.010580919199264502
+            }
+          }
+        }
+      }
+    }
+  }
+}

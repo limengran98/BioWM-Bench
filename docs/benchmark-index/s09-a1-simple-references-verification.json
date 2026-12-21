@@ -1,0 +1,25 @@
+{
+  "folds": {
+    "1": {
+      "linear_trend": 1.4984763222448665e-05,
+      "mean": 0.00018642243983937615
+    },
+    "2": {
+      "linear_trend": 0.001387201202470066,
+      "mean": 0.0009256673304181133
+    },
+    "3": {
+      "linear_trend": 0.0005928267591442971,
+      "mean": 0.0004965797026893262
+    }
+  },
+  "methods": [
+    "mean",
+    "linear_trend"
+  ],
+  "run_spec_sha256": "4efd0c70f0ea6b5dfd34d0bc435aa42aee3dfbad753fa00b66d263c4c72b60a9",
+  "scored_windows": 1366677,
+  "source": "S09",
+  "status": "h100_simple_reference_replays_verified",
+  "task": "A1"
+}

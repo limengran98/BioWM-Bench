@@ -1,0 +1,44 @@
+{
+  "verified_at": "2026-12-01T12:46:34+08:00",
+  "source": "S01",
+  "task": "A1",
+  "method": "B07",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "status": "both_a1_folds_independent_replay_verified",
+  "folds": {
+    "1": {
+      "b07_nmae": 0.2240364588227632,
+      "persistence_nmae": 0.24075709599022674,
+      "scored_condition_recordings": 48,
+      "scored_windows": 807580,
+      "primary_metric_sha256": "6f15d68b4da2555449fa483e522658a4b824be087516e99d2f3b457605846b51",
+      "replay_metric_sha256": "6f15d68b4da2555449fa483e522658a4b824be087516e99d2f3b457605846b51",
+      "primary_weight_sha256": "95ec5eda84f3454bce4dfb778004204ec999573dd85db0413eaee656fbf48da0",
+      "replay_weight_sha256": "95ec5eda84f3454bce4dfb778004204ec999573dd85db0413eaee656fbf48da0",
+      "reference_sha256": "fdfbe33d37d2b02b51a1aa024b725d962176901bfa6f5f51b7ae3488a67a3af8"
+    },
+    "2": {
+      "b07_nmae": 0.2591862743805856,
+      "persistence_nmae": 0.27424166102103537,
+      "scored_condition_recordings": 48,
+      "scored_windows": 689203,
+      "primary_metric_sha256": "c6b6c09db80ad705a0b05ddd4a8b9a10e9d1befb9ddb66ddf147ec5b231a58f2",
+      "replay_metric_sha256": "c6b6c09db80ad705a0b05ddd4a8b9a10e9d1befb9ddb66ddf147ec5b231a58f2",
+      "primary_weight_sha256": "c1bbc0cf31d6d1d5763b335dae1556bf725bc4fb3bd066ba5493026fcf475c02",
+      "replay_weight_sha256": "c1bbc0cf31d6d1d5763b335dae1556bf725bc4fb3bd066ba5493026fcf475c02",
+      "reference_sha256": "fb088e7bca56e4c100a0b2e85d3ac72adcc2403fe1c772ac93f2a423f6c30efb"
+    }
+  },
+  "global_sha256": {
+    "run-spec.json": "fd43b67002358add0e51919dd2c6eefa85cfe81179a32e417840dcbf43f15e9b",
+    "runtime-lock.json": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0",
+    "summary.json": "2ee1e95bd5a0e27671bdea0006eb3a35434ef9e9f377bfdf293cf926f3c05e25"
+  },
+  "mean_fold_nmae": {
+    "B07": 0.24161136660167443,
+    "persistence": 0.25749937850563104
+  },
+  "mean_persistence_minus_b07": 0.01588801190395664,
+  "sample_sd_of_matched_fold_gains": 0.0011775099400259108,
+  "n_wins_by_fold": 2
+}

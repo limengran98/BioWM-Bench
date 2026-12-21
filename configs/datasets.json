@@ -1,0 +1,4273 @@
+{
+  "version": "2.0-draft.1",
+  "reference": "reference/BioWM_Bench_35项数据候选与建设规模.xlsx",
+  "first_wave": [
+    "S01",
+    "S03",
+    "S02",
+    "M01",
+    "M03",
+    "M02",
+    "M07",
+    "O04"
+  ],
+  "followup": [
+    "S04",
+    "S05",
+    "O03",
+    "M04",
+    "M06",
+    "O05",
+    "O06"
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "name": "NFκB：巨噬细胞极化",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "五分钟时钟和两个完整发布重复留出已冻结。A1 与 A4 均已通过独立复跑。",
+      "year": "2024",
+      "biological_process": "NFκB动态与巨噬细胞极化背景",
+      "observation_unit": "同一细胞连续成像轨迹",
+      "intervention": "先建立6种极化状态，再施加8种炎症刺激；另有DHA预处理数据",
+      "time_structure": "极化预处理后单次刺激的纵向响应；不是任意顺序动作库",
+      "reported_scale": "论文报告6×8=48条件，每条件2个生物重复，68,056个细胞，每条98帧",
+      "system": "小鼠；HoxB4髓系前体来源巨噬细胞",
+      "signals": "核内mVenus-RelA/NFκB活细胞荧光",
+      "reference_tasks": "背景适配（推断）\n刺激×背景组合泛化（推断）\n观察前缀条件预测（推断）\n校准与不确定性（推断）\n有限已测条件池回放，需重复隔离（推断）",
+      "release_status": "Mendeley v1 主包已校验。主实验含 96 份 XLSX，另有未刺激对照、DHA 扩展及 QC 文件。",
+      "limitations": "68,056个细胞不是同等数量的独立实验；不能随机按细胞划分训练测试。持续刺激的响应不自动构成复杂动作历史任务。",
+      "fields_to_audit": "每份主实验 XLSX 已核 time_h 和条件内生物重复。跨条件共用实验批次及其余任务的独立性待核。",
+      "study_name": "Stimulus-response signaling dynamics characterize macrophage polarization states",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226196/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/gkxzb5hcmk/1"
+      ],
+      "deduplication": "Singh et al., Cell Systems 2024；本研究内极化状态/刺激/DHA扩展均合并为1来源",
+      "year_note": "2024",
+      "role": "longitudinal",
+      "catalog_row": 2,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "Mendeley-gkxzb5hcmk-v1",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/S01.json",
+      "adapter": {
+        "entrypoint": "biowm.s01_benchmark:adapter",
+        "status": "ready",
+        "source_format": "xlsx",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "condition_replicate",
+          "released_replicate"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s01_benchmark",
+            "benchmarked_subvariant": "polarization_trajectory"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s01_a4",
+            "benchmarked_subvariant": "measured_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "C": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "D": {
+            "target": "trajectory",
+            "status": "pending_source_audit",
+            "modes": [
+              "discovery",
+              "learning"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "polarization_trajectory": [
+            "A1",
+            "B",
+            "C",
+            "D"
+          ],
+          "measured_origin_frame_reveal": [
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 185.761152,
+        "max": 185.761152,
+        "evidence": "metadata",
+        "scope": "版本 1。下载清单实际列出 100 个 XLSX。主包计轨迹和 QC，预计算特征单列。",
+        "url": "https://data.mendeley.com/datasets/gkxzb5hcmk/1"
+      },
+      "independent_origin_id": "doi:10.17632/gkxzb5hcmk.1",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": 48,
+        "action_programs": null,
+        "cells": 68056,
+        "paired_cells": null,
+        "samples": 96,
+        "prediction_windows": 1497232,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/gkxzb5hcmk/files?folder_id=root&version=1"
+        ],
+        "scope": "版本 1。下载清单实际列出 100 个 XLSX。主包计轨迹和 QC，预计算特征单列。",
+        "benchmark": [
+          {
+            "label": "数值轨迹表",
+            "bytes": 179284154,
+            "file_count": 100
+          },
+          {
+            "label": "QC 指标",
+            "bytes": 6476998,
+            "file_count": 1,
+            "files": {
+              "all_QCmetrics_files.zip": 6476998
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "发表时计算的特征",
+            "bytes": 173626962,
+            "file_count": 1,
+            "files": {
+              "all_feature_files.zip": 173626962
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": [],
+        "public_url": "https://data.mendeley.com/datasets/gkxzb5hcmk/1"
+      }
+    },
+    {
+      "id": "S02",
+      "name": "Opto-ERK：随机光输入",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "二元光脉冲 A1 与最近五帧揭示的 A4 子任务已验收，五个完整重复分别留出",
+      "year": "2023",
+      "biological_process": "光控FGFR→ERK动态",
+      "observation_unit": "同一细胞连续轨迹",
+      "intervention": "optoFGFR的外源随机光脉冲输入",
+      "time_structure": "已记录光脉冲序列驱动连续ERK响应；包含真实动作时序",
+      "reported_scale": "公开Source Data v1.1 ZIP约723.6MB；细胞/实验/程序总数待字段核",
+      "system": "人MCF10A细胞",
+      "signals": "ERK-KTR活细胞报告信号与细胞追踪",
+      "reference_tasks": "动作条件未来预测（推断）\n前缀历史与记忆长度（推断）\n输入程序泛化（推断）\n同实验观察更新（推断）",
+      "release_status": "Zenodo v1.1 主包已校验；A1 二元编码覆盖 66 份记录、33,000 条场内轨迹和 15 个实际光输入程序",
+      "limitations": "必须把光输入序列、细胞轨迹、实验批次对齐。报告器荧光是生物状态的观测，不能直接等同完整细胞状态。",
+      "fields_to_audit": "提取时间戳/光脉冲/实验ID/细胞ID；核实独立程序数与重复；与其他optoFGFR研究检查数据重用。",
+      "study_name": "The MAPK/ERK channel capacity exceeds 6 bit/hour",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10237675/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/7808385"
+      ],
+      "deduplication": "Nałęcz-Jawecki et al., PLOS Computational Biology 2023；Zenodo7472959与7808385是同一研究不同版本",
+      "year_note": "2023",
+      "role": "longitudinal",
+      "catalog_row": 3,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "Zenodo-7808385-v1.1",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/S02.json",
+      "adapter": {
+        "entrypoint": "biowm.s02_a4_adapter:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s02_benchmark",
+            "benchmarked_subvariant": "binary_encoding"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "binary_recent_five_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          }
+        },
+        "variants": {
+          "binary_encoding": [
+            "A1"
+          ],
+          "binary_recent_five_reveal": ["A4"],
+          "open_loop_random_program": [
+            "A1",
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 723.60906,
+        "max": 723.60906,
+        "evidence": "metadata",
+        "scope": "Source Data v1.1。",
+        "url": "https://zenodo.org/records/7808385"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.7808385",
+      "audit_counts": {
+        "independent_experiments": 5,
+        "conditions": 7,
+        "action_programs": 15,
+        "cells": 33000,
+        "paired_cells": null,
+        "samples": 66,
+        "prediction_windows": 741000,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/7808385"
+        ],
+        "scope": "Source Data v1.1。",
+        "benchmark": [
+          {
+            "label": "作者数值归档",
+            "bytes": 723609060,
+            "file_count": 1,
+            "files": {
+              "Nalecz-Jawecki_et_al--Source_Data.zip": 723609060
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S03",
+      "name": "NFκB：顺序刺激记忆",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "公开档案/文件清单已核；未完整验收",
+      "year": "2022",
+      "biological_process": "NFκB顺序刺激记忆",
+      "observation_unit": "同一细胞NFκB纵向轨迹；转录数据是否逐细胞配对需另核",
+      "intervention": "四种炎症刺激的时序排列",
+      "time_structure": "24种顺序方案；约8h窗口，按2h阶段切换刺激（以原始程序表为准）",
+      "reported_scale": "24种顺序×3个剂量层=72个主条件；论文初始数据集超过10,000个细胞；图示来自2个独立重复，完整重复结构仍待文件核",
+      "system": "小鼠NIH3T3成纤维细胞",
+      "signals": "p65/RelA-DsRed核转位活细胞轨迹；另有转录测量",
+      "reference_tasks": "动作顺序与历史条件预测（推断）\n顺序留出泛化（推断）\n同实验观察更新（推断）\n24个已测程序的有限池回放，需独立重复支持（推断）",
+      "release_status": "公开数值轨迹：作者仓库含scmat_sequentialstim.mat等；仍需逐字段验收",
+      "limitations": "24个程序只适合有限候选池的探索性回放；不能宣称覆盖任意干预规划空间。不要把非配对转录测量写成同细胞动态到终点配对。",
+      "fields_to_audit": "作者脚本确认 75 个腔室条件标签和 6 分钟时钟，完整轨迹逐值核对未发现在腔室标签间复用。独立采集批次仍缺映射，正式前缀预测还需筛选前轨迹以确定在预测起点可用的细胞。",
+      "study_name": "NF-κB memory coordinates transcriptional responses to dynamic inflammatory stimuli",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794069/"
+      ],
+      "data_urls": [
+        "https://github.com/tay-lab/Sequential_NF-kB_stim"
+      ],
+      "deduplication": "Wang et al., Cell Reports 2022；24种排列是同一来源的条件，不能计作24数据集",
+      "year_note": "2022",
+      "role": "longitudinal",
+      "catalog_row": 4,
+      "priority": "first",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S03.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "mat",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "D": {
+            "target": "trajectory",
+            "status": "pending_source_audit",
+            "modes": [
+              "discovery",
+              "learning"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "sequential_stimulus_trajectory": [
+            "A1",
+            "A4",
+            "D"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 14.362879,
+        "max": 14.362879,
+        "evidence": "metadata",
+        "scope": "主包是顺序刺激核心轨迹。其余数值附件含补充实验和派生表，单列为可选包。",
+        "url": "https://github.com/tay-lab/Sequential_NF-kB_stim/tree/c4f448e1cc4444f4b9d721d4cf27eaf5e899ca40"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://github.com/tay-lab/Sequential_NF-kB_stim/tree/c4f448e1cc4444f4b9d721d4cf27eaf5e899ca40"
+        ],
+        "scope": "主包是顺序刺激核心轨迹。其余数值附件含补充实验和派生表，单列为可选包。",
+        "benchmark": [
+          {
+            "label": "顺序刺激核心 MAT",
+            "bytes": 14362879,
+            "file_count": 1,
+            "files": {
+              "scmat_sequentialstim.mat": 14362879
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "其余数值附件",
+            "bytes": 28226362,
+            "file_count": 15,
+            "files": {
+              "20201124_LOqPCR3_tidy.csv": 5260,
+              "featmat_JNK.mat": 591702,
+              "featmat_MydKO.mat": 611356,
+              "featmat_qPCR.mat": 38338,
+              "featmat_sequentialstim.mat": 825198,
+              "logCPM_table.csv": 1692134,
+              "merged_FC.csv": 1420874,
+              "scmatLOqPCR_norm.mat": 1120529,
+              "scmatTS_norm.mat": 2563428,
+              "scmat_LOqPCR_2.mat": 753859,
+              "scmat_LPSTS.mat": 3387403,
+              "scmat_MydKO.mat": 7847832,
+              "scmat_PAMtitr.mat": 873821,
+              "scmat_PS1145v2.mat": 2553642,
+              "scmat_TNFLPStitr.mat": 3940986
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S04",
+      "name": "ERK：光输入 × RNAi",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "optoFGFR 筛查的同细胞 ERK 轨迹已按三个技术重复的成像日完成 A1 复跑验收。",
+      "year": "2022",
+      "biological_process": "MAPK网络节点扰动与ERK动态",
+      "observation_unit": "同一细胞连续轨迹",
+      "intervention": "optoFGFR/optoSOS光输入、50个MAPK蛋白RNAi节点扰动；另有生长因子和药物条件",
+      "time_structure": "1min采样；单脉冲、重复光脉冲及不同间隔；部分EGF预刺激后optoFGFR刺激",
+      "reported_scale": "RNAi筛查50个MAPK蛋白；Data.zip约129MB（早期公开版本）；总细胞/实验数待核",
+      "system": "主体系为小鼠NIH3T3；论文另含人ErbB2依赖模型，需分别标注",
+      "signals": "ERK-KTR-mRuby2与H2B核追踪；optoFGFR表达终点测量",
+      "reference_tasks": "动作程序条件预测（推断）\n遗传/药物扰动下动态迁移（推断）\n先前刺激历史影响（推断）\n背景适配（推断）",
+      "release_status": "Mendeley Data v2 主包已校验。A1 子集含三个成像日、59 个条件和 39,358 条同细胞轨迹。",
+      "limitations": "optoFGFR缺少天然受体的部分调控；ERK-KTR短暂下降可受calcineurin影响。RNAi条件不是同细胞上连续施加的50个动作。",
+      "fields_to_audit": "optoFGFR 筛查的成像日、细胞 ID 和 1 分钟时钟已核实。其他模块、真实输入程序和跨扰动划分待核。",
+      "study_name": "Optogenetic actuator–ERK biosensor circuits identify MAPK network nodes that shape ERK dynamics",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189677/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/st36dd7k23/2"
+      ],
+      "deduplication": "Dessauges et al., Molecular Systems Biology 2022；st36dd7k23各版本与gz4dyk552b记录指向同一论文，合并计数",
+      "year_note": "2022",
+      "role": "longitudinal",
+      "catalog_row": 5,
+      "priority": "followup",
+      "source_review": "accepted",
+      "source_version": "Mendeley-st36dd7k23-v2",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/S04.json",
+      "adapter": {
+        "entrypoint": "biowm.s04_benchmark:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "Date",
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s04_benchmark",
+            "benchmarked_subvariant": "optofgfr_same_cell_erk"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s04_a4",
+            "benchmarked_subvariant": "optofgfr_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "optofgfr_same_cell_erk": [
+            "A1"
+          ],
+          "optofgfr_origin_frame_reveal": [
+            "A4"
+          ],
+          "optical_sequence": [
+            "A1",
+            "A4"
+          ],
+          "pathway_background": [
+            "A1",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 135.132607,
+        "max": 135.132607,
+        "evidence": "metadata",
+        "scope": "使用版本 2 的 Data.zip。独立 CODEX 附件单列，脚本和其他附件留在记录中。",
+        "url": "https://data.mendeley.com/datasets/st36dd7k23/2"
+      },
+      "independent_origin_id": "doi:10.17632/st36dd7k23.2",
+      "audit_counts": {
+        "independent_experiments": 3,
+        "conditions": 59,
+        "action_programs": null,
+        "cells": 39358,
+        "paired_cells": null,
+        "samples": 3,
+        "prediction_windows": 432911,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/st36dd7k23/files?folder_id=root&version=2"
+        ],
+        "scope": "使用版本 2 的 Data.zip。独立 CODEX 附件单列，脚本和其他附件留在记录中。",
+        "benchmark": [
+          {
+            "label": "Data.zip",
+            "bytes": 135132607,
+            "file_count": 1,
+            "files": {
+              "Data.zip": 135132607
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "CODEX 分析附件",
+            "bytes": 95996601,
+            "file_count": 1,
+            "files": {
+              "CODEXanalysis.zip": 95996601
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "其余研究附档",
+            "bytes": 1005120,
+            "file_count": 3,
+            "files": {
+              "DataClusteringTimeCourseInspector.zip": 834572,
+              "ScriptForFigures.zip": 88591,
+              "siPOOLs_sequences.zip": 81957
+            }
+          }
+        ],
+        "public_url": "https://data.mendeley.com/datasets/st36dd7k23/2"
+      }
+    },
+    {
+      "id": "S05",
+      "name": "p38 + NFκB：双通路",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "双通道、五分钟时钟和八个采集组已复核。A1 与同起点 A4 均已通过独立复跑。",
+      "year": "2024",
+      "biological_process": "p38与NFκB双通路联合动态",
+      "observation_unit": "同一细胞双通道纵向轨迹",
+      "intervention": "LPS、TNF、P3C4、CpG四种刺激，各6剂量",
+      "time_structure": "1h基线后约8h持续刺激响应",
+      "reported_scale": "4刺激×6剂量，每条件2个生物重复；AllDataSets.mat约1.9GB",
+      "system": "小鼠巨噬细胞；档案标记iMPDMs",
+      "signals": "同细胞NFκB与p38-KTR活细胞报告信号",
+      "reference_tasks": "多信号状态观测与预测（推断）\n刺激/剂量泛化（推断）\n部分通道缺失下预测（推断）\n不确定性与观察更新（推断）",
+      "release_status": "公开数值轨迹：档案明确.mat包含measure、metrics、info（实验/剂量/追踪/过滤信息）",
+      "limitations": "主要是单次刺激后的动态，不是顺序动作数据；同论文scRNA不应默认与轨迹逐细胞配对。两通道是否提供额外预测信息需要实测。",
+      "fields_to_audit": "核对.mat内共同cellID、时间数组、通道单位、重复和过滤规则；确保所有剂量实际轨迹数充足。",
+      "study_name": "Dynamical and combinatorial coding by MAPK p38 and NFκB in the inflammatory response of macrophages",
+      "paper_urls": [
+        "https://link.springer.com/article/10.1038/s44320-024-00047-4"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/8274567"
+      ],
+      "deduplication": "Luecke et al., Molecular Systems Biology 2024；Zenodo8274567/8274744/11518084与相关RNA-seq均属同一研究来源",
+      "year_note": "2024",
+      "role": "longitudinal",
+      "catalog_row": 6,
+      "priority": "followup",
+      "source_review": "accepted",
+      "source_version": "Zenodo-8274567-v1.0.0",
+      "license": "CC BY (Zenodo license ID cc-by)",
+      "local_manifest": "data/manifests/S05.json",
+      "adapter": {
+        "entrypoint": "biowm.s05_benchmark:adapter",
+        "status": "ready",
+        "source_format": "mat",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "replicate",
+          "acquisition",
+          "well"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s05_benchmark",
+            "benchmarked_subvariant": "two_channels_same_cell"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s05_a4",
+            "benchmarked_subvariant": "two_channels_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "two_channels_same_cell": [
+            "A1",
+            "B"
+          ],
+          "two_channels_origin_frame_reveal": [
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 1871.16943,
+        "max": 1871.16943,
+        "evidence": "metadata",
+        "scope": "作者数值 MAT。",
+        "url": "https://zenodo.org/records/8274567"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.8274567",
+      "audit_counts": {
+        "independent_experiments": 8,
+        "conditions": 24,
+        "action_programs": null,
+        "cells": 80373,
+        "paired_cells": 80366,
+        "samples": 48,
+        "prediction_windows": 1749275,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/8274567"
+        ],
+        "scope": "作者数值 MAT。",
+        "benchmark": [
+          {
+            "label": "AllDataSets.mat",
+            "bytes": 1871169430,
+            "file_count": 1,
+            "files": {
+              "AllDataSets.mat": 1871169430
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S06",
+      "name": "ERK + Akt：GPCR响应",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "图 3 原始双通道轨迹的同细胞配对、3.5 分钟时钟和按采集日的 A1 复跑已验收。",
+      "year": "2022",
+      "biological_process": "GPCR驱动的ERK/Akt联合动态",
+      "observation_unit": "同一细胞多通道连续轨迹",
+      "intervention": "Histamine、α2AR激动剂、S1P等配体/浓度与G蛋白抑制条件",
+      "time_structure": "3.5min采样；配体在第7时间点加入后持续；以单次加入为主",
+      "reported_scale": "论文报告约68,000个细胞；图级数据与脚本ZIP合计约96.4MB",
+      "system": "人HeLa HSATEN报告细胞",
+      "signals": "ERK与Akt的KTR活细胞信号及核标记",
+      "reference_tasks": "双通道动态预测（推断）\n配体/剂量/抑制条件泛化（推断）\n细胞异质性与不确定性（推断）",
+      "release_status": "公开图级数值数据与脚本包；逐细胞完整轨迹及条件键仍待字段审计",
+      "limitations": "68,000细胞并不代表68,000个独立干预实验。动作时间程序多样性较弱；不可仅靠它宣称顺序规划。",
+      "fields_to_audit": "图 3 的 12 个采集日和两通道键已核实。其他图级数据的复用关系及 A4、B 的条件口径待核。",
+      "study_name": "Single-cell imaging of ERK and Akt activation dynamics and heterogeneity induced by G-protein-coupled receptors",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977056/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/5836623"
+      ],
+      "deduplication": "Chavez-Abiega et al., Journal of Cell Science 2022；按图分包仍计1研究来源",
+      "year_note": "2022",
+      "role": "longitudinal",
+      "catalog_row": 7,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Zenodo-5836623-JCS-2022",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/S06.json",
+      "adapter": {
+        "entrypoint": "biowm.s06_a4_adapter:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "acquisition",
+          "experiment",
+          "well"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s06_benchmark",
+            "benchmarked_subvariant": "figure3_same_cell_dual_reporters"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "figure3_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "figure3_same_cell_dual_reporters": [
+            "A1"
+          ],
+          "figure3_origin_frame_reveal": [
+            "A4"
+          ],
+          "primary": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 94.71728,
+        "max": 94.71728,
+        "evidence": "metadata",
+        "scope": "六个图源 ZIP 含数据和脚本。完整逐细胞轨迹覆盖需独立验收。",
+        "url": "https://zenodo.org/records/5836623"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.5836623",
+      "audit_counts": {
+        "independent_experiments": 12,
+        "conditions": 60,
+        "action_programs": null,
+        "cells": 74720,
+        "paired_cells": 74720,
+        "samples": 12,
+        "prediction_windows": 298880,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/5836623"
+        ],
+        "scope": "六个图源 ZIP 含数据和脚本。完整逐细胞轨迹覆盖需独立验收。",
+        "benchmark": [
+          {
+            "label": "Figure ZIP",
+            "bytes": 94717280,
+            "file_count": 6,
+            "files": {
+              "Figure_3.zip": 24417018,
+              "Figure_6_7_8.zip": 19265726,
+              "Figure_5.zip": 10887657,
+              "Figure_4.zip": 1445449,
+              "Figure_2.zip": 1552522,
+              "Figure_1.zip": 37148908
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "示意图",
+            "bytes": 1717761,
+            "file_count": 1,
+            "files": {
+              "_GPCR-KTR-Overview.png": 1717761
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "S07",
+      "name": "NFκB：空间输入",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "四个采集日的 A1 后续轨迹预测和 A4 同起点评测均已通过独立复跑。",
+      "year": "2022",
+      "biological_process": "局部免疫输入的时空NFκB动态",
+      "observation_unit": "同一细胞连续轨迹，附空间背景",
+      "intervention": "微流控局部炎症信号源的位置、幅度和持续时间",
+      "time_structure": "发布轨迹按 6 分钟采样，保留缺帧掩码。",
+      "reported_scale": "45.0 MB 的实验与代码 ZIP。四个日期的 92 个视野共 20,268 条发布轨迹。",
+      "system": "哺乳动物细胞体系；具体细胞系及实验模块待字段审计",
+      "signals": "NFκB/RelA活细胞核转位轨迹及空间位置",
+      "reference_tasks": "动作持续时间条件预测（推断）\n空间背景适配（推断）\n输入源与局部状态的部分可观测预测（推断）",
+      "release_status": "Zenodo v0.0-beta 实测归档已校验，四个日期均纳入 A1 按采集日留出。",
+      "limitations": "可控的信号源浓度不等于每个细胞实际经历的局部浓度；扩散与位置必须进入观测/环境定义。另有相关微流控平台论文，需检查共享实验。",
+      "fields_to_audit": "已校验采集日期、视野、轨迹 ID 和采样间隔。位置单位和输入边界留待其他任务核对。",
+      "study_name": "Spatiotemporal NF-κB dynamics encodes the position, amplitude, and duration of local immune inputs",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432835/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/6858118"
+      ],
+      "deduplication": "Son et al., Science Advances 2022；作者Spatial_NF-kB_Signaling仓库/Zenodo快照为同一来源",
+      "year_note": "2022",
+      "role": "longitudinal",
+      "catalog_row": 8,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Zenodo-6858118-v0.0-beta",
+      "license": "Zenodo other-open",
+      "local_manifest": "data/manifests/S07.json",
+      "adapter": {
+        "entrypoint": "biowm.s07_a4_adapter:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "date",
+          "field_of_view",
+          "cell_track"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s07_benchmark",
+            "benchmarked_subvariant": "published_cell_reporter_prefix"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "measured_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "published_cell_reporter_prefix": [
+            "A1"
+          ],
+          "measured_origin_frame_reveal": [
+            "A4"
+          ],
+          "primary": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 44.984439,
+        "max": 44.984439,
+        "evidence": "metadata",
+        "scope": "原发布包将数值和代码打在一起。",
+        "url": "https://zenodo.org/records/6858118"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.6858118",
+      "audit_counts": {
+        "independent_experiments": 4,
+        "conditions": 4,
+        "action_programs": null,
+        "cells": 20268,
+        "paired_cells": null,
+        "samples": 4,
+        "prediction_windows": 231298,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/6858118"
+        ],
+        "scope": "原发布包将数值和代码打在一起。",
+        "benchmark": [
+          {
+            "label": "作者 ZIP",
+            "bytes": 44984439,
+            "file_count": 1,
+            "files": {
+              "tay-lab/Spatial_NF-kB_Signaling-v0.0-beta.zip": 44984439
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S08",
+      "name": "RTK：细胞系与药物背景",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "已验收完整公开追踪文件的 A1 核荧光前缀评测。",
+      "year": "2025",
+      "biological_process": "RTK/ERK与calcineurin的癌背景/药物响应",
+      "observation_unit": "同一细胞连续轨迹",
+      "intervention": "脉冲optoFGFR光输入；细胞系及ALK抑制剂crizotinib有无作为背景",
+      "time_structure": "6 个采集日，发布轨迹使用 60 秒采样网格。A1 使用已观察的 8 帧预测随后 4 帧。",
+      "reported_scale": "48 份原始追踪表，共 57,861,445 行，6,081,615 个按井区分的发布轨迹 ID（含短片段）。14,337,408 个候选窗口，其中 12,840,888 个可评分。",
+      "system": "人STE-1和BEAS-2B细胞",
+      "signals": "H2B、OptoFGFR、ERK-KTR三通道单细胞追踪",
+      "reference_tasks": "癌/正常与药物背景适配（推断）\n动作条件动态预测（推断）\n同实验观察更新（推断）",
+      "release_status": "Zenodo v1 主包已校验；A1 覆盖全部 48 份 16 位追踪表。",
+      "limitations": "细胞系差异同时包含多种背景因素，不能直接解释为单一癌变因果效应。相同光序列不提供大量独立程序。KTR包含非ERK过程影响。",
+      "fields_to_audit": "已核验采集日、字段、井、track ID 和时钟。两折各留出 1 个 STE1 采集日和 2 个 BEAS2B 采集日。未来动作或处理标签未作为 A1 输入；其他任务的输入时间和处理标签仍待验收。",
+      "study_name": "Quantifying cancer- and drug-induced changes in Shannon information capacity of RTK signaling",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603049/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/15282876"
+      ],
+      "deduplication": "Nałęcz-Jawecki et al., Scientific Reports 2025；六个 2024–2025 年 STE1/BEAS2B 采集日计 1 来源，与 S02 的 MCF10A 采集不同。",
+      "year_note": "2025",
+      "role": "longitudinal",
+      "catalog_row": 9,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Zenodo-15282876-v1",
+      "license": "CC-BY-4.0",
+      "local_manifest": "data/manifests/S08.json",
+      "adapter": {
+        "entrypoint": "biowm.s08_benchmark:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "acquisition_date",
+          "well",
+          "cell_track"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.s08_benchmark",
+            "benchmarked_subvariant": "published_nuclear_fluorescence_prefix"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "C": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "published_nuclear_fluorescence_prefix": [
+            "A1"
+          ],
+          "rtk_background": [
+            "A1",
+            "A4",
+            "B",
+            "C"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 4531.386188,
+        "max": 4531.386188,
+        "evidence": "metadata",
+        "scope": "作者公共 Source Data ZIP。",
+        "url": "https://zenodo.org/records/15282876"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.15282876",
+      "audit_counts": {
+        "independent_experiments": 6,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": 48,
+        "prediction_windows": 14337408,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/15282876"
+        ],
+        "scope": "作者公共 Source Data ZIP。",
+        "benchmark": [
+          {
+            "label": "作者数值归档",
+            "bytes": 4531386188,
+            "file_count": 1,
+            "files": {
+              "Nalecz-Jawecki_et_al--Source_Data.zip": 4531386188
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S09",
+      "name": "ERK历史 → 蛋白终点",
+      "role_label": "历史与终点/配对",
+      "reference_review": "已核作者论文、两张同细胞 ERK/分组表及 Figshare v1 元数据",
+      "year": "2025",
+      "biological_process": "ERK动态历史与下游蛋白终点",
+      "observation_unit": "同一细胞活体轨迹与固定终点配对",
+      "intervention": "不同ERK活性条件与细胞背景；完整外源刺激/抑制程序待审计",
+      "time_structure": "活体采集每 6 分钟一帧，发布轨迹含 190 个顺序时点，随后固定测量蛋白终点",
+      "reported_scale": "断点中已恢复并校验 15 个 ZIP 成员。MCF10A 三张核心表逐行对应 71,459 条记录，覆盖 3 个重复、242 个重复×视野和 48 个处理标签；ERK 有 190 列，其中 17,917 条轨迹行存在至少一个缺测或非有限值。补充数据 2 的 ERK 工作簿和两张配套表的工作表均延伸至第 83,521 行。",
+      "system": "人源细胞及多种癌细胞系；完整列表待审计",
+      "signals": "活细胞ERK FRET动态与固定后循环免疫荧光下游蛋白测量",
+      "reference_tasks": "动态到终点桥接（推断）\n历史可观测性与记忆窗口（推断）\n细胞背景适配（推断）",
+      "release_status": "Figshare v1 两份数值 ZIP 已验收。A1 使用三个筛选前癌细胞追踪重复，原始图像按申请提供。",
+      "limitations": "原论文已专门研究动态历史与终点的对应，BioWM需清晰新增统一评估问题。无法由固定终点得到未来真实纵向标签。",
+      "fields_to_audit": "三个筛选前 MATLAB 重复已按每 6 分钟一帧验收，按整重复留出，预测资格使用前 151 帧和当时观测。A3 已核对同细胞配对及蛋白读出，并验收 B03 和 B05，跨背景适配仍待审核。",
+      "study_name": "Deciphering the history of ERK activity from fixed-cell immunofluorescence measurements",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12095524/"
+      ],
+      "data_urls": [
+        "https://doi.org/10.6084/m9.figshare.27047617"
+      ],
+      "deduplication": "Nature Communications 2025, DOI10.1038/s41467-025-58348-7；活体/终点/代码合并1来源",
+      "year_note": "2025",
+      "role": "paired",
+      "catalog_row": 10,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Figshare-27047617-v1",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/S09.json",
+      "adapter": {
+        "entrypoint": "biowm.s09_adapter:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "Replicate",
+          "Well of Origin",
+          "same-cell source row"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "erk_same_cell_prefix"
+          },
+          "A3": {
+            "target": "paired",
+            "status": "ready",
+            "benchmarked_subvariant": "fret_to_paired_protein",
+            "ready_methods": ["B03", "B05", "B07"]
+          },
+          "B": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "erk_same_cell_prefix": [
+            "A1"
+          ],
+          "fret_to_paired_protein": [
+            "A3",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 5376.715494,
+        "max": 5376.715494,
+        "evidence": "metadata",
+        "scope": "两个数值 ZIP。分析代码另计，原显微图像按申请持有。",
+        "url": "https://doi.org/10.6084/m9.figshare.27047617.v1"
+      },
+      "independent_origin_id": "doi:10.6084/m9.figshare.27047617",
+      "audit_counts": {
+        "independent_experiments": 3,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 810296,
+        "paired_cells": null,
+        "samples": 288,
+        "prediction_windows": 1370225,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://api.figshare.com/v2/articles/27047617/versions/1",
+          "https://doi.org/10.6084/m9.figshare.27047617.v1"
+        ],
+        "scope": "两个数值 ZIP。分析代码另计，原显微图像按申请持有。",
+        "benchmark": [
+          {
+            "label": "处理后的配对数据",
+            "bytes": 5376715494,
+            "file_count": 2,
+            "files": {
+              "Data_files.zip": 4794734271,
+              "SourceData.zip": 581981223
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "代码与说明",
+            "bytes": 145388858,
+            "file_count": 2,
+            "files": {
+              "README.txt": 3200,
+              "Code_files.zip": 145385658
+            }
+          }
+        ],
+        "public_url": "https://doi.org/10.6084/m9.figshare.27047617.v1"
+      }
+    },
+    {
+      "id": "S10",
+      "name": "NFκB：Six Codons",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "论文有公开声明；文件字段待核",
+      "year": "2021",
+      "biological_process": "原代巨噬细胞NFκB刺激编码",
+      "observation_unit": "同一细胞NFκB活体轨迹；RNA不得默认逐细胞配对",
+      "intervention": "宿主及病原体来源多种配体/剂量与遗传背景",
+      "time_structure": "不同刺激后的连续活体响应；具体程序时长待审计",
+      "reported_scale": "待核；标题的6指6种动态特征，不是6数据集或6刺激",
+      "system": "小鼠原代巨噬细胞；mVenus-RelA报告小鼠及疾病/反馈相关背景",
+      "signals": "核内NFκB动态；另有独立单细胞RNA测量",
+      "reference_tasks": "刺激/剂量泛化（推断）\n背景适配（推断）\n动态特征与完整轨迹预测对照（推断）",
+      "release_status": "论文资源表明确Single cell NFκB signaling dynamics及Mendeley DOI10.17632/6wksmvh5p4.1；本轮未成功读取档案文件列表",
+      "limitations": "公开声明与实际文件可下载状态需分开记录。不能将6种codons当作6个独立研究或动作。",
+      "fields_to_audit": "作者代码把 26 个记录编号映射到 8 个采集日，覆盖 11,171 条轨迹，另有 374 条未标日期。已核论文的 5 分钟时钟。公开预处理代码使用整条轨迹拟合基线和筛选，仍需筛选前测量以及这一 MAT 子集确切的导出版本。",
+      "study_name": "Six distinct NFκB signaling codons convey discrete information to distinguish stimuli and enable appropriate macrophage responses",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8184127/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/6wksmvh5p4/1",
+        "https://github.com/Adewunmi91/information_theory/tree/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity"
+      ],
+      "deduplication": "Adelaja et al., Immunity 2021；动态/模型/RNA相关材料合并1来源；与2024同系统研究检查样本重用",
+      "year_note": "2021",
+      "role": "longitudinal",
+      "catalog_row": 11,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S10.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "animal"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "primary": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 85.551133,
+        "max": 85.551133,
+        "evidence": "metadata",
+        "scope": "作者公开的 BMDM 轨迹子集。nfkb.mat 包含 27 个实验编号、11,545 条实测轨迹，每条 255 帧。论文整套 12,203 条及重复映射仍待补齐。",
+        "url": "https://github.com/Adewunmi91/information_theory/tree/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "known_subset",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/6wksmvh5p4/files?folder_id=root&version=1",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8184127/",
+          "https://github.com/Adewunmi91/information_theory/tree/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity"
+        ],
+        "scope": "作者公开的 BMDM 轨迹子集。nfkb.mat 包含 27 个实验编号、11,545 条实测轨迹，每条 255 帧。论文整套 12,203 条及重复映射仍待补齐。",
+        "benchmark": [
+          {
+            "label": "作者 BMDM 轨迹子集",
+            "bytes": 85551133,
+            "file_count": 1,
+            "files": {
+              "nfkb.mat": 85551133
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [],
+        "public_url": "https://github.com/Adewunmi91/information_theory/tree/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity"
+      }
+    },
+    {
+      "id": "S11",
+      "name": "ERK：生长因子脉冲",
+      "role_label": "高不确定性候补",
+      "reference_review": "已核对全部 3 个图源 ZIP。逐帧因果测量与独立采集标识待补。",
+      "year": "2015",
+      "biological_process": "生长因子脉冲频率与ERK/细胞命运",
+      "observation_unit": "同一细胞ERK连续轨迹；命运是否同细胞配对待核",
+      "intervention": "EGF/NGF持续、单脉冲、双脉冲和多脉冲输入",
+      "time_structure": "明确的时间变化配体程序与不同脉冲间隔",
+      "reported_scale": "出版社图 1、3、4 的 34 张工作表共 1,532 个轨迹列。113 对轨迹列存在完全一致的连续片段，其中 112 对跨图。",
+      "system": "大鼠PC12细胞",
+      "signals": "EKAR2G FRET的ERK活细胞动态；另有命运终点",
+      "reference_tasks": "动作时序与频率泛化（若数据满足，推断）\n历史依赖（若数据满足，推断）\n动态到终点（仅在配对核实后，推断）",
+      "release_status": "图 1、3、4 的三份公开 ZIP 已完整归档并核对。工作表含两分钟网格的实测 FRET 比值，原始采集覆盖仍待核。",
+      "limitations": "论文 FRET ratio image analysis 按整段影片的时间平均图分割细胞，用固定区域测量前后帧。历史比值取决于全程画面。命运读出来自另行测量的 NS-1 实验，公开表缺逐细胞配对键。",
+      "fields_to_audit": "1,532 个轨迹列及 113 对精确重叠已逐项记录。正式同细胞前缀需要原始通道图像或按单帧重建的 ROI 比值，还需要独立采集映射。图 3 与图 4 的复用轨迹必须分在同一侧。",
+      "study_name": "Frequency modulation of ERK activation dynamics rewires cell fate",
+      "paper_urls": [
+        "https://link.springer.com/article/10.15252/msb.20156458"
+      ],
+      "data_urls": [
+        "https://link.springer.com/article/10.15252/msb.20156458#Sec25"
+      ],
+      "deduplication": "Ryu et al., Molecular Systems Biology 2015；图级source data计1来源",
+      "year_note": "2015",
+      "role": "reserve",
+      "catalog_row": 12,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S11.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "archive",
+        "effort": "待核",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "primary": [
+            "A1",
+            "A4",
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 7.229951,
+        "max": 7.229951,
+        "evidence": "metadata",
+        "scope": "三个图源 ZIP 的字节数。覆盖完整逐细胞轨迹或历史配对的程度待核。",
+        "url": "https://link.springer.com/article/10.15252/msb.20156458#Sec25"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "known_subset",
+        "source_urls": [
+          "https://link.springer.com/article/10.15252/msb.20156458#Sec25"
+        ],
+        "scope": "三个图源 ZIP 的字节数。覆盖完整逐细胞轨迹或历史配对的程度待核。",
+        "benchmark": [
+          {
+            "label": "图 1、3、4 源数据",
+            "bytes": 7229951,
+            "file_count": 3,
+            "files": {
+              "source data for figure 1 · 44320_2015_BFMSB156458_MOESM8_ESM.zip": 5481620,
+              "source data for figure 3 · 44320_2015_BFMSB156458_MOESM9_ESM.zip": 316324,
+              "source data for figure 4 · 44320_2015_BFMSB156458_MOESM10_ESM.zip": 1432007
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "S12",
+      "name": "p53：周期驱动",
+      "role_label": "高不确定性候补",
+      "reference_review": "Zenodo 软件包已校验；实测输入需向作者取得",
+      "year": "2024",
+      "biological_process": "p53振荡器的周期外源驱动",
+      "observation_unit": "同一细胞连续轨迹",
+      "intervention": "周期性nutlin输入及不同驱动周期/强度条件",
+      "time_structure": "周期外源输入引起的p53锁相/多稳态动态",
+      "reported_scale": "Zenodo 软件包实测 2,916,505 字节，已通过 MD5 和 ZIP 完整性核验，共 28 个文件；实测轨迹数量仍待核。",
+      "system": "人MCF7细胞",
+      "signals": "p53-YFP活细胞时间序列",
+      "reference_tasks": "周期动作条件未来预测（数据确认后，推断）\n驱动频率泛化（数据确认后，推断）\n历史/相位状态推断（数据确认后，推断）",
+      "release_status": "Zenodo 公开包已归档。两个实验分析 notebook 从外部读取 p53 轨迹和条件表，包内只有代码、分析笔记本与渲染图。论文资源可用性声明实测数据按申请共享。",
+      "limitations": "当前公开包缺少分析所读的原始轨迹 TXT、实验条件表和采集批次键。已渲染图可用于定性核对。",
+      "fields_to_audit": "取得实测 p53 TXT 和实验条件表后，核对细胞、采集批次和时间轴，并核对整轨平滑对预测前缀的影响。公开包审计保存在 data/manifests/S12.release-audit.json。",
+      "study_name": "Entrainment and multi-stability of the p53 oscillator in human cells",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894796/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/13338246"
+      ],
+      "deduplication": "Jiménez et al., Cell Systems 2024；GitHub/Zenodo代码快照计1来源",
+      "year_note": "2024",
+      "role": "reserve",
+      "catalog_row": 13,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S12.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "archive",
+        "effort": "待核",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "primary": [
+            "A1",
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": null,
+        "max": null,
+        "evidence": "unknown",
+        "scope": "正式文章说明实测数据按申请共享。Zenodo v1.0 为软件包。",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894796/"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "unknown",
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894796/",
+          "https://zenodo.org/records/13338246"
+        ],
+        "scope": "正式文章说明实测数据按申请共享。Zenodo v1.0 为软件包。",
+        "benchmark": [],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "公开软件 ZIP",
+            "bytes": 2916505,
+            "file_count": 1,
+            "files": {
+              "AlessandraLucchetti/EntrainmentAndMulti-stabilityInTheP53OscillatorySystem-v1.0.zip": 2916505
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "name": "胰岛 Ca²⁺：遗传背景",
+      "role_label": "组织/测量范围扩展",
+      "reference_review": "官方字段说明已核；未完整验收",
+      "year": "2023",
+      "biological_process": "胰岛钙振荡与遗传背景",
+      "observation_unit": "胰岛ROI级纵向轨迹；不是单β细胞轨迹",
+      "intervention": "葡萄糖/氨基酸/GIP相关4类刺激条件",
+      "time_structure": "刺激过程的连续胰岛Ca2+响应；具体程序与切换时刻待审计",
+      "reported_scale": "8遗传品系、4刺激条件；定量raw_data.zip约123.44MB，原始电影另有大体积文件无需先下载",
+      "system": "小鼠离体胰岛；8种遗传品系",
+      "signals": "Fura Red Ca2+比率时间序列，使用 ROI 荧光均值的 Fura_bound/Fura_free",
+      "reference_tasks": "遗传背景适配（推断）\n刺激条件时间预测（推断）\n跨尺度扩展（推断）",
+      "release_status": "Dryad v7 版本包已恢复并验收与 v9 同一 SHA-256 的 ROI 定量 ZIP。列入胰岛尺度扩展。",
+      "limitations": "作者README提醒NIS_fura_ratio有问题，分析应使用Excel_fura_ratio；部分实验有采集中断/背景修正。胰岛层级不可与单细胞混计。",
+      "fields_to_audit": "定量 ZIP 内 75 个工作簿与作者索引按文件名完全对应。78 对原始通道中 76 对时钟及 ROI 列一致，包含一个经比值复核的 488 通道别名。其余两对分别定位到一个缺失帧及 739 行同值重复。已按时间和值关联作者的部分 MATLAB 分析片段。正式划分仍需操作者的逐 ROI 分组和采集阶段切换记录。",
+      "study_name": "Novel regulators of islet function identified from genetic variation in mouse islet Ca2+ oscillations",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547476/"
+      ],
+      "data_urls": [
+        "https://datadryad.org/dataset/doi:10.5061/dryad.j0zpc86jc",
+        "https://doi.org/10.5281/zenodo.7776210",
+        "https://doi.org/10.5281/zenodo.7776230"
+      ],
+      "deduplication": "2023胰岛Ca2+遗传变异原始研究；Dryad原始数值与Zenodo处理/代码计1来源",
+      "year_note": "2023",
+      "role": "scope",
+      "catalog_row": 14,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S13.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "xlsx",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "animal",
+          "experiment",
+          "roi"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "islet_roi": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 123.435557,
+        "max": 123.435557,
+        "evidence": "metadata",
+        "scope": "Dryad v9。基准主包计 ROI 定量 ZIP。四个原始显微电影 TAR 与电影索引单列。",
+        "url": "https://doi.org/10.5061/dryad.j0zpc86jc"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://datadryad.org/api/v2/versions/257535/files",
+          "https://doi.org/10.5061/dryad.j0zpc86jc"
+        ],
+        "scope": "Dryad v9。基准主包计 ROI 定量 ZIP。四个原始显微电影 TAR 与电影索引单列。",
+        "benchmark": [
+          {
+            "label": "胰岛 ROI 定量 ZIP",
+            "bytes": 123435557,
+            "file_count": 1,
+            "files": {
+              "raw_data.zip": 123435557
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [
+          {
+            "label": "电影 TAR 与索引",
+            "bytes": 81458131490,
+            "file_count": 5,
+            "files": {
+              "raw_movie_index.xlsx": 16930,
+              "raw_movies_part1.tar": 24933847040,
+              "raw_movies_part2.tar": 19764418560,
+              "raw_movies_part3.tar": 19565844480,
+              "raw_movies_part4.tar": 17194004480
+            }
+          }
+        ],
+        "excluded_assets": [
+          {
+            "label": "说明文档",
+            "bytes": 134912,
+            "file_count": 2,
+            "files": {
+              "README.docx": 92516,
+              "README.md": 42396
+            }
+          }
+        ],
+        "public_url": "https://doi.org/10.5061/dryad.j0zpc86jc"
+      }
+    },
+    {
+      "id": "S14",
+      "name": "视网膜 Ca²⁺：光响应",
+      "role_label": "组织/测量范围扩展",
+      "reference_review": "论文有公开声明；文件字段待核",
+      "year": "2019",
+      "biological_process": "视网膜细胞对外源光输入的钙动态",
+      "observation_unit": "细胞×成像trial纵向轨迹",
+      "intervention": "外源光刺激与发育/耦合相关条件；完整干预表待核",
+      "time_structure": "每段公开对照影片 1,370 帧，采样率 1.48 Hz。表中有十段光刺激的起止帧。",
+      "reported_scale": "Mendeley v2 的 neurons 表含 625 条可按 date、mouse_id 和 neuron_id 唯一识别的轨迹，跨 4 个采集日。",
+      "system": "小鼠离体发育中视网膜",
+      "signals": "单细胞Ca2+荧光时间序列",
+      "reference_tasks": "外源光动作条件预测（数据确认后，推断）\n发育背景适配（数据确认后，推断）",
+      "release_status": "主 MAT、数据说明和作者示例脚本均已按 Mendeley v2 文件清单验证。",
+      "limitations": "作者在 ROI 平均之前用整段影片的逐像素时间中位数归一化。导出的 ROI 均值无法消除这一全程依赖。",
+      "fields_to_audit": "日期、小鼠 ID、神经元 ID、对照轨迹和光刺激帧已核。正式前缀预测需要原始影片或独立的因果归一化 ROI 轨迹。",
+      "study_name": "Gap junction coupling shapes the encoding of light in the developing retina",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6927338/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/ddsj9pjhf6"
+      ],
+      "deduplication": "2019视网膜光编码原始研究；Mendeley及FellerLabCodeShare/ipRGC-development-project计1来源",
+      "year_note": "2019",
+      "role": "scope",
+      "catalog_row": 15,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S14.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "mat",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "animal",
+          "retina",
+          "experiment"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "primary": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 11.22796,
+        "max": 11.22796,
+        "evidence": "metadata",
+        "scope": "Mendeley v2 的神经元记录 MAT。",
+        "url": "https://data.mendeley.com/datasets/ddsj9pjhf6/2"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/ddsj9pjhf6/files?folder_id=root&version=2"
+        ],
+        "scope": "Mendeley v2 的神经元记录 MAT。",
+        "benchmark": [
+          {
+            "label": "神经元数值 MAT",
+            "bytes": 11227960,
+            "file_count": 1,
+            "files": {
+              "calcium_imaging_of_neonatal_retina - V2.mat": 11227960
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "代码与版次说明",
+            "bytes": 156797,
+            "file_count": 2,
+            "files": {
+              "explore_dataset.m": 2452,
+              "Guide to the dataset (Version 2).pdf": 154345
+            }
+          }
+        ],
+        "public_url": "https://data.mendeley.com/datasets/ddsj9pjhf6/2"
+      }
+    },
+    {
+      "id": "S15",
+      "name": "ERK-KTR：CDK2校正",
+      "role_label": "组织/测量范围扩展",
+      "reference_review": "仅公开示例；全量需申请",
+      "year": "2025",
+      "biological_process": "ERK-KTR的CDK2交叉敏感与校正",
+      "observation_unit": "示例单细胞时间序列；全量是否公开待核",
+      "intervention": "用于分辨ERK与CDK2交叉影响的条件；具体程序待核",
+      "time_structure": "活细胞报告器随时间变化；程序表待核",
+      "reported_scale": "三份公开示例含 17,988 个谱系轨迹行，每行 192 帧；额外轨迹需申请。",
+      "system": "哺乳动物细胞；具体各实验细胞系待核",
+      "signals": "ERK-KTR与CDK2相关报告信号",
+      "reference_tasks": "观测模型/报告器校正（推断）\n测量失真鲁棒性（推断）",
+      "release_status": "Zenodo 167,804,044 字节公开整包已校验，含 25 个文件、3 份与主清单逐字节相同的样例和 5 份校正结果。额外实验轨迹需申请；现有样例用于测量 QC。",
+      "limitations": "作者沿母女谱系拼接公开轨迹、平滑整条序列后按全程 CDK2 统计筛选。样例 MAT 缺原始细胞 ID 和实验分组，适用于报告器 QC。",
+      "fields_to_audit": "如扩展到正式前缀预测，需核对未经平滑的帧、谱系及实验分组，保证预测起点只使用当时可见的数据。",
+      "study_name": "CDK2 activity crosstalk on the ERK kinase translocation reporter can be resolved computationally",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479168/"
+      ],
+      "data_urls": [
+        "https://github.com/tiho9814/matlab_KTR_correction",
+        "https://doi.org/10.5281/zenodo.14218154"
+      ],
+      "deduplication": "2025ERK-KTR/CDK2校正研究；GitHub与Zenodo14218154为同一来源",
+      "year_note": "2025",
+      "role": "scope",
+      "catalog_row": 16,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/S15.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "mat",
+        "effort": "待核",
+        "group_keys_to_audit": [
+          "experiment",
+          "cell_id"
+        ],
+        "tasks": {
+          "QC": {
+            "target": "measurement",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "example_measurement_correction": [
+            "QC"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 59.153272,
+        "max": 59.153272,
+        "evidence": "metadata",
+        "scope": "公开 QC 样例。三份源测量 MAT 入主包，五份作者校正结果独立列为可选参照。论文的全量轨迹仍未知。",
+        "url": "https://github.com/tiho9814/matlab_KTR_correction/tree/a251a6edf1c2a81a99dff6f61b1c64adcbaed02c"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "known_subset",
+        "source_urls": [
+          "https://github.com/tiho9814/matlab_KTR_correction/tree/a251a6edf1c2a81a99dff6f61b1c64adcbaed02c"
+        ],
+        "scope": "公开 QC 样例。三份源测量 MAT 入主包，五份作者校正结果独立列为可选参照。论文的全量轨迹仍未知。",
+        "benchmark": [
+          {
+            "label": "原始示例定量文件",
+            "bytes": 59153272,
+            "file_count": 3,
+            "files": {
+              "dataset/Dab.mat": 19969021,
+              "dataset/Dab_PF3600.mat": 18029327,
+              "dataset/Dab_Tra.mat": 21154924
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "同批样例的校正版",
+            "bytes": 100253957,
+            "file_count": 5,
+            "files": {
+              "dataset/Dab_PF3600_corrected.mat": 18032385,
+              "dataset/Dab_PF3600_corrected_nonlinear.mat": 18808198,
+              "dataset/Dab_Tra_corrected.mat": 21150361,
+              "dataset/Dab_corrected.mat": 19963787,
+              "dataset/Dab_corrected_nonlinear.mat": 22299226
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "M01",
+      "name": "Granados：酵母环境响应",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "Sfp1 子集的逐帧测量、实际时钟、六个独立采集日和 A1 复跑已验收。",
+      "year": "2018",
+      "biological_process": "环境转换后的转录因子核定位与应激响应",
+      "observation_unit": "同一细胞随时间追踪；不同转录因子主要分属不同reporter菌株，并非同细胞10维状态",
+      "intervention": "微流控培养基切换：碳源、渗透、氧化应激类型及强度；预设开环输入",
+      "time_structure": "实际时间数组times；origin标记实际换液时刻；主要为阶跃应激前后时序",
+      "reported_scale": "10种TF；主应激类型比较有2个生物重复，Sfp1相关实验有6个不同日期重复（不可推广为所有条件6重复）；整体细胞数待文件汇总",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "荧光强度、核定位；10种转录因子，部分双色配对实验",
+      "reference_tasks": "可推断：动作条件下状态预测、应激类型/强度泛化、有限观测的状态更新、重复实验外推",
+      "release_status": "爱丁堡仓储七份数值 JSON 均已归档及校验。Sfp1 六日重复已完成评测。",
+      "limitations": "JSON行=cell、列=time；缺失=null；已核字段median、max5、nucLoc、nucLocNorm、origin、times、imBackground；层级包含strain/stress/magnitude/replicate/channel。不能把分株TF拼成同细胞联合状态。主要阶跃输入不代表有丰富任意动作序列。预测任务应检查全轨迹归一化造成的信息泄漏。",
+      "fields_to_audit": "下载JSON，统计独立实验、细胞和时长；用median/max5重算因果可用归一化；按实验/replicate拆分；核对双色配对ID与fig2重复来源。README：https://datashare.ed.ac.uk/server/api/core/bitstreams/c779e1c9-0b73-4824-8dae-e5f7fc39f212/content",
+      "study_name": "Distributed and dynamic intracellular organization of extracellular information in yeast（Granados et al., PNAS）",
+      "paper_urls": [
+        "https://doi.org/10.1073/pnas.1716659115"
+      ],
+      "data_urls": [
+        "https://datashare.ed.ac.uk/items/82d65e34-a1a2-4a8d-9bc7-b72d14b80111",
+        "https://doi.org/10.7488/ds/2214"
+      ],
+      "deduplication": "Granados2018_DataShare2214；fig2_stress_type_expts与replicate文件中第一重复重叠，需去重",
+      "year_note": "2018",
+      "role": "longitudinal",
+      "catalog_row": 17,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "Edinburgh-DataShare-2214-2018-06-05",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/M01.json",
+      "adapter": {
+        "entrypoint": "biowm.m01_a4:adapter",
+        "status": "ready",
+        "source_format": "json",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "acquisition_day",
+          "experiment",
+          "strain"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.m01_benchmark",
+            "benchmarked_subvariant": "sfp1_carbon_replicates"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "sfp1_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "sfp1_carbon_replicates": [
+            "A1"
+          ],
+          "sfp1_origin_frame_reveal": [
+            "A4"
+          ],
+          "single_reporter_strains": [
+            "A1",
+            "A4",
+            "B"
+          ],
+          "verified_two_color_subset": [
+            "A1",
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 117.023876,
+        "max": 117.023876,
+        "evidence": "metadata",
+        "scope": "爱丁堡仓储页面内的原始 bitstream sizeBytes，七份数值 JSON。",
+        "url": "https://datashare.ed.ac.uk/items/82d65e34-a1a2-4a8d-9bc7-b72d14b80111"
+      },
+      "independent_origin_id": "doi:10.7488/ds/2214",
+      "audit_counts": {
+        "independent_experiments": 6,
+        "conditions": 1,
+        "action_programs": 1,
+        "cells": 903,
+        "paired_cells": null,
+        "samples": 6,
+        "prediction_windows": 19866,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://datashare.ed.ac.uk/items/82d65e34-a1a2-4a8d-9bc7-b72d14b80111"
+        ],
+        "scope": "爱丁堡仓储页面内的原始 bitstream sizeBytes，七份数值 JSON。",
+        "benchmark": [
+          {
+            "label": "全部实测 JSON",
+            "bytes": 117023876,
+            "file_count": 7,
+            "files": {
+              "fig1_sfp1_replicates.json": 4178902,
+              "fig2_stress_type_expts.json": 27014075,
+              "fig2_stress_type_replicates.json": 14360462,
+              "fig3_stress_level_expts.json": 51227456,
+              "figS1_nuclear_marker_expts.json": 4062841,
+              "figS7_rich_to_rich_expts.json": 7280122,
+              "figS19_two_colour_expts.json": 8900018
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "M02",
+      "name": "Julou：碳源切换与记忆",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "36 次采集的 MoMA 长度轨迹、三分钟时钟以及 A1 与 A4 的六折独立复跑已验收。",
+      "year": "2020",
+      "biological_process": "乳糖诱导、碳源转换、环境历史与生长恢复",
+      "observation_unit": "Dual Input Mother Machine内同一细胞追踪",
+      "intervention": "预设葡萄糖/乳糖环境切换及重复暴露；不同预培养背景与菌株条件；开环",
+      "time_structure": "完整显微镜时序处理结果；条件表关联不同培养和输入安排",
+      "reported_scale": "官方归档称36个独立实验；处理数据压缩包111.4MB；条件xlsx 51.7KB",
+      "system": "Escherichia coli",
+      "signals": "LacZ-GFP、细胞长度/生长及诱导时间",
+      "reference_tasks": "可推断：历史条件下未来响应预测、重复暴露的记忆、状态依赖的诱导/生长迟滞、背景迁移",
+      "release_status": "公开处理数据档案、条件表、代码及IDR显微图像来源；文件列表和实验数已核，轨迹字段待实际读取",
+      "limitations": "论文S1 CSV是诱导迟滞摘要，不能当完整动态轨迹；完整轨迹应取Zenodo处理档案或R环境。36个实验不等于36种独立动作程序；应按真实程序与实验批次分别计数。",
+      "fields_to_audit": "实验条件表与轨迹归档的采集键已核实。谱系约束的干预预测和前作复用核验待补。",
+      "study_name": "Subpopulations of sensorless bacteria drive fitness in fluctuating environments（Julou et al., PLOS Biology）",
+      "paper_urls": [
+        "https://doi.org/10.1371/journal.pbio.3000952",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7738171/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/3894719",
+        "https://doi.org/10.5281/zenodo.3894719",
+        "https://doi.org/10.17867/10000149",
+        "https://github.com/julou/MoM_lacInduction/releases/tag/plos"
+      ],
+      "deduplication": "Julou2020_lacInduction_Zenodo3894719；部分2015年11月前实验来自前作，不能再按前作重复计独立来源",
+      "year_note": "2020",
+      "role": "longitudinal",
+      "catalog_row": 18,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "Zenodo-3894719-v1",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/M02.json",
+      "adapter": {
+        "entrypoint": "biowm.m02_benchmark:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "acquisition",
+          "experiment",
+          "lineage"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.m02_benchmark",
+            "benchmarked_subvariant": "carbon_switch_lineage"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.m02_a4",
+            "benchmarked_subvariant": "moma_length_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "carbon_switch_lineage": [
+            "A1",
+            "B"
+          ],
+          "moma_length_origin_frame_reveal": [
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 111.493706,
+        "max": 111.493706,
+        "evidence": "metadata",
+        "scope": "处理后的实验包和条件表。IDR 原图像按另一口径。",
+        "url": "https://zenodo.org/records/3894719"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.3894719",
+      "audit_counts": {
+        "independent_experiments": 36,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 117565,
+        "paired_cells": null,
+        "samples": 1057,
+        "prediction_windows": 741011,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/3894719"
+        ],
+        "scope": "处理后的实验包和条件表。IDR 原图像按另一口径。",
+        "benchmark": [
+          {
+            "label": "处理包及条件表",
+            "bytes": 111493706,
+            "file_count": 2,
+            "files": {
+              "Julou_2020_lacInduction_GL_Preproc.tar.gz": 111442020,
+              "Julou_2020_lacInduction_assays.xlsx": 51686
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "发布的文件索引",
+            "bytes": 81229,
+            "file_count": 1,
+            "files": {
+              "Julou_2020_lacInduction_GL_Preproc_fileList.txt": 81229
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "M03",
+      "name": "Bergen：双TF与生长恢复",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "A1 同细胞双 TF 任务已验收；A3 和 A4 待实现",
+      "year": "2022",
+      "biological_process": "盐应激前状态、转录调控与生长恢复",
+      "observation_unit": "同一细胞时序；生长尺寸部分以1或2细胞起始微菌落为单位",
+      "intervention": "预设盐应激阶跃，明确应激前、中、适应期；开环",
+      "time_structure": "每6分钟；AGY1328为37时间点；AGY1813为43或45时间点；T01–T12应激前，T13起应激后",
+      "reported_scale": "两套公开逐细胞xlsx；各标明3个replicate；37与43/45时间点；文件约301.4KB和451.6KB；细胞总数未核",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "同细胞Msn2-mCherry、Dot6-GFP，第二菌株另有Ctt1-iRFP；细胞/微菌落大小、生长、周期",
+      "reference_tasks": "可推断：历史状态增益、联合状态预测、生长恢复预测、观测更新、跨重复实验泛化",
+      "release_status": "出版社两份 v2 XLSX 已校验并解析；两株酵母共 449 个细胞、6 个菌株×重复实验组，A1 冻结 3 折与 2024 个预测窗口",
+      "limitations": "两TF为真实同细胞联合测量，区别于Granados分株；但动作多样性较低。微菌落生长不能伪装为独立单细胞生长。原表post_stress_growth、峰值/AUC、部分G0判定使用未来信息，不可作为预测起点已知状态。",
+      "fields_to_audit": "下载2个xlsx并统计细胞；按replicate和colony分组拆分；剔除未来定义特征；从逐时间读出重新构建预测标签。",
+      "study_name": "Modeling single-cell phenotypes links yeast stress acclimation to transcriptional repression and pre-stress cellular states（Bergen et al., eLife）",
+      "paper_urls": [
+        "https://doi.org/10.7554/eLife.82017",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9678356/"
+      ],
+      "data_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9678356/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/9678356/bin/elife-82017-data1.xlsx",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/9678356/bin/elife-82017-data2.xlsx"
+      ],
+      "deduplication": "Bergen2022_eLife82017；两菌株和多附件同属一个原始研究来源",
+      "year_note": "2022",
+      "role": "longitudinal",
+      "catalog_row": 19,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "eLife-source-data-v2",
+      "license": "CC BY 4.0",
+      "local_manifest": "data/manifests/M03.json",
+      "adapter": {
+        "entrypoint": "biowm.bergen:adapter",
+        "status": "ready",
+        "source_format": "xlsx",
+        "effort": "低",
+        "group_keys_to_audit": [
+          "replicate",
+          "colony"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "same_cell_signals": [
+            "A1",
+            "A4"
+          ],
+          "verified_cell_to_colony_link": [
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 0.771109,
+        "max": 0.771109,
+        "evidence": "metadata",
+        "scope": "出版社 API 指向的两份 v2 XLSX。",
+        "url": "https://elifesciences.org/articles/82017"
+      },
+      "independent_origin_id": "doi:10.7554/eLife.82017",
+      "audit_counts": {
+        "independent_experiments": 6,
+        "conditions": null,
+        "action_programs": 1,
+        "cells": 449,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": 2024,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://api.elifesciences.org/articles/82017"
+        ],
+        "scope": "出版社 API 指向的两份 v2 XLSX。",
+        "benchmark": [
+          {
+            "label": "两个数值工作簿",
+            "bytes": 771109,
+            "file_count": 2,
+            "files": {
+              "elife-82017-data1-v2.xlsx": 308627,
+              "elife-82017-data2-v2.xlsx": 462482
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [],
+        "public_url": "https://elifesciences.org/articles/82017"
+      }
+    },
+    {
+      "id": "M04",
+      "name": "Msn2：14种光输入程序",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "全部 79 份主 MAT 已校验。A2 使用跨全部 31 日的共同报告背景；A1 的跨帧身份仍缺。",
+      "year": "2023",
+      "biological_process": "光控Msn2核定位与启动子动态解码",
+      "observation_unit": "显微文件记录逐帧细胞检测和视野时钟；流式子集另存。显微发布表的 ID 只标识单次检测。",
+      "intervention": "预设光照程序改变Msn2动态；幅度、持续时长和脉冲模式；开环",
+      "time_structure": "14种光程序，记录实测井时钟；可对应的相邻帧时间间隔为 2.388 至 5.018 分钟。",
+      "reported_scale": "12种reporter strains × 14种光程序；3个生物重复；论文每条件约100–600细胞的汇总，不据此推算全研究精确细胞总数",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "Msn2核定位和报告基因荧光；另有流式测量",
+      "reference_tasks": "可推断：外源程序条件预测、程序形状泛化、启动子/结合亲和力背景迁移、动态到表达映射",
+      "release_status": "已校验并解析 79 份显微主 MAT，包含 31 个采集日期、2,528 个井/视野记录及 27,555,759 条细胞检测记录。流式数据独立登记。",
+      "limitations": "原论文部分建模用跨实验汇总的TF曲线，不能默认发表的所有TF/输出曲线逐细胞配对；应审计raw numeric表。仅能评价实际覆盖的光程序，不能据此声称任意控制最优性。",
+      "fields_to_audit": "Mendeley 的 79 个公开数据件已逐项与验收清单比对，Zenodo 软件包已独立校验。全量 2,528 个井/视野中的 27,555,759 个 ID 在各自视野均仅出现一帧。同细胞任务需要跨帧映射或源 ND2 影像。共同报告背景的 A2 已按日分两折，361 个窗口达到每帧最少 32 条合格记录。",
+      "study_name": "Transcription factor localization dynamics and DNA binding drive distinct promoter interpretations（Sweeney & McClean, Cell Reports）",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.celrep.2023.112426",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10292158/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/gfjz9zktjw/1",
+        "https://doi.org/10.17632/gfjz9zktjw.1",
+        "https://doi.org/10.5281/zenodo.7789847",
+        "https://doi.org/10.17632/x938j5mmyc.2"
+      ],
+      "deduplication": "Sweeney2023_Msn2_light_sweep；2024 STAR Protocols是配套协议/同一数据，不能再计独立来源",
+      "year_note": "2023",
+      "role": "longitudinal",
+      "catalog_row": 20,
+      "priority": "followup",
+      "source_review": "accepted",
+      "source_version": "Mendeley-gfjz9zktjw-v1",
+      "license": "Mendeley public release",
+      "local_manifest": "data/manifests/M04.json",
+      "adapter": {
+        "entrypoint": "biowm.m04_benchmark:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "strain",
+          "program"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready",
+            "measurement": "reporter_fluorescence",
+            "benchmark_module": "biowm.m04_benchmark",
+            "benchmarked_subvariant": "unpaired_fluorescence_well_clock"
+          },
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "unpaired_fluorescence_well_clock": [
+            "A2"
+          ],
+          "live_imaging": [
+            "A1",
+            "A4",
+            "B"
+          ],
+          "verified_same_cell_output": [
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 9565.513867,
+        "max": 9565.513867,
+        "evidence": "metadata",
+        "scope": "论文主记录的 79 个 MAT。配套协议数据与脚本单列在排除口径，避免把同研究入口相加。",
+        "url": "https://data.mendeley.com/datasets/gfjz9zktjw/1"
+      },
+      "independent_origin_id": "doi:10.17632/gfjz9zktjw.1",
+      "audit_counts": {
+        "independent_experiments": 31,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": 200,
+        "prediction_windows": 361,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/gfjz9zktjw/files?folder_id=root&version=1"
+        ],
+        "scope": "论文主记录的 79 个 MAT。配套协议数据与脚本单列在排除口径，避免把同研究入口相加。",
+        "benchmark": [
+          {
+            "label": "论文主归档 MAT",
+            "bytes": 9565513867,
+            "file_count": 79
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "配套协议的两份 MAT",
+            "bytes": 722611867,
+            "file_count": 2,
+            "files": {
+              "data.mat": 722611349,
+              "gate_20210114_0_experiment_calibration_controls_yMM1454.mat": 518
+            }
+          },
+          {
+            "label": "Zenodo 分析脚本",
+            "bytes": 254785,
+            "file_count": 1,
+            "files": {
+              "mccleanlab/light_sweep_experiments-v1.zip": 254785
+            }
+          }
+        ],
+        "public_url": "https://data.mendeley.com/datasets/gfjz9zktjw/1"
+      }
+    },
+    {
+      "id": "M05",
+      "name": "Crz1：光控动态解码",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "论文有公开声明；文件字段待核",
+      "year": "2020",
+      "biological_process": "CLASP控制Crz1核转位及不同启动子的时序解码",
+      "observation_unit": "显微部分为活细胞动态；其他检测是不同采样单位，需分开",
+      "intervention": "外源预设连续或脉冲光照；不同TF表达背景；开环",
+      "time_structure": "连续与脉冲输入对照，文章验证动态模式影响表达；完整程序计数和采样网格待读取",
+      "reported_scale": "已索引全量 14 个归档。图一包含 34 组荧光矩阵，其中 32 组核与胞质矩阵同形。图一 E 已验收 12 组明确半分钟采样的矩阵、500 列有读数的轨迹，两个采集组轮流留出，共 457 列轨迹和 2,530 个窗口有可评分真值。",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "Crz1核定位与目标基因表达；另有流式、RNA-seq、ChIP-qPCR",
+      "reference_tasks": "可推断：动态模式条件预测、输入时间积分之外的历史效应、启动子背景适配、输入模式泛化",
+      "release_status": "论文明确公开显微测量、流式、RNA-seq/ChIP-qPCR数值及模型结果；原始显微图像和部分模型结果因大小未公开；表级结构待核",
+      "limitations": "不能把所有检测类型拼成同细胞联合状态；目标表达轨迹与核定位的逐细胞配对范围待核。未来输入选择应限制在覆盖范围，未公开原始图像不代表无公开数值。",
+      "fields_to_audit": "图一 E 的半分钟记录按作者 notebook 统一归到四月和 5 月 29 日的采集组。继续核对其他图和图一剩余矩阵的原始时钟、细胞列与光漂白预处理。A3、A4、B 继续核对细胞配对、采集组与动作元数据。",
+      "study_name": "Optogenetic Control Reveals Differential Promoter Interpretation of Transcription Factor Nuclear Translocation Dynamics（Chen, Osimiri et al., Cell Systems）",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.cels.2020.08.009",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7648432/"
+      ],
+      "data_urls": [
+        "https://data.mendeley.com/datasets/jxjnjmmj83/1",
+        "https://doi.org/10.17632/jxjnjmmj83.1",
+        "https://github.com/lindseyo/CLASP-Crz1"
+      ],
+      "deduplication": "ChenOsimiri2020_CLASP_Crz1；虽与后续Msn2研究使用相关光控工具，实验数据来源独立",
+      "year_note": "2020",
+      "role": "longitudinal",
+      "catalog_row": 21,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Mendeley-jxjnjmmj83-v1",
+      "license": "Mendeley public release",
+      "local_manifest": "data/manifests/M05.json",
+      "adapter": {
+        "entrypoint": "biowm.m05_a4:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "strain",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.m05_benchmark",
+            "benchmarked_subvariant": "figure1e_same_cell_enrichment"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "figure1e_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08"]
+          },
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "figure1e_same_cell_enrichment": [
+            "A1"
+          ],
+          "figure1e_origin_frame_reveal": [
+            "A4"
+          ],
+          "live_imaging": [
+            "A4",
+            "B"
+          ],
+          "verified_same_cell_output": [
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 7039.114265,
+        "max": 7039.114265,
+        "evidence": "metadata",
+        "scope": "作者发布的 14 个图源和验证 ZIP。包内含不同模态及衍生分析，保留逐文件容量。",
+        "url": "https://data.mendeley.com/datasets/jxjnjmmj83/1"
+      },
+      "independent_origin_id": "doi:10.17632/jxjnjmmj83.1",
+      "audit_counts": {
+        "independent_experiments": 2,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 500,
+        "paired_cells": null,
+        "samples": 12,
+        "prediction_windows": 2530,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://data.mendeley.com/public-api/datasets/jxjnjmmj83/files?folder_id=root&version=1"
+        ],
+        "scope": "作者发布的 14 个图源和验证 ZIP。包内含不同模态及衍生分析，保留逐文件容量。",
+        "benchmark": [
+          {
+            "label": "主图和补图数值附件",
+            "bytes": 7039114265,
+            "file_count": 14,
+            "files": {
+              "Figure1_Data.zip": 525505,
+              "Figure2_Data.zip": 550714351,
+              "Figure3_Data.zip": 1760801,
+              "Figure4_Data.zip": 12526540,
+              "Figure5_Data.zip": 1975953777,
+              "Figure6_Data.zip": 2897765105,
+              "STARproof_FigureSM1C.zip": 91567943,
+              "SuppFig1_Data.zip": 454252597,
+              "SuppFig2_Data.zip": 37637,
+              "SuppFig3_Data.zip": 317605181,
+              "SuppFig4_Data.zip": 13546472,
+              "SuppFig5_Data.zip": 560369580,
+              "SuppFig6_Data.zip": 54391840,
+              "SuppFig7_Data.zip": 108096936
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "说明文件",
+            "bytes": 738,
+            "file_count": 1,
+            "files": {
+              "MendeleyData_ReadMe.txt": 738
+            }
+          }
+        ],
+        "public_url": "https://data.mendeley.com/datasets/jxjnjmmj83/1"
+      }
+    },
+    {
+      "id": "M06",
+      "name": "HOG × 葡萄糖：双输入相位",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "公开档案/文件清单已核；未完整验收",
+      "year": "2024",
+      "biological_process": "双输入时序相位、HOG应答、细胞生长与存活",
+      "observation_unit": "部分为同细胞显微时序，部分为样本/群体测量；公开档案中逐文件单位待核",
+      "intervention": "预设周期渗透刺激×葡萄糖可用性；同相/交替等相位关系；WT及应激通路突变背景；开环",
+      "time_structure": "周期双输入，适于研究输入先后/相位和历史；精确输入网格待source data映射",
+      "reported_scale": "主 ZIP 已校验，含 35 份数据表、36 份汇总表。16 份数据表拥有实验、视野、帧三个字段，其中两份互为字节级重复。图 6–7 的荧光与面积表给出视野均值、标准差和计数，逐细胞轨迹数量待核。",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "Hog1核富集、细胞大小、分裂/增殖、生存以及转录响应等不同读出",
+      "reference_tasks": "可推断：双输入序列/相位泛化、动态表型预测、基因型背景泛化、死亡事件/生长恢复预测",
+      "release_status": "公开样本级source data及R代码，已核实官方归档文件清单；完整同细胞轨迹对应关系尚待检查",
+      "limitations": "公开全部样本值不等于每个图都提供完整逐细胞episode；群体转录读出与单细胞表型不能随意配对。需要先确认哪些文件支持连续预测，哪些仅支持动态协议到终点结果。",
+      "fields_to_audit": "官方 Zenodo 主 ZIP、配套 R 脚本及期刊图 6、图 7 附件均已核对。期刊八个文件与 Zenodo 对应文件逐字节一致，时序表以视野聚合且缺少跨帧细胞标识。正式同细胞任务需原始追踪 CSV。新生细胞数及瞬时生长率使用下一帧信息。",
+      "study_name": "Yeast cell responses and survival during periodic osmotic stress are controlled by glucose availability（Duveau et al., eLife）",
+      "paper_urls": [
+        "https://doi.org/10.7554/eLife.88750",
+        "https://elifesciences.org/articles/88750",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990491/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/10471016",
+        "https://doi.org/10.5281/zenodo.10471016"
+      ],
+      "deduplication": "Duveau_eLife88750；2023 reviewed preprint与2024 Version of Record属于同一来源",
+      "year_note": "2024",
+      "role": "longitudinal",
+      "catalog_row": 22,
+      "priority": "followup",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/M06.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "periodic_inputs_verified_trajectory": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 1.755233,
+        "max": 1.755233,
+        "evidence": "metadata",
+        "scope": "基准主包计 Source Data ZIP，分析代码另计。",
+        "url": "https://zenodo.org/records/10471016"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/10471016"
+        ],
+        "scope": "基准主包计 Source Data ZIP，分析代码另计。",
+        "benchmark": [
+          {
+            "label": "Source Data ZIP",
+            "bytes": 1755233,
+            "file_count": 1,
+            "files": {
+              "Supplementary.File.2.zip": 1755233
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "R 脚本",
+            "bytes": 253292,
+            "file_count": 1,
+            "files": {
+              "Supplementary.File.1.R": 253292
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "M07",
+      "name": "Deep MPC：光控表达",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "公开档案中的原始荧光 A1 观测和采集日期已核",
+      "year": "2024",
+      "biological_process": "单细胞光控基因表达与反馈控制",
+      "observation_unit": "同一细胞时序追踪",
+      "intervention": "已知外源光输入；含开环训练/验证采集与反馈控制实验",
+      "time_structure": "每5分钟提取观测和施加输入；每次实验16–24小时、192+时间点；开环输入为预先生成的随机二值序列；开环与闭环日志需分别标识",
+      "reported_scale": "4次训练采集和3次验证采集；15,898条训练单细胞时序与13,811条验证单细胞时序；每时点8个特征；datasets.zip 357.6MB，experiments.zip 1.4GB",
+      "system": "Escherichia coli",
+      "signals": "单细胞荧光蛋白表达轨迹",
+      "reference_tasks": "可推断：动作条件多步预测、观测更新、校准与误差累积；反馈任务需单独协议",
+      "release_status": "公开数据归档已核文件清单；datasets.zip为预测训练/验证，experiments.zip为控制实验；论文8特征包括光输入、母细胞荧光/面积、室内细胞荧光均值/SD、细胞数、相邻室刺激及图像清晰度；逐日志文件需本地审计",
+      "limitations": "数万细胞轨迹不等于数万独立动作程序；同采集细胞高度共享环境。若把实际闭环未来动作预先交给模型，动作可能携带未来观测信息；基础预测优先使用开环数据。",
+      "fields_to_audit": "A1 冻结 7 个采集日逐日留出，使用 29,709 条原始荧光轨迹和 1,620,744 个评测窗口。输入为 8 帧历史，预测后续 4 帧。本文划分的统计单位为整个采集日。",
+      "study_name": "Deep model predictive control of gene expression in thousands of single cells（Lugagne et al., Nature Communications）",
+      "paper_urls": [
+        "https://doi.org/10.1038/s41467-024-46361-1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10923782/"
+      ],
+      "data_urls": [
+        "https://zenodo.org/records/8114649",
+        "https://doi.org/10.5281/zenodo.8114649"
+      ],
+      "deduplication": "Lugagne2024_DeepMPC_Zenodo8114649；同篇训练、验证、反馈实验均为同一来源",
+      "year_note": "2024",
+      "role": "longitudinal",
+      "catalog_row": 23,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "Zenodo-8114649-datasets",
+      "license": "CC-BY-4.0",
+      "local_manifest": "data/manifests/M07.json",
+      "adapter": {
+        "entrypoint": "biowm.m07_a4:adapter",
+        "status": "ready",
+        "source_format": "archive",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "acquisition",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmark_module": "biowm.m07_h100",
+            "benchmarked_subvariant": "fluorescence_acquisition_day_holdout"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "ready",
+            "benchmarked_subvariant": "fluorescence_origin_frame_reveal",
+            "ready_methods": ["B01", "B02", "B03", "B04", "B05", "B06", "B08"]
+          }
+        },
+        "variants": {
+          "fluorescence_acquisition_day_holdout": [
+            "A1"
+          ],
+          "fluorescence_origin_frame_reveal": ["A4"],
+          "open_loop_acquisitions": [
+            "A1",
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 357.636847,
+        "max": 357.636847,
+        "evidence": "metadata",
+        "scope": "主包按 V2 首批开环预测口径。闭环处理包和复图附件作为额外归档，权重单列。",
+        "url": "https://zenodo.org/records/8114649"
+      },
+      "independent_origin_id": "doi:10.5281/zenodo.8114649",
+      "audit_counts": {
+        "independent_experiments": 7,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 29709,
+        "paired_cells": null,
+        "samples": 7,
+        "prediction_windows": 1620744,
+        "task_instances": 1
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://zenodo.org/records/8114649"
+        ],
+        "scope": "主包按 V2 首批开环预测口径。闭环处理包和复图附件作为额外归档，权重单列。",
+        "benchmark": [
+          {
+            "label": "开环预测数据",
+            "bytes": 357636847,
+            "file_count": 1,
+            "files": {
+              "datasets.zip": 357636847
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "闭环日志与复图附件",
+            "bytes": 1886751177,
+            "file_count": 2,
+            "files": {
+              "misc.zip": 473612333,
+              "experiments.zip": 1413138844
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "权重",
+            "bytes": 110717380,
+            "file_count": 1,
+            "files": {
+              "models.zip": 110717380
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "M08",
+      "name": "E. coli：重复暴露与生存",
+      "role_label": "纵向干预研究候选",
+      "reference_review": "公开档案/文件清单已核；未完整验收",
+      "year": "2022",
+      "biological_process": "重复外源刺激下的生长、分裂与生存异质性",
+      "observation_unit": "母机显微同细胞追踪；bulk检测为独立群体采样",
+      "intervention": "预设重复抗生素暴露；多个浓度条件；开环",
+      "time_structure": "反复暴露与间隔期时序；具体输入时间戳需README/CSV核对",
+      "reported_scale": "官方记录8个浓度条件；总归档32.98MB；两大CSV为8.52MB与24.31MB；未核细胞总数",
+      "system": "Escherichia coli",
+      "signals": "同细胞大小、生长、分裂和存活；另有bulk CFU与OD",
+      "reference_tasks": "可推断：已知干预下的表型轨迹与生存事件预测、历史依赖响应、观测不完整下的不确定性",
+      "release_status": "公开数值CSV与README已定位并核文件清单；README下载本次403，时间字段/谱系尚未核",
+      "limitations": "死亡导致的缺失并非随机，需处理删失/谱系与存活选择。8浓度不是8独立数据来源。不支持任意未覆盖治疗策略价值或临床结论；只作离体生物动态任务。",
+      "fields_to_audit": "读取COMPLETE_DATA_1_2_EXP_06.csv及Oikos_longdata-div.csv，核对cell/lineage/batch/time/exposure字段；将bulk与单细胞数据分开；建立死亡删失规则。",
+      "study_name": "Single-cell phenotypic characteristics of tolerance under recurring antibiotic exposure in Escherichia coli（Kollerová et al.）",
+      "paper_urls": [
+        "https://doi.org/10.1101/2021.05.26.445729"
+      ],
+      "data_urls": [
+        "https://datadryad.org/dataset/doi:10.5061/dryad.rr4xgxdbj",
+        "https://doi.org/10.5061/dryad.rr4xgxdbj"
+      ],
+      "deduplication": "Kollerova_recurring_antibiotic_Dryadrr4xgxdbj；单细胞、CFU和OD子集属于同一研究来源",
+      "year_note": "2022数据发布；对应预印本2021",
+      "role": "longitudinal",
+      "catalog_row": 24,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/M08.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "csv",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "lineage"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "B": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "tracked_observations_and_censoring": [
+            "A1",
+            "A4",
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 32.971716,
+        "max": 32.971716,
+        "evidence": "metadata",
+        "scope": "Dryad v3 文件清单，含单细胞和独立 bulk 表。",
+        "url": "https://doi.org/10.5061/dryad.rr4xgxdbj"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://datadryad.org/api/v2/versions/179751/files",
+          "https://doi.org/10.5061/dryad.rr4xgxdbj"
+        ],
+        "scope": "Dryad v3 文件清单，含单细胞和独立 bulk 表。",
+        "benchmark": [
+          {
+            "label": "全部 CSV",
+            "bytes": 32971716,
+            "file_count": 12,
+            "files": {
+              "COMPLETE_DATA_1_2_EXP_06.csv": 8521032,
+              "CON128deathrate_07.csv": 4778,
+              "CON16deathrate_07.csv": 5629,
+              "CON24deathrate_07.csv": 4355,
+              "CON2deathrate_07.csv": 5081,
+              "CON32deathrate_07.csv": 4893,
+              "CON4deathrate_07.csv": 4889,
+              "CON64deathrate_07.csv": 4262,
+              "Kopie_von_Uli_ampi-killing-curve.csv": 32173,
+              "Oikos_longdata-div.csv": 24311400,
+              "Oikos_MG1655-deathrates.csv": 59029,
+              "R_long_data_Alex_and_Sara_CFU_counts.csv": 14195
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "说明文件",
+            "bytes": 5335,
+            "file_count": 1,
+            "files": {
+              "README.txt": 5335
+            }
+          }
+        ],
+        "public_url": "https://doi.org/10.5061/dryad.rr4xgxdbj"
+      }
+    },
+    {
+      "id": "M09",
+      "name": "HOG：变化输入（实测待核）",
+      "role_label": "高不确定性候补",
+      "reference_review": "实测数值公开情况未确认",
+      "year": "2020",
+      "biological_process": "变化渗透输入下的HOG信号动态",
+      "observation_unit": "实验为单细胞显微；目前公开仓库可见主要为模型/模拟数据，实测逐细胞导出尚未定位",
+      "intervention": "多种时变渗透刺激及WT/突变/药物条件；实验输入为预设开环",
+      "time_structure": "多样时间变化输入；不能把模拟程序数量当实测程序数量",
+      "reported_scale": "尚无核实的实测轨迹总数或实验程序总数",
+      "system": "Saccharomyces cerevisiae",
+      "signals": "论文使用实测活细胞Hog1动态，并含大量模型生成的模拟数据",
+      "reference_tasks": "若取得公开实测表，可推断：输入形状泛化、动态响应预测、通路背景迁移；目前模拟子集只能作附加校准实验",
+      "release_status": "已核对论文代码树 68 个文件、配套协议代码树 158 个文件，以及 OSF 公布的 CellDissect 工具和手册。现有入口仍未定位实测逐细胞轨迹。",
+      "limitations": "两份公开拟合脚本均读取 simData.mat。OSF 链接指向图像分析工具，需另找与 M09 采集批次和预设输入对应的实测数值。",
+      "fields_to_audit": "继续追踪原实验的逐细胞数值、采集日期、时钟和输入配对。代码树与 OSF 文件审计保存在 data/manifests/M09.release-audit.json。",
+      "study_name": "候补：Diverse Cell Stimulation Kinetics Identify Predictive Signal Transduction Models（Jashnsaz et al., iScience）",
+      "paper_urls": [
+        "https://doi.org/10.1016/j.isci.2020.101565",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549069/"
+      ],
+      "data_urls": [
+        "https://github.com/neuertlab/Jashnsaz_iScience_2020",
+        "https://github.com/neuertlab/Jashnsaz_STARProtocols_2021",
+        "https://osf.io/kwbe6/"
+      ],
+      "deduplication": "Jashnsaz2020_iScience与2021_STARProtocols为同一研究/配套协议；不能分别计数",
+      "year_note": "2020",
+      "role": "reserve",
+      "catalog_row": 25,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/M09.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "archive",
+        "effort": "待核",
+        "group_keys_to_audit": [
+          "experiment",
+          "program"
+        ],
+        "tasks": {
+          "A1": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          },
+          "A4": {
+            "target": "trajectory",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "primary": [
+            "A1",
+            "A4"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": null,
+        "max": null,
+        "evidence": "unknown",
+        "scope": "公开清单含模拟、分析和分割代码。原论文附件列出 PDF 与视频，未定位独立实测逐细胞轨迹包。",
+        "url": "https://github.com/neuertlab/Jashnsaz_iScience_2020/tree/a2eae065cd31b68de58fa4523d5e97295b35dbb3"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "unknown",
+        "source_urls": [
+          "https://github.com/neuertlab/Jashnsaz_iScience_2020/tree/a2eae065cd31b68de58fa4523d5e97295b35dbb3",
+          "https://osf.io/kwbe6/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549069/"
+        ],
+        "scope": "公开清单含模拟、分析和分割代码。原论文附件列出 PDF 与视频，未定位独立实测逐细胞轨迹包。",
+        "benchmark": [],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O01",
+      "name": "sci-fate：真实时间 RNA",
+      "role_label": "真实时间群体组学",
+      "reference_review": "A549 全量 RNA 的六个真实时间点、发布细胞标识、A2 分组和原生方法复跑已验收。",
+      "year": "2020",
+      "biological_process": "糖皮质激素诱导的转录动态",
+      "observation_unit": "真实时钟下不同细胞群的破坏性快照；不是同一细胞重复测量",
+      "intervention": "地塞米松（DEX）暴露；4sU 为采样前 RNA 标记，不是另一条生物刺激序列",
+      "time_structure": "DEX 0、2、4、6、8、10 h；每个收样前最后 2 h 进行 4sU 标记。6 个时间条件在同一测序实验中合并处理。",
+      "reported_scale": "原论文报告 6,680 个通过质控的细胞；GSE131351 处理数据总包 300.4 MB。A549 样本 GSM3770930 提供全量与新生计数矩阵及两套细胞注释。",
+      "system": "人 A549 肺腺癌细胞；同一来源另含技术验证细胞系，不另计来源",
+      "signals": "同一终末采样细胞的全量 RNA 与新生 RNA；sci-fate / 4sU 标记",
+      "reference_tasks": "候选核心（任务适配为推断）：真实时间条件下的群体分布预测、时间外推、纳入新时点后的模型更新；可比较仅总 RNA 与总 RNA+新生 RNA 的信息价值。",
+      "release_status": "GEO 处理数据主包已校验。A549 全量与新生 RNA 注释的 7,404 个细胞标识顺序一致。A2 使用发布的全量 RNA 计数。",
+      "limitations": "实际时间≠同细胞 history；代谢标记不自动提供细胞间真实配对。单药时间序列不支持任意多步刺激或顺序组合的直接验证。细胞数不是独立实验重复数。",
+      "fields_to_audit": "A2 已按真实时间点和发布细胞标识前缀划分。论文分析使用的 6,680 个质控后细胞子集与 C 任务适配待核。",
+      "study_name": "sci-fate：A549 对地塞米松的真实时间响应",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41587-020-0480-9",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7416490/"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131351",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3770930",
+        "https://github.com/JunyueC/sci-fate_analysis"
+      ],
+      "deduplication": "Cao / sci-fate / GSE131351：所有时间、细胞系验证、作者代码及下游重发布合计 1 个原始实验来源",
+      "year_note": "2020（Nature Biotechnology 正式论文）",
+      "role": "population",
+      "catalog_row": 26,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "GSE131351-GSM3770930-processed-supplement",
+      "license": "NCBI GEO public data terms",
+      "local_manifest": "data/manifests/O01.json",
+      "adapter": {
+        "entrypoint": "biowm.o01_benchmark:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "treatment_time",
+          "sample_id_prefix",
+          "batch",
+          "experiment"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready",
+            "benchmark_module": "biowm.o01_benchmark",
+            "benchmarked_subvariant": "a549_held_out_time"
+          },
+          "C": {
+            "target": "population",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "a549_held_out_time": [
+            "A2"
+          ],
+          "dex_clock": [
+            "A2",
+            "C"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 314.96192,
+        "max": 314.96192,
+        "evidence": "metadata",
+        "scope": "父 GEO 归档含 A549 及技术验证附件。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131351/suppl/"
+      },
+      "independent_origin_id": "geo:GSE131351",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": 1,
+        "action_programs": 1,
+        "cells": 7404,
+        "paired_cells": null,
+        "samples": 6,
+        "prediction_windows": null,
+        "task_instances": 2
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131351/suppl/"
+        ],
+        "scope": "父 GEO 归档含 A549 及技术验证附件。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "benchmark": [
+          {
+            "label": "GEO 处理附件归档",
+            "bytes": 314961920,
+            "file_count": 1,
+            "files": {
+              "GSE131351_RAW.tar": 314961920
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O02",
+      "name": "scNT-seq：神经元激活",
+      "role_label": "真实时间群体组学",
+      "reference_review": "神经元 KCl 群体外推 A2 已验收；mESC 代谢追踪单独待核",
+      "year": "2020",
+      "biological_process": "神经元激活后的转录响应；同来源另含 mESC RNA 代谢追踪",
+      "observation_unit": "不同真实时间点的群体快照；单次采样内可区分 RNA 新旧，不能当作同细胞重复转录组",
+      "intervention": "皮层神经元 KCl 刺激；另外的 mESC pulse-chase 为 RNA 代谢实验，独立定义任务",
+      "time_structure": "神经元 KCl 后 0、15、30、60、120 min，对应 GSM4512669–GSM4512673。mESC chase 另有 0、0.5、1、3、6、12、24 h 及两组重复，不能与 KCl 响应时钟合并。",
+      "reported_scale": "原论文约 55,000 个细胞指整项研究，不能全部计为神经元时间序列；GSE141851 共 38 个样本条目，处理数据总包约 164.6 MB。",
+      "system": "小鼠皮层神经元；同论文另有小鼠胚胎干细胞及技术混样实验",
+      "signals": "单细胞新生/旧 RNA 的联合读出；scNT-seq",
+      "reference_tasks": "候选核心（推断）：快速刺激下的群体状态预测、留出真实时间点、早期新生 RNA 对晚期响应的预测增益；RNA 代谢子实验可独立测模型的动力学一致性。",
+      "release_status": "GEO 处理主包已校验；神经元子任务记录 5 次真实时钟群体快照、25,000 个细胞、37,661 个原始基因和 2 折外推",
+      "limitations": "55,000 是研究总量，不能用作核心时间子集规模；新旧 RNA 是同次采样的分子年龄信息，不是连续历史观测。神经元类型比例变化与单类细胞表达变化应分开评分。",
+      "fields_to_audit": "核对 KCl 时间点各自的供体/培养批次、重复和细胞类型；确认 RNA 新旧矩阵、总矩阵与条形码对齐；将 stimulation_time 与 chase_time 设为不同字段。",
+      "study_name": "scNT-seq：KCl 激活神经元与 RNA 追踪实验",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41592-020-0935-4"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141851"
+      ],
+      "deduplication": "scNT-seq 原论文 / GSE141851：神经元、mESC、技术验证为同一原始研究的不同子实验，不重复计算为独立来源",
+      "year_note": "2020（Nature Methods 正式论文）",
+      "role": "population",
+      "catalog_row": 27,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "GSE141851-processed-supplement",
+      "license": "NCBI GEO public data terms",
+      "local_manifest": "data/manifests/O02.json",
+      "adapter": {
+        "entrypoint": "biowm.o02_benchmark:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "culture_batch",
+          "donor"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready",
+            "benchmarked_subvariant": "held_out_time_extrapolation"
+          }
+        },
+        "variants": {
+          "held_out_time_extrapolation": [
+            "A2"
+          ],
+          "neuronal_stimulus_clock": [
+            "A2"
+          ],
+          "mesc_rna_chase_clock": [
+            "A2"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 172.61568,
+        "max": 172.61568,
+        "evidence": "metadata",
+        "scope": "父 GEO 归档含神经元与 mESC 等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141851/suppl/"
+      },
+      "independent_origin_id": "geo:GSE141851",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": 1,
+        "action_programs": 1,
+        "cells": 25000,
+        "paired_cells": null,
+        "samples": 5,
+        "prediction_windows": null,
+        "task_instances": 2
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141851/suppl/"
+        ],
+        "scope": "父 GEO 归档含神经元与 mESC 等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "benchmark": [
+          {
+            "label": "GEO 处理附件归档",
+            "bytes": 172615680,
+            "file_count": 1,
+            "files": {
+              "GSE141851_RAW.tar": 172615680
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O03",
+      "name": "RAF1：时间分辨 Perturb-seq",
+      "role_label": "真实时间群体组学",
+      "reference_review": "公开档案/文件清单已核；未完整验收",
+      "year": "2026",
+      "biological_process": "RAF/MAPK 激活后的转录调控及其与 Wnt 的联系",
+      "observation_unit": "按基因扰动×真实时间×重复组织的群体快照；非同细胞纵向",
+      "intervention": "候选转录因子遗传扰动，以及 4OHT 诱导 RAF 信号；原论文筛选 22 个候选 TF，并含 RAF 转基因与非靶向控制",
+      "time_structure": "RAF 诱导后 6、12、18 h；每时点两次实验重复，共六个主时间×重复条件。bulk 脉冲设计属于同来源的辅助子实验。",
+      "reported_scale": "已核验 6 份标准文库 H5，共 123,141 个细胞，92,958 个能连接 guide 记录，59,662 个为单 guide。112 条 guide 分属 25 个目标或对照类别，25 类在六份文库中各有至少 126 个单 guide 细胞。",
+      "system": "人 HEK293ΔRAF1:ER 细胞",
+      "signals": "Direct-capture Perturb-seq：标准 10x 单细胞全转录组/guide 文库，加上对 140 个 RAF1 响应转录本的 TAP-seq 靶向富集文库。作者联合 targeted 与 untargeted 数据提高该面板覆盖，GEO 也提供仅标准文库的 untargeted H5；同来源另有 bulk RNA 时间/脉冲实验。",
+      "reference_tasks": "候选核心（推断）：基因扰动×时间联合泛化、见过基因的新时间预测、增加少量目标条件数据后的背景适配；bulk 脉冲数据可能补充动作持续时间响应。",
+      "release_status": "GEO 主归档与 feature reference 已校验，逐文库连接标准转录组与 guide 记录。合并与标准文库共享大量细胞条形码，归为同一采样。",
+      "limitations": "三个单细胞时点支持有限的时间泛化，不能独立承担密集多步 rollout；每细胞只有一次 RNA 测量。140 转录本经过定向富集，合并矩阵不能作为未经目标富集的全转录组直接横比；同时也不能误写为仅测了 140 基因，因为标准文库覆盖全转录组。评测需明确使用 untargeted-only，或单列富集面板与面板外结果；同细胞不同文库不是额外生物重复。",
+      "fields_to_audit": "A2 使用 6、12、18 小时的真实时钟和交替重复留出，覆盖 25 个单 guide 类别。B 将 23 个遗传目标分为三组，在 12 小时拟合、18 小时评测，支持与查询分属不同重复。C、bulk 脉冲及富集面板继续单独核对。",
+      "study_name": "RAF1–TCF7 时间分辨 Perturb-seq",
+      "paper_urls": [
+        "https://academic.oup.com/nar/article/54/14/gkag718/8746675",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13416742/"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250558",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250559",
+        "https://doi.org/10.5281/zenodo.20486852"
+      ],
+      "deduplication": "RAF1–TCF7 研究 / GSE250559 SuperSeries：GSE250558 单细胞、GSE250533/GSE250532/GSE333674 bulk 等合计 1 个来源；子系列不凑独立数据数",
+      "year_note": "2026（Nucleic Acids Research；在线 2026-07-29，54(14):gkag718）",
+      "role": "population",
+      "catalog_row": 28,
+      "priority": "followup",
+      "source_review": "accepted",
+      "source_version": "GSE250558-untargeted",
+      "license": "NCBI GEO public release",
+      "local_manifest": "data/manifests/O03.json",
+      "adapter": {
+        "entrypoint": "biowm.o03_tasks:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "replicate",
+          "time_condition"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready",
+            "measurement": "whole_transcriptome",
+            "benchmark_module": "biowm.o03_benchmark",
+            "benchmarked_subvariant": "known_guide_held_out_replicate_and_time"
+          },
+          "B": {
+            "target": "population",
+            "status": "ready",
+            "benchmark_module": "biowm.o03_perturbation",
+            "benchmarked_subvariant": "unseen_guide_at_later_time"
+          },
+          "C": {
+            "target": "population",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "known_guide_held_out_replicate_and_time": [
+            "A2"
+          ],
+          "unseen_guide_at_later_time": [
+            "B"
+          ],
+          "untargeted_primary": [
+            "A2",
+            "B",
+            "C"
+          ],
+          "combined_panel_stratified_auxiliary": [
+            "A2",
+            "B",
+            "C"
+          ]
+        },
+        "intervention_scope": "genetic",
+        "genetic_conditioned_time": true
+      },
+      "disk_mb": {
+        "min": 1015.881808,
+        "max": 1015.881808,
+        "evidence": "metadata",
+        "scope": "主包计 GEO 单细胞处理归档和 feature reference。归档已包含 untargeted/合并矩阵与 guide 表。作者 Zenodo 的补充工作区仅记录备选入口。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE250nnn/GSE250558/suppl/"
+      },
+      "independent_origin_id": "GSE250559",
+      "audit_counts": {
+        "independent_experiments": 2,
+        "conditions": 25,
+        "action_programs": null,
+        "cells": 123141,
+        "paired_cells": null,
+        "samples": 6,
+        "prediction_windows": 96,
+        "task_instances": 2
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE250nnn/GSE250558/suppl/",
+          "https://zenodo.org/records/20486852"
+        ],
+        "scope": "主包计 GEO 单细胞处理归档和 feature reference。归档已包含 untargeted/合并矩阵与 guide 表。作者 Zenodo 的补充工作区仅记录备选入口。",
+        "benchmark": [
+          {
+            "label": "单细胞归档及特征参考",
+            "bytes": 1015881808,
+            "file_count": 2,
+            "files": {
+              "GSE250558_RAW.tar": 1015879680,
+              "GSE250558_feature_ref.csv.gz": 2128
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "作者发布的汇总结果",
+            "bytes": 112839394,
+            "file_count": 1,
+            "files": {
+              "GSE250558_all_results_combined.tsv.gz": 112839394
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "Zenodo 补充工作区与脚本",
+            "bytes": 2972907867,
+            "file_count": 2,
+            "files": {
+              "Paper_Perturb_seq.zip": 2971132644,
+              "script_TCF_synergy.tgz": 1775223
+            }
+          }
+        ],
+        "public_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE250nnn/GSE250558/suppl/"
+      }
+    },
+    {
+      "id": "O04",
+      "name": "sci-Plex glia：诱导与撤除",
+      "role_label": "真实时间群体组学",
+      "reference_review": "图 1 Timecourse 的 A2 与 Pulse 的 B 已验收，反馈和筛选另行验收",
+      "year": "2023",
+      "biological_process": "Müller 胶质细胞向神经元的诱导重编程与撤除刺激后的状态保持",
+      "observation_unit": "实际时钟下的群体时间序列，加上不同历史输入程序在统一终点的群体读出；非同细胞 RNA 连续测量",
+      "intervention": "doxycycline 诱导 Ascl1 表达及不同时间撤除；扩展部分为 92 个化合物与 Ascl1 共同处理",
+      "time_structure": "Timecourse：连续诱导 0、1、2、3、4、5 天后分别收样，每条件 2 孔。Pulse：统一 day 0 开始，在第 1–5 天撤去 doxycycline，全部 day 5 收样，每条件 3 孔。药物屏于 day 5 采样，剂量 0.1、1、10 µM。",
+      "reported_scale": "图 1 注释对象含 12,112 个细胞、30 孔（Timecourse 6,266，Pulse 5,846）。原始 Timecourse 的两个第 7 天标签孔按同一质控规则合计另有 738 个细胞，与论文 Timecourse 报告的 7,004 个相差相符。两份未过滤矩阵分别有 57,741 和 81,650 个细胞。药物筛选另有 92 个化合物、过滤后 265 孔。GEO 归档 1,732,874,240 字节。",
+      "system": "小鼠原代 Müller glia；另含体内验证",
+      "signals": "sci-Plex 单核 RNA-seq；well-specific hashes 连接干预条件、孔和细胞",
+      "reference_tasks": "候选核心（推断）：连续刺激与提前撤除后的群体状态预测、相同终点不同输入历史的比较、状态保持/回退；独立药物屏可用于有限候选池的表型优选。",
+      "release_status": "GSE239731 处理归档已下载并校验。两份未过滤稀疏计数与注释轴、有记录的校正哈希逐项匹配。已读取图 1 的作者注释对象和采集设计。",
+      "limitations": "Timecourse 的收样时间和 Pulse 的刺激持续时间是不同变量；论文使用 pseudotime 分析，但本研究确有真实干预时钟，应保留真实时间。92 药屏实验只做一次，不应伪造生物重复；体内验证不能无校准合并为同一分布。",
+      "fields_to_audit": "已冻结图 1 的 Timecourse 整时点留出及 Pulse 整时长与整孔留出。第 7 天两个额外孔、反馈任务及药物屏的批次、对照和候选池继续核对。",
+      "study_name": "sci-Plex glia：Ascl1 持续诱导、脉冲撤除与化合物筛选",
+      "paper_urls": [
+        "https://elifesciences.org/articles/92091",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637464/"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE239731",
+        "https://github.com/atresen/sci-plex_glia/tree/main"
+      ],
+      "deduplication": "Tresenrider / sci-plex_glia / GSE239731：2023 预印本、2024 正式稿、timecourse/pulse/screen/in vivo 子实验为 1 个原始来源",
+      "year_note": "2023 原始公开/预印本；2024-12-12 eLife 正式版本 12:RP92091（PMC 书目信息已核）",
+      "role": "population",
+      "catalog_row": 29,
+      "priority": "first",
+      "source_review": "accepted",
+      "source_version": "GSE239731-Figure1",
+      "license": "NCBI GEO public data terms",
+      "local_manifest": "data/manifests/O04.json",
+      "adapter": {
+        "entrypoint": "biowm.o04_pulse:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "well",
+          "program"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready"
+          },
+          "B": {
+            "target": "population",
+            "status": "ready",
+            "ready_methods": [
+              "B11",
+              "B13"
+            ]
+          },
+          "C": {
+            "target": "population",
+            "status": "pending_source_audit"
+          },
+          "D": {
+            "target": "endpoint",
+            "status": "pending_source_audit",
+            "modes": [
+              "discovery"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "timecourse": [
+            "A2",
+            "B",
+            "C"
+          ],
+          "pulse_same_harvest": [
+            "B",
+            "C"
+          ],
+          "screen_discovery_within_pool": [
+            "D"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 1732.87424,
+        "max": 1732.87424,
+        "evidence": "metadata",
+        "scope": "GEO 同一归档含 Timecourse、Pulse 和筛选等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239731/suppl/"
+      },
+      "independent_origin_id": "geo:GSE239731",
+      "audit_counts": {
+        "independent_experiments": 1,
+        "conditions": 12,
+        "action_programs": 7,
+        "cells": 12112,
+        "paired_cells": 0,
+        "samples": 30,
+        "prediction_windows": null,
+        "task_instances": 17
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239731/suppl/"
+        ],
+        "scope": "GEO 同一归档含 Timecourse、Pulse 和筛选等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "benchmark": [
+          {
+            "label": "GEO 处理附件归档",
+            "bytes": 1732874240,
+            "file_count": 1,
+            "files": {
+              "GSE239731_RAW.tar": 1732874240
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O05",
+      "name": "Live-seq：同细胞配对 RNA",
+      "role_label": "历史与终点/配对",
+      "reference_review": "公开档案/文件清单已核；未完整验收",
+      "year": "2022",
+      "biological_process": "LPS 响应、分化前后状态变化及基线 RNA 与后续功能的关系",
+      "observation_unit": "真实同细胞配对；与不同细胞群快照有实质区别，但合格配对数很小",
+      "intervention": "巨噬细胞 LPS；脂肪基质/祖细胞分化诱导",
+      "time_structure": "刺激/分化前后的同细胞采样；祖细胞在分化诱导前与 2 天后采样。巨噬细胞配对时距及功能成像窗口须据样本表逐组核对。",
+      "reported_scale": "论文共 588 个 Live-seq 样本，跨 5 次实验，包含单次与连续取样，不能写成 588 条轨迹；另有 554 个传统 scRNA 对照细胞。分化配对示例中 44 个细胞尝试连续取样，8 对通过质控，共 16 个转录组。",
+      "system": "小鼠巨噬细胞与脂肪基质/祖细胞等论文中的模型系统",
+      "signals": "非致死细胞质取样的 Live-seq；同细胞前后 RNA；部分实验关联后续功能成像",
+      "reference_tasks": "配对验证候选（推断）：基线状态预测同细胞后续响应，比较群体迁移模型能否恢复真实配对关系，检验不确定性与初态依赖。适合小规模严格验证子集。",
+      "release_status": "GEO 计数和样本表的 1,012 个样本 ID 完全对应。样本表标记 12 个具备两次有效序号的配对候选。",
+      "limitations": "样本数、细胞数、取样次数与配对数不是同一量；规模不足以单独构建大型训练/排行榜。取样本身影响、成功配对的选择偏差及稀疏 RNA 应纳入解释。",
+      "fields_to_audit": "作者 Zenodo 1.0.0 元数据复核出 12 个顺序有效的配对。9 个 ASPC 候选对来自同一测序板，采集日期为空。其余 3 个配对属于另一细胞系且分布在两个批次。正式 A3 仍需同设计的独立采集划分及最终质控名录。",
+      "study_name": "Live-seq：同一细胞前后配对转录组",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41586-022-05046-9",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9402441/"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141064",
+        "https://github.com/DeplanckeLab/Live-seq",
+        "https://doi.org/10.5281/zenodo.6611232"
+      ],
+      "deduplication": "Live-seq 原论文 / GSE141064：各刺激、配对与功能验证子实验合计 1 个原始来源",
+      "year_note": "2022（Nature 正式论文）",
+      "role": "paired",
+      "catalog_row": 30,
+      "priority": "followup",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/O05.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "experiment",
+          "pair_id"
+        ],
+        "tasks": {
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "verified_live_seq_pairs": [
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 11.080955,
+        "max": 11.080955,
+        "evidence": "metadata",
+        "scope": "GEO 处理计数表和配对相关元数据。SRA 原测序单列在本统计范围外。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141064/suppl/"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141064/suppl/"
+        ],
+        "scope": "GEO 处理计数表和配对相关元数据。SRA 原测序单列在本统计范围外。",
+        "benchmark": [
+          {
+            "label": "计数和元数据",
+            "bytes": 11080955,
+            "file_count": 2,
+            "files": {
+              "GSE141064_Meta_data.xls.gz": 145125,
+              "GSE141064_count.final.csv.gz": 10935830
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O06",
+      "name": "TRAPS-seq：分泌历史",
+      "role_label": "历史与终点/配对",
+      "reference_review": "作者标签映射和群体 RNA 留出时点已核",
+      "year": "2023",
+      "biological_process": "T 细胞激活后的细胞因子分泌动态及转录/蛋白状态",
+      "observation_unit": "包含两个不同设计：激活后多时点的群体快照；同一细胞分泌历史记录加终末 RNA/蛋白。终末 RNA 本身不是纵向 RNA 轨迹。",
+      "intervention": "anti-CD3/CD28 T 细胞激活",
+      "time_structure": "群体实验采样 0、1、6、16 h；独立的分泌 tracing 实验先激活 10 h 后进入阵列追踪。tracing 的具体窗口边界与 barcode 对应关系尚待数据字段复核。",
+      "reported_scale": "GSE200690 共 8 个样本条目，为两组实验的 mRNA、HTO、表面蛋白和 cytokine 四类文库；不是 8 个独立生物条件。公开处理包约 85.8 MB，MTX/TSV；本轮未确认可用细胞总数。",
+      "system": "人原代 T 细胞/淋巴细胞",
+      "signals": "按时间窗口记录单细胞细胞因子分泌，并与终末 mRNA 和表面蛋白测序连接；读出包括 IFNγ、IL2、TNF",
+      "reference_tasks": "功能动态候选（推断）：分泌历史与最终 RNA/蛋白的一致性、早期分泌预测后续分泌、功能读出对仅 RNA 模型的补充；是否有足够窗口支撑多步预测需字段确认。",
+      "release_status": "公开原始与处理数据和分析代码；时间设计与多模态文库清单已核实；tracing 时间条形码、重复与细胞连接待审计",
+      "limitations": "不要把群体 0/1/6/16 h 采样自动当作同一细胞四时点轨迹；同细胞时间记录主要来自分泌 tracing。终末 RNA/蛋白不能在早期预测任务中偷作已知输入，否则时间泄漏。",
+      "fields_to_audit": "A2 的 endpoint 主池按作者标签映射冻结 0、1、6、16 小时，逐时点评分留出 6 和 16 小时。四时点共 3,863 条通过预定标签和 RNA 质量条件的记录。Tracing 中已核对 3,223 个四类文库共同条形码和两个分泌窗口，A3 仍需核实逐细胞标签和独立采集组。",
+      "study_name": "TRAPS-seq：分泌时间记录与 RNA/表面蛋白联合读出",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41592-023-01841-y"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200690",
+        "https://doi.org/10.5281/zenodo.7515637",
+        "https://doi.org/10.5281/zenodo.7759288"
+      ],
+      "deduplication": "TRAPS-seq 原论文 / GSE200690：endpoint 与 tracing 实验及四类模态文库合计 1 个来源",
+      "year_note": "2023（Nature Methods 20:723–734）",
+      "role": "paired",
+      "catalog_row": 31,
+      "priority": "followup",
+      "source_review": "accepted",
+      "source_version": "GSE200690-EndTimePoint-processed",
+      "license": "NCBI GEO public data terms",
+      "local_manifest": "data/manifests/O06.json",
+      "adapter": {
+        "entrypoint": "biowm.o06_benchmark:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "donor",
+          "experiment",
+          "barcode"
+        ],
+        "tasks": {
+          "A2": {
+            "target": "population",
+            "status": "ready",
+            "benchmark_module": "biowm.o06_h100",
+            "benchmarked_subvariant": "endpoint_pool_held_out_time"
+          },
+          "A3": {
+            "target": "paired",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "endpoint_pool_held_out_time": [
+            "A2"
+          ],
+          "population_activation": [
+            "A2"
+          ],
+          "same_cell_secretion_to_endpoint": [
+            "A3"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 89.9584,
+        "max": 89.9584,
+        "evidence": "metadata",
+        "scope": "GEO 归档带两组实验的多模态文库。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200690/suppl/"
+      },
+      "independent_origin_id": "geo:GSE200690",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 3863,
+        "paired_cells": null,
+        "samples": 4,
+        "prediction_windows": null,
+        "task_instances": 2
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200690/suppl/"
+        ],
+        "scope": "GEO 归档带两组实验的多模态文库。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "benchmark": [
+          {
+            "label": "GEO 处理附件归档",
+            "bytes": 89958400,
+            "file_count": 1,
+            "files": {
+              "GSE200690_RAW.tar": 89958400
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O07",
+      "name": "PerturbSci-Kinetics",
+      "role_label": "动力学信息辅助",
+      "reference_review": "全量转录组终点的未见遗传目标任务 B 已按固定三折核对；新生 RNA 和任务 C 待验。",
+      "year": "2023",
+      "biological_process": "遗传调控因子对转录组生成/降解动力学的影响",
+      "observation_unit": "干预后终点的分子年龄/动力学信息；不是真实时钟连续采样，更不是同细胞多步历史",
+      "intervention": "CRISPRi 遗传扰动；末次 2 h 4sU 标记",
+      "time_structure": "遗传诱导约 7 天后，在采样前进行 2 h 标记。此处 7 天是统一处理时长，2 h 是代谢标记窗，均不能写成 0–7 天多时点转录组。",
+      "reported_scale": "GEO：699 条 sgRNA，覆盖 228 个基因及控制；公开处理包约 515.9 MB。GSM6752591_on_target_cell_metadata.csv.gz 约 5.6 MB，另有 nascent、whole、sgRNA 矩阵及条形码。细胞总数未在本轮主源核实。 持久化归档中的 whole 转录组实测 98,315 个细胞、176 个文库、489 条 guide、203 个非对照目标及对照，三折正式查询共 127 个可评测目标。",
+      "system": "人 HEK293-idCas9；不是 K562",
+      "signals": "全量 RNA、新生 RNA、sgRNA 身份在同一终末采样细胞中联合测量",
+      "reference_tasks": "动力学辅助候选（推断）：遗传扰动跨目标迁移、新生 RNA 信息增益、全量/新生读出一致性、少量新扰动数据后的模型更新。应进入动力学辅助/适配层，不充作纵向预测核心。",
+      "release_status": "公开处理矩阵、逐细胞 metadata 与原始档案；HEK293 背景、guide 数与标记时长已核实；可用细胞及重复须读元数据",
+      "limitations": "论文中的 synthesis/degradation rate 可为模型估计量，不能直接宣称为无假设的动力学真值。代谢标记不等同多步刺激，题名含 Kinetics 不代表有同细胞时间轨迹。",
+      "fields_to_audit": "核对 whole/nascent/guide barcode、批次与生物重复、guide 效率及样本筛选；明确哪些变量是测量值，哪些是模型推断值；避免用推断速率给同类模型循环打分。",
+      "study_name": "PerturbSci-Kinetics：遗传扰动下全量/新生 RNA 联合数据",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41587-023-01948-9",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10961254/"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218566",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6752591"
+      ],
+      "deduplication": "PerturbSci-Kinetics / GSE218566：预印本、正式论文、whole/nascent/sgRNA 三套模态为同一来源",
+      "year_note": "2023-09-25 在线；2024 Nature Biotechnology 42:1218–1223 正式卷期",
+      "role": "auxiliary",
+      "catalog_row": 32,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "GSE218566-GSM6752591",
+      "license": "NCBI GEO public data use terms",
+      "local_manifest": "data/manifests/O07.json",
+      "adapter": {
+        "entrypoint": "biowm.o07_adapter:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "高",
+        "group_keys_to_audit": [
+          "sgRNA_readout_pool",
+          "target"
+        ],
+        "tasks": {
+          "B": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "unseen_genetic_target"
+          },
+          "C": {
+            "target": "endpoint",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "endpoint_whole_and_nascent": [
+            "B",
+            "C"
+          ],
+          "unseen_genetic_target": [
+            "B"
+          ],
+          "known_genetic_target_cross_pool": [
+            "B"
+          ]
+        },
+        "intervention_scope": "genetic",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 540.94848,
+        "max": 540.94848,
+        "evidence": "metadata",
+        "scope": "GEO 归档带全量、新生 RNA 及 sgRNA 等处理表。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218566/suppl/"
+      },
+      "independent_origin_id": "GSE218566",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": 204,
+        "action_programs": null,
+        "cells": 98315,
+        "paired_cells": null,
+        "samples": 176,
+        "prediction_windows": null,
+        "task_instances": 127
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218566/suppl/"
+        ],
+        "scope": "GEO 归档带全量、新生 RNA 及 sgRNA 等处理表。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。",
+        "benchmark": [
+          {
+            "label": "GEO 处理附件归档",
+            "bytes": 540948480,
+            "file_count": 1,
+            "files": {
+              "GSE218566_RAW.tar": 540948480
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O08",
+      "name": "ComboSciPlex：组合药物",
+      "role_label": "终点扰动扩展",
+      "reference_review": "任务 B 的未见组合终点三折已核对并复跑。任务 C、D 的适用性和可见规则未验收。",
+      "year": "2022",
+      "biological_process": "组合小分子干预的非加性转录响应",
+      "observation_unit": "固定终点的不同条件细胞群；非时间轨迹",
+      "intervention": "单药与双药组合，药物条件三重复含对照",
+      "time_structure": "终点组合扰动；实际暴露时长与药物施加程序应从本数据的 sample/方法核定，不从 sci-Plex2 的 24 h 描述借用。",
+      "reported_scale": "CPA 原论文直接报告 63,378 个细胞、32 个药物/组合条件；GEO 96 样本条目。计数矩阵约 343.4 MB，细胞 metadata 1.1 MB，基因 metadata 420.4 KB。 实测持久化矩阵 63,430 个细胞、96 个井、32 个处理臂。25 个双药组合都保留分层统计，其中 20 个两种成分在训练中可见并进入当前复跑。",
+      "system": "人 A549 细胞",
+      "signals": "sci-Plex 单细胞 RNA；处理条件、基因及细胞 metadata",
+      "reference_tasks": "终点扩展 1（推断）：未见组合预测，两个药均见过/仅一药见过/两药均未见的分层泛化；有限实测候选池上的组合选择。新增价值是组合覆盖，而非动态序列。",
+      "release_status": "公开原始与处理数据；原论文明确新生成组合实验，GEO 提供完整 matrix 与 cell/gene metadata",
+      "limitations": "同时双药组合不等于顺序给药；预测终点表达不自动等于抗癌协同效应或实验效益。仅当存在独立效益真值时才评价选药效益。",
+      "fields_to_audit": "解析 cell_metadata 的组合组成、剂量、replicate、control；确认时间和是否同时施加；与原 sci-Plex3 去重到原实验 ID，避免把模型作者重处理数据当新来源。",
+      "study_name": "ComboSciPlex：新生成的单药与组合药物终点数据",
+      "paper_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258562/",
+        "https://doi.org/10.15252/msb.202211517"
+      ],
+      "data_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206741"
+      ],
+      "deduplication": "Lotfollahi/CPA 新生成组合实验 / GSE206741：与 2020 原始 sci-Plex3 的 GSE139944 是不同实验来源；pertpy/其他预处理副本不得重复计数",
+      "year_note": "2022 GEO 公开；2023 Molecular Systems Biology 正式论文（CPA）",
+      "role": "endpoint",
+      "catalog_row": 33,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "GSE206741-processed-counts",
+      "license": "NCBI GEO public data use terms",
+      "local_manifest": "data/manifests/O08.json",
+      "adapter": {
+        "entrypoint": "biowm.o08_adapter:adapter",
+        "status": "ready",
+        "source_format": "geo",
+        "effort": "中",
+        "group_keys_to_audit": [
+          "well",
+          "combination"
+        ],
+        "tasks": {
+          "B": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "combo_endpoint_heldout_combination"
+          },
+          "C": {
+            "target": "endpoint",
+            "status": "pending_source_audit"
+          },
+          "D": {
+            "target": "endpoint",
+            "status": "pending_source_audit",
+            "modes": [
+              "discovery",
+              "learning"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "combination_endpoint": [
+            "B",
+            "C",
+            "D"
+          ],
+          "combo_endpoint_heldout_combination": [
+            "B"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 361.604778,
+        "max": 361.604778,
+        "evidence": "metadata",
+        "scope": "三份独立处理附件。",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206741/suppl/"
+      },
+      "independent_origin_id": "GSE206741",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": 32,
+        "action_programs": null,
+        "cells": 63430,
+        "paired_cells": null,
+        "samples": 96,
+        "prediction_windows": null,
+        "task_instances": 20
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206741/suppl/"
+        ],
+        "scope": "三份独立处理附件。",
+        "benchmark": [
+          {
+            "label": "计数矩阵及细胞和基因元数据",
+            "bytes": 361604778,
+            "file_count": 3,
+            "files": {
+              "GSE206741_cell_metadata.tsv.gz": 1139731,
+              "GSE206741_count_matrix.mtx.gz": 360034520,
+              "GSE206741_gene_metadata.tsv.gz": 430527
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O09",
+      "name": "Tahoe-100M",
+      "role_label": "终点扰动扩展",
+      "reference_review": "固定发布版已完整验收，B、C 及两种 D 回放的代表性逐板留出评测已独立复跑核验",
+      "year": "2025",
+      "biological_process": "药物作用的细胞背景依赖性",
+      "observation_unit": "固定扰动终点的跨条件细胞群；非同细胞纵向",
+      "intervention": "小分子药物×剂量×细胞背景；精确 unique compound 与 drug-dose 分别核算",
+      "time_structure": "本轮核实为大规模扰动终点图谱；不把平台所称 dynamics 或不同剂量写成真实时间序列。具体处理时长须从原始 protocol/metadata 核对。",
+      "reported_scale": "原作者预印本与数据卡：约 1 亿 transcriptomic profiles、50 个癌细胞系、约 1,100 个 small-molecule perturbations。1,100 不能直接写成 1,100 种不同药物；需区分药物和药物-剂量组合。",
+      "system": "人癌细胞系",
+      "signals": "大规模单细胞 RNA 与药物/细胞系/plate 等 metadata",
+      "reference_tasks": "终点扩展 2（推断）：跨细胞背景和剂量泛化、少量目标背景数据适配、大规模下的效应与不确定性评估；可设受控训练数据与开放预训练两条成绩。",
+      "release_status": "原作者公开 Parquet 与元数据共 3,395 个文件已验收。CC0 许可已按固定发布提交核对。",
+      "limitations": "数据量大不等于新增独立实验源或新增时间结构；不同细胞系/剂量不应凑成数十个来源。预训练重叠和 plate 批次可能抬高结果，需明确数据版本和评测隔离。",
+      "fields_to_audit": "下载轻量 metadata 核算唯一药物、剂量单位、处理时长、阴性对照、plate×cellline 覆盖与重复；审查许可及已有模型训练重叠；先做代表性可运行子集再扩充。",
+      "study_name": "Tahoe-100M：大规模跨肿瘤细胞背景的药物扰动图谱",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.02.20.639398v3"
+      ],
+      "data_urls": [
+        "https://huggingface.co/datasets/tahoebio/Tahoe-100M"
+      ],
+      "deduplication": "Tahoe Therapeutics / Tahoe-100M 原始图谱：50 细胞系、plate 子集、SLAF/H5AD/Parquet 等重发布均算 1 个原始来源",
+      "year_note": "2025 原始数据与预印本；此目录以数据来源计数，不宣称已同行评审",
+      "role": "endpoint",
+      "catalog_row": 34,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Tahoe-100M-349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+      "license": "CC0-1.0",
+      "local_manifest": "data/manifests/O09.json",
+      "adapter": {
+        "entrypoint": "biowm.o09_discovery:adapter",
+        "status": "ready",
+        "source_format": "parquet",
+        "effort": "很高",
+        "group_keys_to_audit": [
+          "plate",
+          "cell_line",
+          "condition"
+        ],
+        "tasks": {
+          "B": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "known_condition_plate_pilot_v1",
+            "ready_methods": ["B11", "B13"]
+          },
+          "C": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "fixed_reveal_plates_v1",
+            "ready_methods": ["B11", "B13"]
+          },
+          "D": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "fixed_measured_replay_learning_v1",
+            "discovery_variant": "independent_plate_discovery_v1",
+            "mode_status": {
+              "learning": "ready",
+              "discovery": "ready"
+            },
+            "modes": [
+              "discovery",
+              "learning"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "known_condition_plate_pilot_v1": ["B"],
+          "known_condition_plate_all_eligible_v1": ["B"],
+          "fixed_reveal_plates_v1": ["C"],
+          "fixed_measured_replay_learning_v1": ["D"],
+          "independent_plate_discovery_v1": ["D"],
+          "representative_subset": [
+            "B",
+            "C",
+            "D"
+          ],
+          "full_scale_separate": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 339946.73902,
+        "max": 339946.73902,
+        "evidence": "metadata",
+        "scope": "锁定作者官方版本。主包计全部矩阵分片及七份通用元数据。预计算 pseudobulk DE 目录单独计，根目录文档和教程可核算整库。",
+        "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/tree/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8"
+      },
+      "independent_origin_id": "huggingface:tahoebio/Tahoe-100M",
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": 95624334,
+        "paired_cells": null,
+        "samples": 1344,
+        "prediction_windows": null,
+        "task_instances": 224
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://huggingface.co/datasets/tahoebio/Tahoe-100M/tree/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+          "https://huggingface.co/api/datasets/tahoebio/Tahoe-100M/tree/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8?recursive=true"
+        ],
+        "scope": "锁定作者官方版本。主包计全部矩阵分片及七份通用元数据。预计算 pseudobulk DE 目录单独计，根目录文档和教程可核算整库。",
+        "benchmark": [
+          {
+            "label": "单细胞 Parquet 分片",
+            "bytes": 337644770670,
+            "file_count": 3388
+          },
+          {
+            "label": "通用元数据",
+            "bytes": 2301968350,
+            "file_count": 7,
+            "files": {
+              "metadata/cell_line_metadata.parquet": 19040,
+              "metadata/drug_metadata.parquet": 40475,
+              "metadata/gene_metadata.parquet": 1326799,
+              "metadata/gene_vocabulary.json": 1744784,
+              "metadata/gene_vocabulary.jsonl": 4790043,
+              "metadata/obs_metadata.parquet": 2293981573,
+              "metadata/sample_metadata.parquet": 65636
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "预计算 pseudobulk DE",
+            "bytes": 88859715303,
+            "file_count": 1026
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": [
+          {
+            "label": "文档、说明和教程",
+            "bytes": 401865,
+            "file_count": 6,
+            "files": {
+              ".gitattributes": 2461,
+              "LICENSE.md": 6884,
+              "README.md": 19330,
+              "dataset_size_comparison.png": 362438,
+              "tutorials/hackathon_setup.md": 1917,
+              "tutorials/loading_data.ipynb": 8835
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "O10",
+      "name": "Parse 10M：供体与细胞因子",
+      "role_label": "终点扰动扩展",
+      "reference_review": "CD4 Memory 供体留出 B 已验收；其他细胞类型和反馈任务待评测",
+      "year": "2025",
+      "biological_process": "不同免疫细胞与供体对细胞因子的响应",
+      "observation_unit": "24 h 固定终点跨供体/刺激群体；非时序",
+      "intervention": "90 种单独细胞因子或 PBS 对照",
+      "time_structure": "24 h 处理后统一采样；1092 条件为 12×(90+PBS)，不是 1092 个独立研究，也不含同细胞历史。",
+      "reported_scale": "官方来源：约 1,000 万细胞、12 供体、90 细胞因子、1092 个条件。官方 H5AD 约 41 GB、pseudobulk 约 6 GB、DEG 文件约 3.2 GB。",
+      "system": "人外周血单个核细胞（PBMC），12 名健康供体",
+      "signals": "split-pool 单细胞 RNA；供体、细胞类型、细胞因子等 metadata；官方提供 H5AD、pseudobulk 与 DEG 结果",
+      "reference_tasks": "终点扩展 3（推断）：留出供体、留出细胞因子、跨供体少样本适配及分层不确定性；新增价值是原代人细胞和供体多样性。",
+      "release_status": "2026-02-03 官方全量 H5AD ZIP 已通过 CRC 校验并记录 SHA-256；实测 9,697,974 个细胞、12 名供体、91 个处理标签、1,092 个样本",
+      "limitations": "免疫细胞间旁分泌可影响响应，不能全部解释成细胞自主直接作用。细胞类型丰度变化与类型内表达变化需要分开；24 h 单点不足以判断真实动态机制。",
+      "fields_to_audit": "先读官方 metadata/pseudobulk；核对 donor、cytokine、dose、control、batch、cell type 和缺失条件；确认许可与版本；按供体/刺激整组划分并冻结 cell type 注释。",
+      "study_name": "Parse 10M / Human Cytokine Dictionary：供体×细胞因子响应",
+      "paper_urls": [
+        "https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776526/",
+        "https://aacrjournals.org/cancerres/article/85/8_Supplement_1/4074/757485"
+      ],
+      "data_urls": [
+        "https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/"
+      ],
+      "deduplication": "Parse GigaLab PBMC 10M 原始实验：官方数据、Human Cytokine Dictionary 分析、Allen 重注释和 SLAF 格式副本合计 1 个来源",
+      "year_note": "2025 公开数据与会议报告；2025-12 研究预印本（同一数据来源）",
+      "role": "endpoint",
+      "catalog_row": 35,
+      "priority": "candidate",
+      "source_review": "accepted",
+      "source_version": "Parse-PBMC-20260203",
+      "license": "CC BY-NC 4.0",
+      "local_manifest": "data/manifests/O10.json",
+      "adapter": {
+        "entrypoint": "biowm.o10_benchmark:adapter",
+        "status": "ready",
+        "source_format": "h5ad",
+        "effort": "很高",
+        "group_keys_to_audit": [
+          "donor",
+          "batch"
+        ],
+        "tasks": {
+          "B": {
+            "target": "endpoint",
+            "status": "ready",
+            "benchmarked_subvariant": "controlled_heldout_donor"
+          },
+          "C": {
+            "target": "endpoint",
+            "status": "pending_source_audit"
+          }
+        },
+        "variants": {
+          "controlled_heldout_donor": [
+            "B"
+          ],
+          "donor_endpoint": [
+            "B",
+            "C"
+          ]
+        },
+        "intervention_scope": "other",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 44367.603521,
+        "max": 44367.603521,
+        "evidence": "metadata",
+        "scope": "Parse 官网链接指向的 2026-02-03 S3 发布。主包计全量 H5AD ZIP，pseudobulk 与 DEG 另计。",
+        "url": "https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/"
+      },
+      "independent_origin_id": "parse:pbmc10m-cytokines",
+      "audit_counts": {
+        "independent_experiments": 12,
+        "conditions": 91,
+        "action_programs": null,
+        "cells": 9697974,
+        "paired_cells": null,
+        "samples": 1092,
+        "prediction_windows": null,
+        "task_instances": 984
+      },
+      "storage": {
+        "status": "verified",
+        "source_urls": [
+          "https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/"
+        ],
+        "scope": "Parse 官网链接指向的 2026-02-03 S3 发布。主包计全量 H5AD ZIP，pseudobulk 与 DEG 另计。",
+        "benchmark": [
+          {
+            "label": "全量 H5AD ZIP",
+            "bytes": 44367603521,
+            "file_count": 1,
+            "files": {
+              "10M_PBMC_12donor_90cytokines_h5ad_20260203.zip": 44367603521
+            }
+          }
+        ],
+        "optional_processed": [
+          {
+            "label": "Pseudobulk ZIP 与 DEG CSV",
+            "bytes": 9567277018,
+            "file_count": 2,
+            "files": {
+              "pseudobulks_20260203.zip": 6219160912,
+              "DEGs_20260203.csv": 3348116106
+            }
+          }
+        ],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    },
+    {
+      "id": "O11",
+      "name": "Perturb-CITE-seq：RNA/蛋白",
+      "role_label": "终点扰动扩展",
+      "reference_review": "公开 RNA/蛋白逐细胞配对已核；正式分组待验收",
+      "year": "2021",
+      "biological_process": "肿瘤细胞在免疫压力下的遗传依赖与免疫逃逸相关状态",
+      "observation_unit": "不同遗传与免疫条件的群体终点；同细胞多模态不等于同细胞多时间",
+      "intervention": "遗传扰动与免疫相关培养/共培养条件",
+      "time_structure": "条件依赖的终点筛选；具体处理和共培养时长须从各子实验方法及 metadata 核验，不作为真实纵向数据",
+      "reported_scale": "scPerturb v1.3 的 RNA 与蛋白两表均有 218,331 个配对细胞，分别包含 23,712 和 24 个测量特征。三个检测条件各含 248 个目标标签，另有对照。原论文报告 744 条目标 guide。",
+      "system": "人患者来源黑色素瘤模型与自体肿瘤浸润淋巴细胞共培养系统",
+      "signals": "同细胞 RNA、表面蛋白、guide 身份的多模态终点测量",
+      "reference_tasks": "终点扩展 4（推断）：跨免疫条件适配、遗传扰动后的 RNA/蛋白一致性、与纯 RNA 模型比较；若可连接独立功能真值，可扩展到候选干预优选。",
+      "release_status": "scPerturb v1.3 的两份公开 H5AD 已下载校验，细胞 ID 和共有的扰动标签逐行相同。Broad 原发布与受控人源测序 DUOS-000124 单列。",
+      "limitations": "多模态配对仅指同次采样，不表示时间配对；表面蛋白变化不是所有肿瘤功能的充分代理。受控原始数据不阻止公开处理数据上的 benchmark，但需明确可复现输入边界。",
+      "fields_to_audit": "公开表的顺序行 ID 未编码采集单位，两表也缺供体、生物重复或采样时间。继续核对原发布的采集分组映射和独立功能标签。",
+      "study_name": "Perturb-CITE-seq：患者肿瘤模型的 RNA/蛋白与免疫条件",
+      "paper_urls": [
+        "https://www.nature.com/articles/s41588-021-00779-1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376399/"
+      ],
+      "data_urls": [
+        "https://singlecell.broadinstitute.org/single_cell/study/SCP1064/multi-modal-pooled-perturb-cite-seq-screens-in-patient-models-define-novel-mechanisms-of-cancer-immune-evasion",
+        "https://github.com/klarman-cell-observatory/Perturb-CITE-Seq"
+      ],
+      "deduplication": "Perturb-CITE-seq 患者模型原论文 / SCP1064：RNA、protein、guide 与不同培养条件合计 1 个原始来源",
+      "year_note": "2021（Nature Genetics 正式论文）",
+      "role": "endpoint",
+      "catalog_row": 36,
+      "priority": "candidate",
+      "source_review": "pending",
+      "source_version": null,
+      "license": null,
+      "local_manifest": "data/manifests/O11.json",
+      "adapter": {
+        "entrypoint": null,
+        "status": "configured",
+        "source_format": "h5ad",
+        "effort": "很高",
+        "group_keys_to_audit": [
+          "patient",
+          "experiment",
+          "condition"
+        ],
+        "tasks": {
+          "B": {
+            "target": "endpoint",
+            "status": "pending_source_audit"
+          },
+          "C": {
+            "target": "endpoint",
+            "status": "pending_source_audit"
+          },
+          "D": {
+            "target": "endpoint",
+            "status": "pending_source_audit",
+            "modes": [
+              "discovery",
+              "learning"
+            ],
+            "requires": "verified_measured_pool_and_task_specific_independence"
+          }
+        },
+        "variants": {
+          "public_multimodal_endpoint": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "intervention_scope": "genetic",
+        "genetic_conditioned_time": false
+      },
+      "disk_mb": {
+        "min": 1483.642793,
+        "max": 1483.642793,
+        "evidence": "metadata",
+        "scope": "使用 scPerturb v1.3 的 RNA 与蛋白 H5AD 作预算。v1.0 的两份文件哈希相同，合并计数。Broad 原发布清单未拿到字节数，受控原始测序未计。",
+        "url": "https://zenodo.org/records/10044268"
+      },
+      "independent_origin_id": null,
+      "audit_counts": {
+        "independent_experiments": null,
+        "conditions": null,
+        "action_programs": null,
+        "cells": null,
+        "paired_cells": null,
+        "samples": null,
+        "prediction_windows": null,
+        "task_instances": null
+      },
+      "storage": {
+        "status": "harmonized",
+        "source_urls": [
+          "https://zenodo.org/records/10044268",
+          "https://zenodo.org/records/7041849",
+          "https://singlecell.broadinstitute.org/single_cell/study/SCP1064"
+        ],
+        "scope": "使用 scPerturb v1.3 的 RNA 与蛋白 H5AD 作预算。v1.0 的两份文件哈希相同，合并计数。Broad 原发布清单未拿到字节数，受控原始测序未计。",
+        "benchmark": [
+          {
+            "label": "RNA 与蛋白协调版 H5AD",
+            "bytes": 1483642793,
+            "file_count": 2,
+            "files": {
+              "FrangiehIzar2021_protein.h5ad": 24714445,
+              "FrangiehIzar2021_RNA.h5ad": 1458928348
+            }
+          }
+        ],
+        "optional_processed": [],
+        "raw_imaging": [],
+        "excluded_assets": []
+      }
+    }
+  ],
+  "storage_audit": {
+    "checked_on": "2026-11-20",
+    "unit": "byte",
+    "scope": "每个来源按一个公开数据口径登记。纳入基准所用的压缩包、数值文件及必要元数据，扩展数值归档与已知的原始显微电影单列。"
+  }
+}

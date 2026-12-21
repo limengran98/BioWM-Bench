@@ -1,0 +1,433 @@
+{
+  "author_metadata_sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+  "figure2_f_and_g_max_registration_error_pdf_points": [
+    0.006391,
+    0.006252
+  ],
+  "figure4_marker_counts": {
+    "Live_seq": 294,
+    "scRNA": 554
+  },
+  "live_order_compatible_omissions": [
+    [
+      "sample386",
+      "sample498"
+    ],
+    [
+      "sample386",
+      "sample499"
+    ]
+  ],
+  "pairs": [
+    {
+      "cell_type": "Raw264.7_G9",
+      "closest_other_distance_pdf_points": [
+        0.610911,
+        2.158911
+      ],
+      "distance_pdf_points": [
+        0.058786,
+        0.042183
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073107",
+        "GSM6073133"
+      ],
+      "inset_in_reading_order": 1,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "1"
+      ],
+      "pair_label": "31_44",
+      "sample_ids_before_after": [
+        "sample816",
+        "sample842"
+      ]
+    },
+    {
+      "cell_type": "Raw264.7_G9",
+      "closest_other_distance_pdf_points": [
+        0.529858,
+        1.151986
+      ],
+      "distance_pdf_points": [
+        0.268942,
+        0.061089
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073121",
+        "GSM6073063"
+      ],
+      "inset_in_reading_order": 2,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "19_27",
+      "sample_ids_before_after": [
+        "sample830",
+        "sample772"
+      ]
+    },
+    {
+      "cell_type": "Raw264.7_G9",
+      "closest_other_distance_pdf_points": [
+        0.529273,
+        0.897359
+      ],
+      "distance_pdf_points": [
+        0.137843,
+        0.03887
+      ],
+      "geo_accessions_before_after": [
+        "GSM6072388",
+        "GSM6072386"
+      ],
+      "inset_in_reading_order": 3,
+      "metadata_batch_before_after": [
+        "7",
+        "7"
+      ],
+      "metadata_date_before_after": [
+        "20190307",
+        "20190307"
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "2_3",
+      "sample_ids_before_after": [
+        "sample97",
+        "sample95"
+      ]
+    },
+    {
+      "cell_type": "Raw264.7_G9",
+      "closest_other_distance_pdf_points": [
+        0.556072,
+        0.565273
+      ],
+      "distance_pdf_points": [
+        0.038551,
+        0.094047
+      ],
+      "geo_accessions_before_after": [
+        "GSM6072413",
+        "GSM6072505"
+      ],
+      "inset_in_reading_order": 4,
+      "metadata_batch_before_after": [
+        "7",
+        "7"
+      ],
+      "metadata_date_before_after": [
+        "20190312",
+        "20190312"
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "7_12",
+      "sample_ids_before_after": [
+        "sample122",
+        "sample214"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        1.136835,
+        0.984967
+      ],
+      "distance_pdf_points": [
+        0.113019,
+        0.210089
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073061",
+        "GSM6073056"
+      ],
+      "inset_in_reading_order": 5,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "115_143",
+      "sample_ids_before_after": [
+        "sample770",
+        "sample765"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.296384,
+        0.326589
+      ],
+      "distance_pdf_points": [
+        0.202492,
+        0.026704
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073065",
+        "GSM6073093"
+      ],
+      "inset_in_reading_order": 6,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "118_142",
+      "sample_ids_before_after": [
+        "sample774",
+        "sample802"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.826654,
+        0.940622
+      ],
+      "distance_pdf_points": [
+        0.154225,
+        0.028975
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073050",
+        "GSM6073023"
+      ],
+      "inset_in_reading_order": 7,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "134_163",
+      "sample_ids_before_after": [
+        "sample759",
+        "sample732"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.574043,
+        0.312132
+      ],
+      "distance_pdf_points": [
+        0.120071,
+        0.074494
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073080",
+        "GSM6073058"
+      ],
+      "inset_in_reading_order": 8,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "130_155",
+      "sample_ids_before_after": [
+        "sample789",
+        "sample767"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.717002,
+        0.152327
+      ],
+      "distance_pdf_points": [
+        0.068604,
+        0.146384
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073074",
+        "GSM6073134"
+      ],
+      "inset_in_reading_order": 9,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "128_153",
+      "sample_ids_before_after": [
+        "sample783",
+        "sample843"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.652002,
+        0.10923
+      ],
+      "distance_pdf_points": [
+        0.076655,
+        0.019877
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073032",
+        "GSM6073092"
+      ],
+      "inset_in_reading_order": 10,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "173_190",
+      "sample_ids_before_after": [
+        "sample741",
+        "sample801"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        1.326048,
+        1.152341
+      ],
+      "distance_pdf_points": [
+        0.092376,
+        0.105507
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073048",
+        "GSM6073037"
+      ],
+      "inset_in_reading_order": 11,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "137_165",
+      "sample_ids_before_after": [
+        "sample757",
+        "sample746"
+      ]
+    },
+    {
+      "cell_type": "ASPC",
+      "closest_other_distance_pdf_points": [
+        0.39861,
+        0.658406
+      ],
+      "distance_pdf_points": [
+        0.145538,
+        0.051566
+      ],
+      "geo_accessions_before_after": [
+        "GSM6073111",
+        "GSM6073130"
+      ],
+      "inset_in_reading_order": 12,
+      "metadata_batch_before_after": [
+        "9_4",
+        "9_4"
+      ],
+      "metadata_date_before_after": [
+        null,
+        null
+      ],
+      "metadata_order_before_after": [
+        "1",
+        "2"
+      ],
+      "pair_label": "139_167",
+      "sample_ids_before_after": [
+        "sample820",
+        "sample839"
+      ]
+    }
+  ],
+  "red_green_thresholds_with_identical_membership": [
+    75,
+    85,
+    95
+  ],
+  "scope": "The order-preserving background, inset geometry and pair labels jointly recover the plotted pairs. Independent acquisition membership remains unverified.",
+  "source_hashes": {
+    "article_pdf": "cfaa5c013874dfc435158b77f557bbc07fcf9673d265c8e33b31fb6750e0e94a",
+    "author_zip": "c7c4c18f3a157b9e74443f3b091d1f9cee538e00589f672bf9ae7b90fdeab8b7",
+    "geo_soft": "1a693a9f950bf6f99c859361a8da461f75b5f628b22790df7cf10242f6665c83"
+  },
+  "source_id": "O05",
+  "status": "published_figure_membership_recovered",
+  "task": "A3"
+}

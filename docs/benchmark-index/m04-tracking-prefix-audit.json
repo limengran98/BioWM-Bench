@@ -1,0 +1,88 @@
+{
+  "audit_script_sha256": "fe2d3b29851309e0ac7e0781878c30cdc79a1a12da8811a783adb0955cf99bf0",
+  "author_source_provenance": {
+    "cell_finder_archive_sha256": "1f6f3f9c1dba3220f9489aaf9a53adf3337c61a04573c503257f248aff29eaf7",
+    "cell_finder_commit": "2b406d1c7bf65bf03ace055503748e6383ea8dac",
+    "coordinate_tracking": "track_cells.m assigns a separate track_ID. The published image-export entry calls detection and measurement, then exports without that tracking call.",
+    "detection_id": "find_cells.m assigns a random permutation across individual detections at line 268.",
+    "frame_qc": "The published aggregation script marks drop_frame using well-level counts after a quadratic detrend over the recorded sequence.",
+    "light_sweep_archive_sha256": "6a580e944af8f764e948483bab28426432fcaf8ce5ccf1af9ab89c19ec677c7e"
+  },
+  "decision": "Using full-movie track lifespan to choose which cells enter a prefix evaluation uses information from after the observation cutoff. Independent cross-frame cell identity or the original image stacks remain required for formal evaluation of source M04.",
+  "independent_replay_preserved_sample_counts": true,
+  "max_gap_frames_between_detections": 5,
+  "max_link_distance_pixels": 20,
+  "prefix_frame_numbers": [
+    8,
+    16,
+    32,
+    48
+  ],
+  "protocol_supplementary_material_elements": 0,
+  "protocol_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11284393/",
+  "protocol_xml_sha256": "523b42e2b5b273bd599783a6f7c5a6c4732289bb94abb957811b2edd3f8da402",
+  "protocol_xml_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11284393/fullTextXML",
+  "samples": {
+    "20210721_1_yMM1607_pMM0846_pMM0847.mat": {
+      "counts": {
+        "detections": 236071,
+        "fields": 32,
+        "origin_detections_full_track_at_least_twelve": 2722,
+        "origin_detections_visible_track_at_least_twelve": 670,
+        "origin_detections_with_eight_visible_history_full_track_at_least_twelve": 1243,
+        "origin_detections_with_eight_visible_track_records": 1655,
+        "prefix_runs": 128,
+        "reconstructed_tracks": 74537,
+        "visible_origin_detections": 13100,
+        "visible_predecessor_differences": 0
+      },
+      "sha256": "05c793d6a2a9ad02e56b58b00f2125ed3edb15bc525462813c35eae5e7b950f3"
+    },
+    "20210810_1_yMM1604_pMM0845_pMM1079.mat": {
+      "counts": {
+        "detections": 197631,
+        "fields": 32,
+        "origin_detections_full_track_at_least_twelve": 5617,
+        "origin_detections_visible_track_at_least_twelve": 1620,
+        "origin_detections_with_eight_visible_history_full_track_at_least_twelve": 2683,
+        "origin_detections_with_eight_visible_track_records": 3010,
+        "prefix_runs": 128,
+        "reconstructed_tracks": 35348,
+        "visible_origin_detections": 10861,
+        "visible_predecessor_differences": 0
+      },
+      "sha256": "cf4ff5db9ed088d685166e158924f65fbcadc73b6efda9327525a0d1409df7f5"
+    },
+    "20210827_2_yMM1624_pMM0845_pMM1079.mat": {
+      "counts": {
+        "detections": 166940,
+        "fields": 32,
+        "origin_detections_full_track_at_least_twelve": 4669,
+        "origin_detections_visible_track_at_least_twelve": 1768,
+        "origin_detections_with_eight_visible_history_full_track_at_least_twelve": 2706,
+        "origin_detections_with_eight_visible_track_records": 2935,
+        "prefix_runs": 128,
+        "reconstructed_tracks": 33867,
+        "visible_origin_detections": 9032,
+        "visible_predecessor_differences": 0
+      },
+      "sha256": "839b993a0d634da865acdbac4eaa55c5ce7e58aae3ff0a1711111cd553f382d0"
+    }
+  },
+  "scope": "Candidate tracks were reconstructed from published centroids with squared-distance linear assignment between adjacent frames and greedy gap closing. The Hungarian port may select another optimum for ties. Only the recovered code's structure, not author track identities, is compared. Track record counts can include gaps.",
+  "source": "M04",
+  "total": {
+    "detections": 600642,
+    "fields": 96,
+    "origin_detections_full_track_at_least_twelve": 13008,
+    "origin_detections_visible_track_at_least_twelve": 4058,
+    "origin_detections_with_eight_visible_history_full_track_at_least_twelve": 6632,
+    "origin_detections_with_eight_visible_track_records": 7600,
+    "prefix_runs": 384,
+    "reconstructed_tracks": 143752,
+    "visible_origin_detections": 32993,
+    "visible_predecessor_differences": 0
+  },
+  "tracker_archive_sha256": "3764c63079b55f1a35521f8ddc78e40192c9720cc8373f6c178155fe92124ad3",
+  "tracker_url": "https://github.com/tinevez/simpletracker/tree/de97f904911464b051512e831c3f5a48b0ce4b09"
+}

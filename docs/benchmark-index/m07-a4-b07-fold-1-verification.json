@@ -1,0 +1,33 @@
+{
+  "verified_at": "2026-12-01T12:37:59+08:00",
+  "source": "M07",
+  "task": "A4",
+  "method": "B07",
+  "fold": 1,
+  "scope": "Matched primary scoring and independent replay of the first of seven held-out folds.",
+  "score_file_sha256": "2261e81a8b98c72de416016cfc1b133bdee48392ad11412284ee6548a207bfe1",
+  "frozen_reference_sha256": "f263bc358507e503244cb433c59a9bd3148006aeafdb9c4128af48fb3b3b238e",
+  "fold_binding_sha256": "3cd0d0521cec42a315a9ad640819b72364d9eaf90775f56a881e1ad3bc29b3dd",
+  "verified_primary_audit_sha256": "5f44f2071a7f36609536e5cdcbe80bd9680efd0bd70bc4344606ca781b895283",
+  "paired_result": {
+    "acquisition": "2022-04-13",
+    "fold": 1,
+    "scored_cells": 3456,
+    "scored_windows": 152064,
+    "scores": {
+      "B07": {
+        "frozen": 0.16721982711452646,
+        "update_gain": 0.11107575165914607,
+        "updated": 0.05614407545538039
+      },
+      "persistence": {
+        "frozen": 0.09768131174887566,
+        "update_gain": 0.02196973335621448,
+        "updated": 0.07571157839266118
+      }
+    },
+    "windows_without_truth": 0
+  },
+  "replay_saved_at": "2026-12-01T12:37:22+08:00",
+  "replay_seconds_since_primary": 1558.419331073761
+}

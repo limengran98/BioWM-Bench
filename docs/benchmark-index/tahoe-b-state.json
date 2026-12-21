@@ -1,0 +1,130 @@
+{
+  "folds": {
+    "plate1": {
+      "B13": 2.489310227780395,
+      "B13_budget_0": 2.6301674110194777,
+      "B13_budget_1": 2.3484530445413125,
+      "conditions": 2,
+      "matched_training_mean": 8.568082702716994,
+      "matched_vehicle": 1.4872776947777115
+    },
+    "plate10": {
+      "B13": 2.6241181188035583,
+      "B13_budget_0": 2.2992440512490617,
+      "B13_budget_1": 2.948992186358055,
+      "conditions": 1,
+      "matched_training_mean": 8.602407671420657,
+      "matched_vehicle": 1.4499228099379557
+    },
+    "plate11": {
+      "B13": 2.366458801008286,
+      "B13_budget_0": 2.230275823064112,
+      "B13_budget_1": 2.5026417789524604,
+      "conditions": 1,
+      "matched_training_mean": 8.642521865080633,
+      "matched_vehicle": 1.5529068986398173
+    },
+    "plate12": {
+      "B13": 2.542921709367025,
+      "B13_budget_0": 1.9798651939964276,
+      "B13_budget_1": 3.105978224737622,
+      "conditions": 1,
+      "matched_training_mean": 8.216159397463002,
+      "matched_vehicle": 1.4178438705534424
+    },
+    "plate13": {
+      "B13": 2.539710126244557,
+      "B13_budget_0": 2.0862673093706237,
+      "B13_budget_1": 2.9931529431184902,
+      "conditions": 2,
+      "matched_training_mean": 8.308812757148235,
+      "matched_vehicle": 1.8541938105856621
+    },
+    "plate14": {
+      "B13": 3.5940626237991804,
+      "B13_budget_0": 2.8324915898592047,
+      "B13_budget_1": 4.355633657739156,
+      "conditions": 1,
+      "matched_training_mean": 9.328388423216209,
+      "matched_vehicle": 1.640483875523793
+    },
+    "plate2": {
+      "B13": 2.602983616677671,
+      "B13_budget_0": 2.755956103150664,
+      "B13_budget_1": 2.4500111302046785,
+      "conditions": 2,
+      "matched_training_mean": 8.077654458868835,
+      "matched_vehicle": 1.6461692899668978
+    },
+    "plate3": {
+      "B13": 2.6237506429607347,
+      "B13_budget_0": 2.36215738919629,
+      "B13_budget_1": 2.8853438967251788,
+      "conditions": 2,
+      "matched_training_mean": 9.095679697645389,
+      "matched_vehicle": 2.1127264605575395
+    },
+    "plate4": {
+      "B13": 2.192969926520925,
+      "B13_budget_0": 1.854221262191159,
+      "B13_budget_1": 2.531718590850691,
+      "conditions": 1,
+      "matched_training_mean": 8.358456626195455,
+      "matched_vehicle": 1.520795698466409
+    },
+    "plate5": {
+      "B13": 2.1370309008348602,
+      "B13_budget_0": 2.0106860198313883,
+      "B13_budget_1": 2.263375781838332,
+      "conditions": 1,
+      "matched_training_mean": 8.353755596143628,
+      "matched_vehicle": 1.4897778027389408
+    },
+    "plate6": {
+      "B13": 2.184263033024319,
+      "B13_budget_0": 1.991758368767319,
+      "B13_budget_1": 2.376767697281319,
+      "conditions": 1,
+      "matched_training_mean": 7.855231589357522,
+      "matched_vehicle": 1.374226376000681
+    },
+    "plate7": {
+      "B13": 2.4581307151229748,
+      "B13_budget_0": 2.4597696137170044,
+      "B13_budget_1": 2.4564918165289455,
+      "conditions": 2,
+      "matched_training_mean": 9.27918204410113,
+      "matched_vehicle": 1.7546953251663902
+    },
+    "plate8": {
+      "B13": 2.3263243702844223,
+      "B13_budget_0": 2.3911343026119543,
+      "B13_budget_1": 2.2615144379568903,
+      "conditions": 2,
+      "matched_training_mean": 8.517541225993137,
+      "matched_vehicle": 1.719504671242068
+    },
+    "plate9": {
+      "B13": 2.2305654779624,
+      "B13_budget_0": 2.0192781874856673,
+      "B13_budget_1": 2.441852768439132,
+      "conditions": 2,
+      "matched_training_mean": 8.823402136692675,
+      "matched_vehicle": 1.699704679196048
+    }
+  },
+  "input_spec_sha256": "f5847586464aca19ca42f67d464ce49760d7a8155f674b5575df299ba7c1fa0f",
+  "method": "B13",
+  "plate_macro_budget_auc": {
+    "B13": 2.4937571635993794,
+    "matched_training_mean": 8.57337687086025,
+    "matched_vehicle": 1.622873518810954
+  },
+  "plates_where_state_beats_vehicle": 0,
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "O09",
+  "status": "h100_state_replays_verified",
+  "task": "B",
+  "upstream_revision": "9bbfe78a434a55205e4de834e1ea99f85f7a3add",
+  "variant": "controlled_state_known_plate_v1"
+}

@@ -1,0 +1,330 @@
+{
+  "fold_macro": {
+    "model_gain_minus_persistence_gain": {
+      "mean": 0.6293396629959674,
+      "positive_folds": 5,
+      "sample_sd": 0.11355357003714878
+    },
+    "nmae": {
+      "model": {
+        "frozen": 0.7636010044809438,
+        "updated": 0.09617367031322822
+      },
+      "persistence": {
+        "frozen": 0.16329007798341635,
+        "updated": 0.1252024068116682
+      }
+    },
+    "persistence_minus_model_nmae": {
+      "frozen": {
+        "mean": -0.6003109264975275,
+        "positive_folds": 0,
+        "sample_sd": 0.10981545720329593
+      },
+      "updated": {
+        "mean": 0.02902873649843996,
+        "positive_folds": 5,
+        "sample_sd": 0.007204501756052571
+      }
+    }
+  },
+  "folds": [
+    {
+      "a1_checkpoint_sha256": "6224c2c7bcfcaf8506102f6491377d2d0263e6734234d0ccf4af49de6e6035bf",
+      "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+      "a1_metrics_sha256": "e76285c6524d2f31e83c9a3f15d370dcd228d4eba850f4dcb4161a54b3757f53",
+      "a4_reference_metrics_sha256": "df95bba446b1361daa713eb38e00bf86d5a0489ba6f2ddf120837d0f92f4efdc",
+      "a4_score_sha256": "bff8380721251d684005a6bf0e5fd8e9c38dbf3f768393da5602d92f4c1ca3d8",
+      "field_count": 30,
+      "fold": 1,
+      "lane": "primary",
+      "largest_absolute_updated_nmae_difference_from_a1_across_fields": 3.3565186741135733e-10,
+      "method": "B08",
+      "observed_update_windows": 282702,
+      "rng": {
+        "seed": 20261123,
+        "training_batches_with_targets": 7500,
+        "training_windows": 320000
+      },
+      "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+      "runtime": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "scored_timepoints": 4242148,
+      "scored_windows": 287180,
+      "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+      "scores": {
+        "model": {
+          "frozen": 0.6029349887153861,
+          "update_gain": 0.48445681180525285,
+          "updated": 0.11847817691013322
+        },
+        "persistence": {
+          "frozen": 0.19312904868305966,
+          "update_gain": 0.05247797617208566,
+          "updated": 0.140651072510974
+        }
+      },
+      "source": "S02",
+      "status": "h100_matched_noise_fold_scored",
+      "task": "A4",
+      "variant": "binary_recent_five_reveal"
+    },
+    {
+      "a1_checkpoint_sha256": "97321b49a8b85a585a7cae3cc2f78697c5820c56f3630a9770f993f921471567",
+      "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+      "a1_metrics_sha256": "0a7a1412f056bc80e5c98bf4d11bdecd71952ec2ffeda8785490f9659aa87019",
+      "a4_reference_metrics_sha256": "95b0882d2c211ebd5778d4e583fd99d468a1ea2c54ba99f367273b691690063a",
+      "a4_score_sha256": "d8696d674be84fd64befef3539a9173a9800a0f17c35b2a123223a97c3651ae1",
+      "field_count": 10,
+      "fold": 2,
+      "lane": "primary",
+      "largest_absolute_updated_nmae_difference_from_a1_across_fields": 1.385811604359688e-10,
+      "method": "B08",
+      "observed_update_windows": 85997,
+      "rng": {
+        "seed": 20261124,
+        "training_batches_with_targets": 15360,
+        "training_windows": 655000
+      },
+      "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+      "runtime": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "scored_timepoints": 1289968,
+      "scored_windows": 86000,
+      "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+      "scores": {
+        "model": {
+          "frozen": 0.7847803531288915,
+          "update_gain": 0.7074442796458733,
+          "updated": 0.07733607348301819
+        },
+        "persistence": {
+          "frozen": 0.1397706721825557,
+          "update_gain": 0.029629844361303337,
+          "updated": 0.11014082782125237
+        }
+      },
+      "source": "S02",
+      "status": "h100_matched_noise_fold_scored",
+      "task": "A4",
+      "variant": "binary_recent_five_reveal"
+    },
+    {
+      "a1_checkpoint_sha256": "981f1c1c2f4df1c8054321dec3f96c777c920fc8342b796e2d0f60b670615d33",
+      "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+      "a1_metrics_sha256": "88cc8678c0b2f06b3989a81d440ee9b9bd78599fd94bcf3665cb1f54f208805b",
+      "a4_reference_metrics_sha256": "0adfb509b7fcc43d4251b74ade4b00066553ddb8baa5a2a3ad078991d95cd18b",
+      "a4_score_sha256": "5b06272fd18d5e6ca58a5994419630a56905ab6d382c3fb3b5bd278d68ef4881",
+      "field_count": 10,
+      "fold": 3,
+      "lane": "primary",
+      "largest_absolute_updated_nmae_difference_from_a1_across_fields": 9.282061924631435e-11,
+      "method": "B08",
+      "observed_update_windows": 86000,
+      "rng": {
+        "seed": 20261125,
+        "training_batches_with_targets": 15360,
+        "training_windows": 655000
+      },
+      "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+      "runtime": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "scored_timepoints": 1290000,
+      "scored_windows": 86000,
+      "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+      "scores": {
+        "model": {
+          "frozen": 0.7643154281705954,
+          "update_gain": 0.706139204985593,
+          "updated": 0.05817622318500234
+        },
+        "persistence": {
+          "frozen": 0.09954910327097338,
+          "update_gain": 0.020707288030342233,
+          "updated": 0.07884181524063115
+        }
+      },
+      "source": "S02",
+      "status": "h100_matched_noise_fold_scored",
+      "task": "A4",
+      "variant": "binary_recent_five_reveal"
+    },
+    {
+      "a1_checkpoint_sha256": "5cc711308c6c6827ef43966b6b621d7076c6442fa56904e99ecec92a5c4e36e0",
+      "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+      "a1_metrics_sha256": "c7e722a58d7090226d0d63edb24f19b2b41ba4b988eed25d6b09b4782ebb1c40",
+      "a4_reference_metrics_sha256": "952f45f9f501715a667fde09e79bb2f0a4dd7678eb8cc883fb5bc9dc7653d1fe",
+      "a4_score_sha256": "0a06e89a436c2b64a82c3e4fc810358549bf8e63bd93dd6aa035454379e5736c",
+      "field_count": 10,
+      "fold": 4,
+      "lane": "primary",
+      "largest_absolute_updated_nmae_difference_from_a1_across_fields": 1.9200765977167578e-10,
+      "method": "B08",
+      "observed_update_windows": 84649,
+      "rng": {
+        "seed": 20261126,
+        "training_batches_with_targets": 15360,
+        "training_windows": 655000
+      },
+      "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+      "runtime": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "scored_timepoints": 1269910,
+      "scored_windows": 84811,
+      "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+      "scores": {
+        "model": {
+          "frozen": 0.7865195894390515,
+          "update_gain": 0.6791451378072935,
+          "updated": 0.10737445163175802
+        },
+        "persistence": {
+          "frozen": 0.18077620711703798,
+          "update_gain": 0.040990934677715446,
+          "updated": 0.13978527243932254
+        }
+      },
+      "source": "S02",
+      "status": "h100_matched_noise_fold_scored",
+      "task": "A4",
+      "variant": "binary_recent_five_reveal"
+    },
+    {
+      "a1_checkpoint_sha256": "01548c0c1d0ab24122d210183dc0d6498526b53cfa8bcf31c3194b3d4de0d059",
+      "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+      "a1_metrics_sha256": "20c86f738fbddcec0c2ade51d4356e77a42352090615eb72d405c9c0fcd2e53e",
+      "a4_reference_metrics_sha256": "226237baee4bcc424b7accf72a68c5e1305cd0fd210ce80300a8f8509a987f0e",
+      "a4_score_sha256": "80a135fac8b0c3b7068a5db1943c273707e0e855a601d5abee7c92163958194a",
+      "field_count": 6,
+      "fold": 5,
+      "lane": "primary",
+      "largest_absolute_updated_nmae_difference_from_a1_across_fields": 1.6293200122419194e-10,
+      "method": "B08",
+      "observed_update_windows": 61877,
+      "rng": {
+        "seed": 20261127,
+        "training_batches_with_targets": 15924,
+        "training_windows": 679000
+      },
+      "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+      "runtime": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "scored_timepoints": 928028,
+      "scored_windows": 61901,
+      "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+      "scores": {
+        "model": {
+          "frozen": 0.8794546629507947,
+          "update_gain": 0.7599512365945653,
+          "updated": 0.11950342635622936
+        },
+        "persistence": {
+          "frozen": 0.20322535866345506,
+          "update_gain": 0.0466323126172942,
+          "updated": 0.15659304604616087
+        }
+      },
+      "source": "S02",
+      "status": "h100_matched_noise_fold_scored",
+      "task": "A4",
+      "variant": "binary_recent_five_reveal"
+    }
+  ],
+  "method": "B08",
+  "observed_update_windows": 601225,
+  "scored_windows": 605892,
+  "source": "S02",
+  "status": "five_primary_folds_checked_independent_replay_pending",
+  "task": "A4",
+  "variant": "binary_recent_five_reveal"
+}

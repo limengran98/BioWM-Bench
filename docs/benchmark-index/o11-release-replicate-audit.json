@@ -1,0 +1,153 @@
+{
+  "affected_cells": {
+    "B11": {
+      "eligible_tasks": [
+        "B",
+        "C"
+      ],
+      "status": "source_audit_pending"
+    },
+    "B12": {
+      "eligible_tasks": [
+        "B",
+        "C"
+      ],
+      "status": "source_audit_pending"
+    },
+    "B13": {
+      "eligible_tasks": [
+        "B",
+        "C"
+      ],
+      "status": "source_audit_pending"
+    },
+    "B14": {
+      "eligible_tasks": [
+        "B",
+        "C"
+      ],
+      "status": "source_audit_pending"
+    },
+    "B15": {
+      "eligible_tasks": [
+        "B",
+        "C"
+      ],
+      "status": "source_audit_pending"
+    }
+  },
+  "aligned_public_views": {
+    "FrangiehIzar2021_RNA.h5ad": {
+      "ancillary_keys": {
+        "obsm": [],
+        "obsp": [],
+        "uns": [],
+        "varm": [],
+        "varp": []
+      },
+      "cells": 218331,
+      "condition_block_sizes_in_row_order": [
+        57627,
+        87590,
+        73114
+      ],
+      "file_sha256": "cc42ef38bcf703a00e0c77c7945dd53159b12d814c438ae8afeaed9bc71f48d1",
+      "observation_fields": [
+        "MOI",
+        "UMI_count",
+        "cancer",
+        "celltype",
+        "disease",
+        "guide_id",
+        "library_preparation_protocol",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "organism",
+        "percent_mito",
+        "percent_ribo",
+        "perturbation",
+        "perturbation_2",
+        "perturbation_type",
+        "perturbation_type_2",
+        "sgRNA",
+        "tissue_type",
+        "umap_x",
+        "umap_y"
+      ],
+      "unique_library_preparation_values": 1
+    },
+    "FrangiehIzar2021_protein.h5ad": {
+      "ancillary_keys": {
+        "obsm": [],
+        "obsp": [],
+        "uns": [],
+        "varm": [],
+        "varp": []
+      },
+      "cells": 218331,
+      "condition_block_sizes_in_row_order": [
+        57627,
+        87590,
+        73114
+      ],
+      "file_sha256": "1f85827b5afad11a30d8ac99399772231110a1c3723bed6ecf7981a12cc3dbcc",
+      "observation_fields": [
+        "MOI",
+        "UMI_count",
+        "cancer",
+        "celltype",
+        "disease",
+        "guide_id",
+        "library_preparation_protocol",
+        "ncounts",
+        "ngenes",
+        "nperts",
+        "organism",
+        "percent_mito",
+        "percent_ribo",
+        "perturbation",
+        "perturbation_2",
+        "perturbation_type",
+        "perturbation_type_2",
+        "sgRNA",
+        "tissue_type",
+        "umap_x",
+        "umap_y"
+      ],
+      "unique_library_preparation_values": 1
+    }
+  },
+  "author_manuscript": "https://ccsp.hms.harvard.edu/wp-content/uploads/2021/10/Frangieh-2021.pdf#page=12",
+  "broad_portal": "https://singlecell.broadinstitute.org/single_cell/study/SCP1064",
+  "checked_utc": "2026-12-05T00:35:00+00:00",
+  "controlled_raw_effort": {
+    "accession": "DUOS-000124",
+    "cell_to_acquisition_mapping_verified": false
+  },
+  "decision": "The split matrix files and released observation keys do not certify independent target acquisitions for Tasks B and C.",
+  "paper_design": {
+    "multimodal_screen_reported_culture_plates_per_condition": 1,
+    "separate_assay_replicate_context": "Viability-screen sequencing replicate comparisons are described separately."
+  },
+  "portal_inventory": {
+    "full_rna_matrix_listed_bytes": 3514823257,
+    "listed_files": 16,
+    "rna_upload_shard_count": 6,
+    "rna_upload_shard_listed_bytes": {
+      "RNA_expression_subset1a.csv.gz": 504403382,
+      "RNA_expression_subset1b_alpha.csv.gz": 257342785,
+      "RNA_expression_subset1b_beta.csv.gz": 248487500,
+      "RNA_expression_subset2.csv.gz": 850476935,
+      "RNA_expression_subset3.csv.gz": 873943658,
+      "RNA_expression_subset4.csv.gz": 939254871
+    },
+    "shards_documented_as_upload_partitions": true
+  },
+  "portal_inventory_sha256": "c4f0d1c967a648b7d783abfdd4e39448475079b46f0138d718874224699733fd",
+  "primary_article": "https://doi.org/10.1038/s41588-021-00779-1",
+  "public_index_format": "CELL_1 through CELL_218331; condition blocks are consistent across modalities.",
+  "published_index_commit": "fce6d8f07f7cf1b7ba2b90624763f68313aae066",
+  "source": "O11",
+  "status": "independent_cell_to_acquisition_mapping_missing"
+}

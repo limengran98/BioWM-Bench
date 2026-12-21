@@ -1,0 +1,51 @@
+{
+  "a1_checkpoint_sha256": "f704590f5a251a2e72b3ff9142ee9b0a22e6483f467a447ecca08aa8f8805ee6",
+  "a1_metrics_sha256": "be27e18f6cb88d072f9c6cea656609d7fcbb730ba3f3cdbe8843f5a9d34182ec",
+  "a1_protocol_sha256": "9a577f4e0bb8c4853d8788514d3fa6e5b0cdd9a5d3fedeeaa53c1c2da21e4474",
+  "a4_reference_sha256": "f263bc358507e503244cb433c59a9bd3148006aeafdb9c4128af48fb3b3b238e",
+  "acquisition": "2022-04-19",
+  "fold": 3,
+  "lane": "primary",
+  "method": "B08",
+  "normalized_mae": {
+    "B08.frozen": 0.350903057472321,
+    "B08.updated": 0.07932760800086022,
+    "persistence.frozen": 0.11486753419096259,
+    "persistence.updated": 0.09279114188462116
+  },
+  "reference_absolute_differences": {
+    "B08.updated": 0.0,
+    "persistence.frozen": 0.0,
+    "persistence.updated": 1.3877787807814457e-17
+  },
+  "rng_rule": "Recreate post-fit CUDA and NumPy state and use common draws across origin views.",
+  "rng_seed": 20261125,
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.3.1+cu121",
+      "torchsde": "0.2.6",
+      "trampoline": "0.1.2"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "scored_cells": 4141,
+  "scored_windows": 211191,
+  "scorer_sha256": "4a316da3b8ed8cd789b30f998437a5d80d87d4edcb222715f5686eb94e845f99",
+  "source": "M07",
+  "status": "h100_matched_noise_fold_scored",
+  "task": "A4",
+  "training_windows": 1409553,
+  "variant": "fluorescence_origin_frame_reveal",
+  "windows_without_truth": 0
+}

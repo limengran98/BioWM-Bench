@@ -1,0 +1,32 @@
+{
+  "version": "icml-followup-v1",
+  "status": "frozen before scoring the two new endpoints",
+  "uncertainty": {
+    "unit": "outer holdout (S13 strain or S02 replicate)",
+    "interval": "95% paired percentile bootstrap of equal-weight outer-fold contrasts, conditional on these fits",
+    "bootstrap_draws": 20000,
+    "seed": 20261208
+  },
+  "s13_a4": {
+    "source": "S13, outside the 23-source report",
+    "upstream_split": "pilot-runs/S13/a1-strain-prefix-candidate-v1/run-spec.json",
+    "membership": "All eight leave-one-strain-out folds. Keep the same native movie segments and observed-frame clocks as the existing A1 audit.",
+    "history_and_target": "Keep eight native history slots and the same four future slots. Mask the origin reading in the pre-update view. Use the same training-only normalization and fitted weights in both views. Expose no treatment labels.",
+    "cohort": "Origin is observed in the full view and at least one of the four targets is observed. The model and all references use identical windows in both views.",
+    "model": "GRU with 32 hidden units and one layer, Adam, masked MSE, seed 20261208 plus fold, 4 epochs, batch 512, learning rate 0.001 and clip norm 5. Uniformly sample at most 32768 eligible training windows per fold before fitting. Train with the origin visible.",
+    "other_model": "Reuse the audited A1 ARX checkpoint for each held-out strain.",
+    "references": "Carry the latest finite reading or extrapolate an ordinary least squares slope from the visible history using native frame indices. Fall back to the training mean for empty history and to a constant for one visible reading.",
+    "aggregation": "nMAE over observed target frames, then mean across windows within each ROI, ROIs within each movie, movies within each acquisition date, dates within each strain, and strains with equal weights.",
+    "primary": "GRU nMAE reduction minus persistence nMAE reduction",
+    "secondary": "GRU nMAE reduction minus linear trend nMAE reduction, updated nMAE comparisons, and corresponding ARX results."
+  },
+  "s02_sampling": {
+    "source": "S02 official 15-minute A1 forecast protocol, with five frozen publication replicates",
+    "decision": "Choose exactly one shared future minute (1 to 15) for all observed-origin cells in each field and forecast window. Both learned policies see the same history and recorded pulse schedule. Each policy chooses before inspecting any future signals or their missingness.",
+    "policies": "Official GRU and ARX checkpoints each propose the minute that maximizes cells within one minute of their predicted peaks. Include all cells with an observed origin when voting. Ties pick the earliest time. Compare to a fixed midpoint and a fixed minute picked from training folds with the same hit criterion. Also report a hindsight oracle for scale.",
+    "hit": "A measured frame within one minute of the unique largest value in a complete 15-minute future trajectory. The largest value must be interior and exceed both endpoints by at least 0.25 training SD, following the existing peak-time ablation.",
+    "aggregation": "Within each field, divide the number of hits by the number of eligible peaks across scored windows. Equal-weight fields with eligible peaks within replicate, then equal-weight the five held-out replicates. Report peak coverage, decision counts and absolute peak-time miss distance on scored peaks.",
+    "primary": "GRU minus the training-selected fixed minute in hit rate",
+    "secondary": "GRU versus official ARX, fixed midpoint and hindsight oracle."
+  }
+}

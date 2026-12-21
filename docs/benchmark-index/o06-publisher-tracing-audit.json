@@ -1,0 +1,232 @@
+{
+  "audit_script_sha256": "d11dbc3092603482773cfdfcc53b276ee8e9c433a9a3a63f5c2ae4f1effe58aa",
+  "checked_utc": "2026-12-05T06:14:19.296091+00:00",
+  "cross_figure_analysis_subsets": {
+    "8c_with_8a_coordinates": 1804,
+    "exact_8a_coordinates_for_8c": 1804,
+    "extended_7c_count": 1804,
+    "extended_8a_count": 2777,
+    "extended_8c_count": 1804,
+    "same_7c_and_8c_barcode_set": true,
+    "same_transition_cluster_for_shared_7c_and_8c": 1804
+  },
+  "decision": "The paper releases two-window states keyed by 2,965 GEM barcodes. B03, B05, and B07 require the barcode-to-array or donor map and evidence of independence before freezing A3.",
+  "figure_6bc": {
+    "also_matches_endpoint_barcode_string": 5,
+    "distinct_window_1_labels": 8,
+    "distinct_window_2_labels": 8,
+    "figure_7a_same_barcode_set": true,
+    "matches_all_tracing_modalities": 2965,
+    "matches_tracing_by_modality": {
+      "Cytokine": 2965,
+      "HTO": 2965,
+      "RNA": 2965,
+      "SurfaceMarker": 2965
+    },
+    "tracing_ids_absent_from_one_or_more_modalities": [],
+    "unique_two_window_labels": 2965,
+    "window_1_values_are_present": 2965,
+    "window_2_values_are_present": 2965
+  },
+  "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200690",
+  "geo_archive_sha256": "84d9494cc8bc452e0ec84f230546c8c71a90f6d7939da70a3377b493174bb1a0",
+  "geo_four_assay_barcode_counts": {
+    "EndTimePoint": 4875,
+    "Tracing": 3223
+  },
+  "paired_label_csv": {
+    "file": "publisher-two-window-barcode-labels.csv",
+    "rows": 2965,
+    "sha256": "22454fcb327fb61bc8684c2492a57a992722316103961b5a6d39f69834d7ff54"
+  },
+  "paper": "https://doi.org/10.1038/s41592-023-01841-y",
+  "peer_review_provenance": {
+    "bytes": 4606775,
+    "method": "Rendered the publisher PDF, located relevant passages with offline OCR, and visually verified pages 12 and 16.",
+    "page_12": {
+      "figure_5_flow_cytometry_time_points": 4,
+      "link": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM3_ESM.pdf#page=12",
+      "observation": "The authors describe the three arrays for the sequencing-based multi-omics arm and separately discuss four time points compared by flow cytometry.",
+      "reported_tracing_arrays": 3,
+      "tracing_sequencing_activation_hours": 10
+    },
+    "page_16": {
+      "endpoint_donors_in_described_pool": 1,
+      "endpoint_stimulation_hours": [
+        0,
+        1,
+        6,
+        16
+      ],
+      "link": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM3_ESM.pdf#page=16",
+      "observation": "The authors describe cells from the same donor assigned to four time points, condition-hashed, and pooled for 10x processing and sequencing.",
+      "pooled_after_condition_hashing_before_chromium": true
+    },
+    "pages": 32,
+    "publication_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM3_ESM.pdf",
+    "scope": "The endpoint A2 folds hold out time points within the published donor pool. The tracing A3 still requires a barcode-to-array or donor assignment plus independent-acquisition evidence.",
+    "sha256": "42761bef9ec931ad480dccf2cb66eeb27b1a7c4e8fe746d9fcf47527eadab37d",
+    "verified_utc": "2026-12-05T07:01:55.637398+00:00"
+  },
+  "repeat_tables_and_receipt_byte_identical": true,
+  "reporting_summary": {
+    "bytes": 2637654,
+    "page": 2,
+    "publication_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM2_ESM.pdf#page=2",
+    "reported_multiomics_tracing_arrays": 3,
+    "review_method": "Visually reviewed the rendered publisher PDF because the study design section is not selectable text.",
+    "scope": "The reporting summary states the number of arrays used for secretion tracing. It does not link barcodes to arrays or establish independently collected donors for the published barcode pool.",
+    "section": "Life sciences study design, Replication",
+    "sha256": "7113c2793f11eb1ba36d7ffe7a80e12e081e8d774ba563a78ddf4f7dab36231b"
+  },
+  "source": "O06",
+  "task": "A3",
+  "workbooks": {
+    "Extended Data Figure 7": {
+      "bytes": 248901,
+      "linked_parts": [],
+      "publication_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM15_ESM.xlsx",
+      "sha256": "465f9ae73c86284735653d2ae21c3a9b853532258550301d3535bf76682f9914",
+      "sheets": {
+        "Extended Data Fig. 7a": {
+          "first_row": {
+            "B": "UMAP_1",
+            "C": "UMAP_2",
+            "D": "SCT_cluster"
+          },
+          "rows_after_header": 2965
+        },
+        "Extended Data Fig. 7b": {
+          "first_row": {
+            "B": "avg.exp",
+            "C": "pct.exp",
+            "D": "features.plot",
+            "E": "id",
+            "F": "avg.exp.scaled"
+          },
+          "rows_after_header": 156
+        },
+        "Extended Data Fig. 7c": {
+          "first_row": {
+            "B": "cyto_umap_1",
+            "C": "cyto_umap_2",
+            "D": "Cyto_cluster"
+          },
+          "rows_after_header": 1804
+        },
+        "Extended Data Fig. 7d": {
+          "first_row": {
+            "B": "avg.exp",
+            "C": "pct.exp",
+            "D": "features.plot",
+            "E": "id",
+            "F": "avg.exp.scaled"
+          },
+          "rows_after_header": 60
+        }
+      }
+    },
+    "Extended Data Figure 8": {
+      "bytes": 258696,
+      "linked_parts": [],
+      "publication_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM16_ESM.xlsx",
+      "sha256": "cdd4001673d8bdc25c2a9621345f309df3cae386ae3c9e46570efe53d329fd46",
+      "sheets": {
+        "Extended Data Fig. 8a": {
+          "first_row": {
+            "B": "smumap_1",
+            "C": "smumap_2",
+            "D": "SM_cluster"
+          },
+          "rows_after_header": 2777
+        },
+        "Extended Data Fig. 8b": {
+          "first_row": {
+            "B": "avg.exp",
+            "C": "pct.exp",
+            "D": "features.plot",
+            "E": "id",
+            "F": "avg.exp.scaled",
+            "K": "avg.exp",
+            "L": "pct.exp",
+            "M": "features.plot",
+            "N": "id",
+            "O": "avg.exp.scaled"
+          },
+          "rows_after_header": 374
+        },
+        "Extended Data Fig. 8c": {
+          "first_row": {
+            "B": "smumap_1",
+            "C": "smumap_2",
+            "D": "Cyto_cluster"
+          },
+          "rows_after_header": 1804
+        },
+        "Extended Data Fig. 8d": {
+          "first_row": {
+            "B": "Activated CD4 TN",
+            "C": "Activated CD8 TN",
+            "D": "TCMRA_early",
+            "E": "CD4 TCMRA_late",
+            "F": "CD8_TCMRA_late",
+            "G": "CD4 TCMO",
+            "H": "CD8 TCMO",
+            "I": "CD4 TCMO_late",
+            "J": "CD4 TEM",
+            "K": "CD8 TEM",
+            "L": "Other T"
+          },
+          "rows_after_header": 10
+        }
+      }
+    },
+    "Figure 6": {
+      "bytes": 96177,
+      "linked_parts": [],
+      "publication_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-023-01841-y/MediaObjects/41592_2023_1841_MOESM8_ESM.xlsx",
+      "sha256": "84005524eec1ece572eb1b6d26a8c5d56514955b6e6d0a0d0e5d023b1383ca19",
+      "sheets": {
+        "Fig. 6b,c": {
+          "first_row": {
+            "B": "Secretion.1st",
+            "C": "Secretion.2nd"
+          },
+          "rows_after_header": 2965
+        },
+        "Fig. 6d": {
+          "first_row": {
+            "B": "IFN-\u03b3",
+            "C": "IL-2",
+            "D": "TNF-\u03b1"
+          },
+          "rows_after_header": 17
+        },
+        "Fig. 6e": {
+          "first_row": {
+            "B": "avg.exp",
+            "C": "pct.exp",
+            "D": "features.plot",
+            "E": "id",
+            "F": "avg.exp.scaled",
+            "J": "avg.exp",
+            "K": "pct.exp",
+            "L": "features.plot",
+            "M": "id",
+            "N": "avg.exp.scaled"
+          },
+          "rows_after_header": 160
+        },
+        "Fig. 6f": {
+          "first_row": {
+            "B": "Description",
+            "C": "FDR q-value",
+            "D": "Count",
+            "E": "Secretion"
+          },
+          "rows_after_header": 16
+        }
+      }
+    }
+  }
+}

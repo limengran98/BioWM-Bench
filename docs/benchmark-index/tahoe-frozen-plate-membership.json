@@ -1,0 +1,586 @@
+{
+  "source": "O09",
+  "source_revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "status": "plate_membership_frozen",
+  "scope": "Group membership for the full-quality expression cohort",
+  "acquired_files": 3395,
+  "acquired_bytes": 339946739020,
+  "expression_shards": 3388,
+  "samples": 1344,
+  "expression_rows": 95624334,
+  "observation_rows": 100648790,
+  "observation_only_minimal_filter_ids": 5024456,
+  "identity_comparison": "full_filter_release_matched",
+  "folds": {
+    "plate1": {
+      "query_plate": "plate1",
+      "train_plates": [
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 5299930,
+      "query_samples": 96
+    },
+    "plate2": {
+      "query_plate": "plate2",
+      "train_plates": [
+        "plate1",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 7687184,
+      "query_samples": 96
+    },
+    "plate3": {
+      "query_plate": "plate3",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 4158278,
+      "query_samples": 96
+    },
+    "plate4": {
+      "query_plate": "plate4",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 6679884,
+      "query_samples": 96
+    },
+    "plate5": {
+      "query_plate": "plate5",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 5908471,
+      "query_samples": 96
+    },
+    "plate6": {
+      "query_plate": "plate6",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 7285856,
+      "query_samples": 96
+    },
+    "plate7": {
+      "query_plate": "plate7",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 5227768,
+      "query_samples": 96
+    },
+    "plate8": {
+      "query_plate": "plate8",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 8516367,
+      "query_samples": 96
+    },
+    "plate9": {
+      "query_plate": "plate9",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 5569622,
+      "query_samples": 96
+    },
+    "plate10": {
+      "query_plate": "plate10",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate11",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 7731986,
+      "query_samples": 96
+    },
+    "plate11": {
+      "query_plate": "plate11",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate12",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 7062820,
+      "query_samples": 96
+    },
+    "plate12": {
+      "query_plate": "plate12",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate13",
+        "plate14"
+      ],
+      "query_cells": 10188591,
+      "query_samples": 96
+    },
+    "plate13": {
+      "query_plate": "plate13",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate14"
+      ],
+      "query_cells": 8106500,
+      "query_samples": 96
+    },
+    "plate14": {
+      "query_plate": "plate14",
+      "train_plates": [
+        "plate1",
+        "plate2",
+        "plate3",
+        "plate4",
+        "plate5",
+        "plate6",
+        "plate7",
+        "plate8",
+        "plate9",
+        "plate10",
+        "plate11",
+        "plate12",
+        "plate13"
+      ],
+      "query_cells": 6201077,
+      "query_samples": 96
+    }
+  },
+  "coverage_by_fold": {
+    "plate1": {
+      "treated_samples": {
+        "seen_dose": 15,
+        "new_dose_seen_label": 79,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 595,
+        "new_dose_seen_label": 3948,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 595,
+        "new_dose_seen_label": 3948,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 595
+    },
+    "plate2": {
+      "treated_samples": {
+        "seen_dose": 5,
+        "new_dose_seen_label": 89,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4429,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4429,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 250
+    },
+    "plate3": {
+      "treated_samples": {
+        "seen_dose": 5,
+        "new_dose_seen_label": 89,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4450,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4450,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 250
+    },
+    "plate4": {
+      "treated_samples": {
+        "seen_dose": 1,
+        "new_dose_seen_label": 93,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 50,
+        "new_dose_seen_label": 4650,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 50,
+        "new_dose_seen_label": 4650,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 50
+    },
+    "plate5": {
+      "treated_samples": {
+        "seen_dose": 6,
+        "new_dose_seen_label": 88,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 300,
+        "new_dose_seen_label": 4400,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 300,
+        "new_dose_seen_label": 4400,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 300
+    },
+    "plate6": {
+      "treated_samples": {
+        "seen_dose": 94,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 4700,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 4700,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 4696
+    },
+    "plate7": {
+      "treated_samples": {
+        "seen_dose": 14,
+        "new_dose_seen_label": 80,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 700,
+        "new_dose_seen_label": 4000,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 700,
+        "new_dose_seen_label": 4000,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 700
+    },
+    "plate8": {
+      "treated_samples": {
+        "seen_dose": 13,
+        "new_dose_seen_label": 81,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 650,
+        "new_dose_seen_label": 4050,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 650,
+        "new_dose_seen_label": 4050,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 650
+    },
+    "plate9": {
+      "treated_samples": {
+        "seen_dose": 13,
+        "new_dose_seen_label": 81,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 650,
+        "new_dose_seen_label": 4050,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 650,
+        "new_dose_seen_label": 4050,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 650
+    },
+    "plate10": {
+      "treated_samples": {
+        "seen_dose": 5,
+        "new_dose_seen_label": 89,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4450,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 250,
+        "new_dose_seen_label": 4450,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 250
+    },
+    "plate11": {
+      "treated_samples": {
+        "seen_dose": 3,
+        "new_dose_seen_label": 91,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 150,
+        "new_dose_seen_label": 4550,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 150,
+        "new_dose_seen_label": 4550,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 150
+    },
+    "plate12": {
+      "treated_samples": {
+        "seen_dose": 3,
+        "new_dose_seen_label": 91,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 150,
+        "new_dose_seen_label": 4550,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 150,
+        "new_dose_seen_label": 4550,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 150
+    },
+    "plate13": {
+      "treated_samples": {
+        "seen_dose": 58,
+        "new_dose_seen_label": 0,
+        "new_label": 36
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 2900,
+        "new_dose_seen_label": 0,
+        "new_label": 1800
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 2900,
+        "new_dose_seen_label": 0,
+        "new_label": 1800
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 2745
+    },
+    "plate14": {
+      "treated_samples": {
+        "seen_dose": 94,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "query_cell_lines_with_both_vehicle_samples": 50,
+      "observed_sample_cell_line_pairs": {
+        "seen_dose": 4696,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "pairs_with_both_query_vehicle_samples": {
+        "seen_dose": 4696,
+        "new_dose_seen_label": 0,
+        "new_label": 0
+      },
+      "pairs_with_same_dose_and_both_vehicle_samples_on_query_and_training_plates": 4696
+    }
+  },
+  "evidence": {
+    "acquisition": {
+      "file": "O09.completion-verification.json",
+      "sha256": "8206d8567ad0f4509ee654fbaf4cc249d6a6aa7c69e7e1bac2658d1836bf6d1c"
+    },
+    "identity": {
+      "file": "O09.cell-identity-audit.json",
+      "sha256": "a3e684fd5504581356b62984ad52e4495652c22692a2899b8fd98e1fbca99be5"
+    },
+    "expression_coverage": {
+      "file": "O09.full-expression-plate-split-audit.json",
+      "sha256": "d66149d5c0d7f1cd64eb88dd63ca3d6c1d8db87385720d6e19723d9c13338fe1"
+    },
+    "observation_coverage": {
+      "file": "O09.observation-plate-split-audit.json",
+      "sha256": "bd1453ddb2f17cd8da8ba14938e9138d711449409d874e489f256928219b5adf"
+    },
+    "membership": {
+      "file": "O09.observation-plate-membership.json",
+      "sha256": "cfca10caf6b54657bf5bd71530a0cab61a28058ccb16597ae069cea653a786c7"
+    }
+  }
+}

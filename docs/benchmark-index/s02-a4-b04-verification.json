@@ -1,0 +1,102 @@
+{
+  "fold_macro": {
+    "fold_sample_sd": 0.08722757325453857,
+    "folds_improved": 5,
+    "frozen": 0.6179254317886824,
+    "update_gain": 0.5216496504238224,
+    "updated": 0.09627578136485998,
+    "wins_vs_persistence": {
+      "frozen": 0,
+      "updated": 5
+    }
+  },
+  "folds": {
+    "1": {
+      "observed_update_windows": 282702,
+      "scored_windows": 287180,
+      "scores": {
+        "model": {
+          "frozen": 0.5137565195779613,
+          "update_gain": 0.3925714197620045,
+          "updated": 0.12118509981595685
+        },
+        "persistence": {
+          "frozen": 0.19312904868305966,
+          "update_gain": 0.05247797617208566,
+          "updated": 0.140651072510974
+        }
+      }
+    },
+    "2": {
+      "observed_update_windows": 85997,
+      "scored_windows": 86000,
+      "scores": {
+        "model": {
+          "frozen": 0.6183580777720359,
+          "update_gain": 0.5375408694004855,
+          "updated": 0.08081720837155033
+        },
+        "persistence": {
+          "frozen": 0.1397706721825557,
+          "update_gain": 0.029629844361303337,
+          "updated": 0.11014082782125237
+        }
+      }
+    },
+    "3": {
+      "observed_update_windows": 86000,
+      "scored_windows": 86000,
+      "scores": {
+        "model": {
+          "frozen": 0.6070233526927087,
+          "update_gain": 0.5455594963979147,
+          "updated": 0.06146385629479398
+        },
+        "persistence": {
+          "frozen": 0.09954910327097338,
+          "update_gain": 0.020707288030342233,
+          "updated": 0.07884181524063115
+        }
+      }
+    },
+    "4": {
+      "observed_update_windows": 84649,
+      "scored_windows": 84811,
+      "scores": {
+        "model": {
+          "frozen": 0.6023351183093424,
+          "update_gain": 0.49934052689986386,
+          "updated": 0.10299459140947853
+        },
+        "persistence": {
+          "frozen": 0.18077620711703798,
+          "update_gain": 0.040990934677715446,
+          "updated": 0.13978527243932254
+        }
+      }
+    },
+    "5": {
+      "observed_update_windows": 61877,
+      "scored_windows": 61901,
+      "scores": {
+        "model": {
+          "frozen": 0.7481540905913637,
+          "update_gain": 0.6332359396588435,
+          "updated": 0.11491815093252024
+        },
+        "persistence": {
+          "frozen": 0.20322535866345506,
+          "update_gain": 0.0466323126172942,
+          "updated": 0.15659304604616087
+        }
+      }
+    }
+  },
+  "method": "B04",
+  "reference_lock_sha256": "6ea095e4b45373362eac2987dbf411cc2002b5e1062a3f1d7288f59785edb4da",
+  "run_spec_sha256": "f1b892f8914b96f9f4eadc9d09a1b53b7abef37bc3fe237dacd8b96586ee848b",
+  "source": "S02",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "binary_recent_five_reveal"
+}

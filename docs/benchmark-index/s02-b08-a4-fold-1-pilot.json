@@ -1,0 +1,58 @@
+{
+  "a1_checkpoint_sha256": "6224c2c7bcfcaf8506102f6491377d2d0263e6734234d0ccf4af49de6e6035bf",
+  "a1_fit_spec_sha256": "985e74c809480b7ccff7fad0820e128627a2300f62dbd4ca68cd0ab92b39d784",
+  "a1_metrics_sha256": "e76285c6524d2f31e83c9a3f15d370dcd228d4eba850f4dcb4161a54b3757f53",
+  "a4_reference_metrics_sha256": "df95bba446b1361daa713eb38e00bf86d5a0489ba6f2ddf120837d0f92f4efdc",
+  "a4_score_sha256": "bff8380721251d684005a6bf0e5fd8e9c38dbf3f768393da5602d92f4c1ca3d8",
+  "field_count": 30,
+  "fold": 1,
+  "lane": "primary",
+  "largest_absolute_updated_nmae_difference_from_a1_across_fields": 3.3565186741135733e-10,
+  "method": "B08",
+  "observed_update_windows": 282702,
+  "rng": {
+    "seed": 20261123,
+    "training_batches_with_targets": 7500,
+    "training_windows": 320000
+  },
+  "rng_rule": "Recreate the post-fit draw streams and use identical draws for both visibility views.",
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.1.4",
+      "torch": "2.3.1+cu121",
+      "torchsde": "0.2.6",
+      "trampoline": "0.1.2"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "scored_timepoints": 4242148,
+  "scored_windows": 287180,
+  "scorer_sha256": "ea80c04b2b9ed8fcde7d97e0c2db05bd14676e54410302bfff28f8c3fdd6b258",
+  "scores": {
+    "model": {
+      "frozen": 0.6029349887153861,
+      "update_gain": 0.48445681180525285,
+      "updated": 0.11847817691013322
+    },
+    "persistence": {
+      "frozen": 0.19312904868305966,
+      "update_gain": 0.05247797617208566,
+      "updated": 0.140651072510974
+    }
+  },
+  "source": "S02",
+  "status": "h100_matched_noise_fold_scored",
+  "task": "A4",
+  "variant": "binary_recent_five_reveal"
+}

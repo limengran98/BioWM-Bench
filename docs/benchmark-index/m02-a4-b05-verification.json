@@ -1,0 +1,112 @@
+{
+  "a1_fitting_device": "cuda",
+  "folds": {
+    "1": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 123269,
+      "scores": {
+        "B05": {
+          "frozen": 0.3224521170179432,
+          "update_gain": 0.08173707102974095,
+          "updated": 0.24071504598820223
+        },
+        "persistence": {
+          "frozen": 0.47905726433891144,
+          "update_gain": 0.12061157751879997,
+          "updated": 0.35844568682011146
+        }
+      }
+    },
+    "2": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 91402,
+      "scores": {
+        "B05": {
+          "frozen": 0.32979255848764577,
+          "update_gain": 0.09893341229725783,
+          "updated": 0.23085914619038794
+        },
+        "persistence": {
+          "frozen": 0.4441860731522632,
+          "update_gain": 0.11494347450732711,
+          "updated": 0.3292425986449361
+        }
+      }
+    },
+    "3": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 94131,
+      "scores": {
+        "B05": {
+          "frozen": 0.4204762303838284,
+          "update_gain": 0.186846321892189,
+          "updated": 0.23362990849163942
+        },
+        "persistence": {
+          "frozen": 0.5037419249893589,
+          "update_gain": 0.12582304201444822,
+          "updated": 0.37791888297491066
+        }
+      }
+    },
+    "4": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 120431,
+      "scores": {
+        "B05": {
+          "frozen": 0.3480610189972394,
+          "update_gain": 0.10347871396608901,
+          "updated": 0.2445823050311504
+        },
+        "persistence": {
+          "frozen": 0.5066645506480445,
+          "update_gain": 0.13148522663302042,
+          "updated": 0.3751793240150241
+        }
+      }
+    },
+    "5": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 146623,
+      "scores": {
+        "B05": {
+          "frozen": 0.3468498419769295,
+          "update_gain": 0.09874124993472785,
+          "updated": 0.24810859204220162
+        },
+        "persistence": {
+          "frozen": 0.4902024110988739,
+          "update_gain": 0.12513420996090902,
+          "updated": 0.3650682011379649
+        }
+      }
+    },
+    "6": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 137878,
+      "scores": {
+        "B05": {
+          "frozen": 0.3788703225173145,
+          "update_gain": 0.1259512293620501,
+          "updated": 0.2529190931552644
+        },
+        "persistence": {
+          "frozen": 0.5015452140486331,
+          "update_gain": 0.11983751742793014,
+          "updated": 0.3817076966207029
+        }
+      }
+    }
+  },
+  "mean_revealed_persistence_minus_model": 0.12279138321913402,
+  "method": "B05",
+  "reference_receipt_sha256": "864a07daded45341f8bce308c8a23726032b5e52deb0834d103fe9efcd8249f2",
+  "revealed_difference_sample_sd": 0.015584664370329338,
+  "run_spec_sha256": "3361c198a9da878c4db76f804de47ad4aaf010cc4913449c88079f92e9d1975e",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "M02",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "moma_length_origin_frame_reveal",
+  "wins_after_reveal": 6
+}

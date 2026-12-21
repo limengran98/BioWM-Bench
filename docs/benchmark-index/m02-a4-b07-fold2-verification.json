@@ -1,0 +1,51 @@
+{
+  "verified_at": "2026-12-01T14:16:29+08:00",
+  "source": "M02",
+  "task": "A4",
+  "method": "B07",
+  "fold": 2,
+  "total_folds": 6,
+  "score_metrics_sha256": "89ce4ee3088d869ea0905bb9403779705a5c821af72575e298d870149f2322ee",
+  "primary_bound_sha256": "c291af93e3428072dc03d6308f9e1b67376b14bb82dce5288fc9af3f2497f951",
+  "replay_bound_sha256": "c291af93e3428072dc03d6308f9e1b67376b14bb82dce5288fc9af3f2497f951",
+  "matches_frozen_a1_and_persistence": true,
+  "primary_and_replay_metrics_identical": true,
+  "matched_acquisition_summary": {
+    "frozen": {
+      "mean_persistence_minus_b07": 0.12439414459092778,
+      "sample_sd_across_holdout_groups": 0.04456681680281927,
+      "wins": 6,
+      "relative_nmae_reduction": 0.28004962809423006
+    },
+    "updated": {
+      "mean_persistence_minus_b07": 0.10084085533123072,
+      "sample_sd_across_holdout_groups": 0.032106886511083677,
+      "wins": 6,
+      "relative_nmae_reduction": 0.30628131276530274
+    }
+  },
+  "scored_windows": 91402,
+  "paired_a4_scores": {
+    "B07": {
+      "frozen": 0.3197919285613355,
+      "update_gain": 0.0913901852476301,
+      "updated": 0.22840174331370539
+    },
+    "persistence": {
+      "frozen": 0.4441860731522632,
+      "update_gain": 0.11494347450732711,
+      "updated": 0.3292425986449361
+    }
+  },
+  "frozen_input_sha256": {
+    "a1_checkpoint": "d4243723df7bc6de84af926e5f62d64ccb76549b97cea1548f272c306ed1d04c",
+    "a1_fit": "3b6886bd544d724129bb2c191f9f9bcf232a6d79748d2130fa8959da82714fd2",
+    "a1_metrics": "6abbf9320b069731f9666372942c3aeb92bb8aab09724a5e93ae5c696ddb5d28",
+    "a1_runtime": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0",
+    "a1_split": "fd36cd36f21cfa0c85f56b8d9918b0e582ad4478494ae2f086f09c5c104ca8c2",
+    "a4_receipt": "864a07daded45341f8bce308c8a23726032b5e52deb0834d103fe9efcd8249f2",
+    "a4_reference": "a057dd3ba3a3530b9a35778ea74cdeb1ded7746a1236c30f92bd6b9bc1ad331c",
+    "a4_scorer": "23fd6ee7eac28b3c582802d918725fd76c972f26cb6dadce66f052297b61c608"
+  },
+  "scope": "Independently replayed A4 scores for holdout fold 2 of 6."
+}

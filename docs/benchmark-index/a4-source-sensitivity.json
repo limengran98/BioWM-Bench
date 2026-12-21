@@ -1,0 +1,195 @@
+{
+  "all_sources": {
+    "leave_one_source_out_median_log_shift": {
+      "M01": -0.49307052895842474,
+      "M02": -0.49307052895842474,
+      "M05": -0.49307052895842474,
+      "M07": -0.4471663602175353,
+      "S01": -0.4471663602175353,
+      "S02": -0.4471663602175353,
+      "S04": -0.4471663602175353,
+      "S05": -0.49307052895842474,
+      "S06": -0.4471663602175353,
+      "S07": -0.49307052895842474
+    },
+    "median_error_ratio_across_sources": {
+      "frozen": 1.5851160453618063,
+      "updated": 0.9167903908045811
+    },
+    "median_paired_log_ratio_shift": -0.47011844458798,
+    "negative_paired_shift_sources": [
+      "M01",
+      "M02",
+      "M07",
+      "S01",
+      "S02",
+      "S04",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "ratio_below_one_sources": {
+      "frozen": [],
+      "updated": [
+        "M01",
+        "M02",
+        "M07",
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    "source_count": 10
+  },
+  "by_source": {
+    "M01": {
+      "median_error_ratio": {
+        "frozen": 1.1400802229939995,
+        "updated": 0.97583427984072
+      },
+      "median_paired_log_ratio_shift": -0.1427677976660246,
+      "reference_run": "M01/a4-origin-frame-persistence-h100-v1",
+      "variant": "sfp1_origin_frame_reveal"
+    },
+    "M02": {
+      "median_error_ratio": {
+        "frozen": 1.2952179066448801,
+        "updated": 0.670500595479955
+      },
+      "median_paired_log_ratio_shift": -0.4471663602175353,
+      "reference_run": "M02/a4-origin-frame-persistence-h100-v1",
+      "variant": "moma_length_origin_frame_reveal"
+    },
+    "M05": {
+      "median_error_ratio": {
+        "frozen": 1.1154051725955412,
+        "updated": 1.1356296924707237
+      },
+      "median_paired_log_ratio_shift": 0.05599432746593559,
+      "reference_run": "M05/a4-origin-frame-persistence-h100-v1",
+      "variant": "figure1e_origin_frame_reveal"
+    },
+    "M07": {
+      "median_error_ratio": {
+        "frozen": 3.2697375353202247,
+        "updated": 0.8319083671014381
+      },
+      "median_paired_log_ratio_shift": -1.2953925310778165,
+      "reference_run": "M07/a4-origin-frame-h100-v1",
+      "variant": "fluorescence_origin_frame_reveal"
+    },
+    "S01": {
+      "median_error_ratio": {
+        "frozen": 1.5555611347946456,
+        "updated": 0.9431135495775211
+      },
+      "median_paired_log_ratio_shift": -0.49307052895842474,
+      "reference_run": "S01/a4-origin-frame-persistence-h100-v1",
+      "variant": "measured_origin_frame_reveal"
+    },
+    "S02": {
+      "median_error_ratio": {
+        "frozen": 3.2399414307125873,
+        "updated": 0.7693191923892786
+      },
+      "median_paired_log_ratio_shift": -1.4447013752228082,
+      "reference_run": "S02/a4-observation-update-persistence-h100-v1",
+      "variant": "binary_recent_five_reveal"
+    },
+    "S04": {
+      "median_error_ratio": {
+        "frozen": 2.1812795190934207,
+        "updated": 0.6639833105083671
+      },
+      "median_paired_log_ratio_shift": -1.1224871349403922,
+      "reference_run": "S04/a4-origin-frame-persistence-h100-v1",
+      "variant": "optofgfr_origin_frame_reveal"
+    },
+    "S05": {
+      "median_error_ratio": {
+        "frozen": 1.3008181036668622,
+        "updated": 0.9275004050924003
+      },
+      "median_paired_log_ratio_shift": -0.30683024870962783,
+      "reference_run": "S05/a4-origin-frame-persistence-h100-v1",
+      "variant": "two_channels_origin_frame_reveal"
+    },
+    "S06": {
+      "median_error_ratio": {
+        "frozen": 1.8177173848341848,
+        "updated": 0.906080376516762
+      },
+      "median_paired_log_ratio_shift": -0.6689042803627026,
+      "reference_run": "S06/a4-origin-frame-persistence-h100-v1",
+      "variant": "figure3_origin_frame_reveal"
+    },
+    "S07": {
+      "median_error_ratio": {
+        "frozen": 1.614670955928967,
+        "updated": 1.078142928966117
+      },
+      "median_paired_log_ratio_shift": -0.4218067457189541,
+      "reference_run": "S07/a4-origin-frame-persistence-h100-v1",
+      "variant": "measured_origin_frame_reveal"
+    }
+  },
+  "common_methods": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08"
+  ],
+  "index_sha256": {
+    "data-task-method.csv": "7a3a293c9b63fcac772a5c8a1687a4b1a3b75fa907ece51ee90ce674b9f99949",
+    "simple-references.csv": "ff325a66130511be17e5798c58a3d0641926f2dfdb70017b85a61fe500e8edfb"
+  },
+  "metric": "nMAE",
+  "origin_frame_only": {
+    "leave_one_source_out_median_log_shift": {
+      "M01": -0.47011844458798,
+      "M02": -0.4574386373386894,
+      "M05": -0.47011844458798,
+      "M07": -0.4344865529682447,
+      "S01": -0.4344865529682447,
+      "S04": -0.4344865529682447,
+      "S05": -0.47011844458798,
+      "S06": -0.4344865529682447,
+      "S07": -0.47011844458798
+    },
+    "median_error_ratio_across_sources": {
+      "frozen": 1.5555611347946456,
+      "updated": 0.9275004050924003
+    },
+    "median_paired_log_ratio_shift": -0.4471663602175353,
+    "negative_paired_shift_sources": [
+      "M01",
+      "M02",
+      "M07",
+      "S01",
+      "S04",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "ratio_below_one_sources": {
+      "frozen": [],
+      "updated": [
+        "M01",
+        "M02",
+        "M07",
+        "S01",
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    "source_count": 9
+  },
+  "task": "A4"
+}

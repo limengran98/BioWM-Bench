@@ -1,0 +1,15 @@
+{
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "h100_independent_replay": [
+    "B11",
+    "B13"
+  ],
+  "origin": "huggingface:tahoebio/Tahoe-100M",
+  "query_groups": 224,
+  "query_plates": 14,
+  "scope": "representative known-dose plate holdout",
+  "source": "O09",
+  "source_version": "Tahoe-100M-349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "task": "B",
+  "variant": "known_condition_plate_pilot_v1"
+}

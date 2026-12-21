@@ -1,0 +1,13 @@
+{
+  "version": "2.0-draft.1",
+  "root": "persistent/biowm-share/payload",
+  "raw_datasets": "data/raw",
+  "processed_datasets": "data/processed",
+  "manifests": "data/manifests",
+  "published_weights": "models/pretrained",
+  "training_checkpoints": "models/checkpoints",
+  "acquisition_manifest": "configs/acquisition.json",
+  "deferred_sources": [],
+  "runtime_recovery": "RUN_BIOWM.sh",
+  "temporary_cache_root": "/tmp/biowm-share"
+}

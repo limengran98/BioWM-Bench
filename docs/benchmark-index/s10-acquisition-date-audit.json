@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "403ff5cd78102d0d8b2b837f47c26930d6a48b3e4c71188a63b08fbe694a874d",
+  "author_code": "https://raw.githubusercontent.com/Adewunmi91/information_theory/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity/loadnfkb.m",
+  "author_code_sha256": "6601e8a5fd9e34b7fbfb6eaf05211dc3f2d2c3de7f6af09761a18b6238af5a92",
+  "cells_by_acquisition_date": {
+    "2015-06-29": 1833,
+    "2015-06-30": 330,
+    "2015-07-01": 2163,
+    "2015-07-02": 1232,
+    "2015-07-13": 2140,
+    "2015-07-14": 1238,
+    "2015-07-23": 1104,
+    "2015-09-03": 1131
+  },
+  "checked_utc": "2026-11-29T07:59:50+00:00",
+  "complete_numeric_trace_rows": 8695,
+  "mendeley_access": {
+    "paper_linked_draft_http_status": 401,
+    "published_public_metadata": "record not found"
+  },
+  "paper": "https://doi.org/10.1016/j.immuni.2021.04.011",
+  "paper_frame_interval_minutes": 5,
+  "preprocessing_evidence": [
+    "Published loadnfkb.m invokes nfkbmetrics(id) without optional overrides.",
+    "The current public nfkbmetrics script calls see_nfkb_native, may interpolate, and defaults to a 254-frame cap. The MAT subset has 255 frames, so the exact export revision is unresolved.",
+    "The public see_nfkb_native script subtracts a baseline using the entire recorded trajectory and filters cells using full-trajectory outlier and area statistics."
+  ],
+  "published_pipeline": {
+    "nfkbmetrics.m": {
+      "git_blob": "439f28158dba4506837bb3bbcbf7a176ca35bd88",
+      "sha256": "c9e0bbf4143a0b632a2e47c9375c6fff39923263e9af69a71582f2ce7133f6b2",
+      "url": "https://api.github.com/repos/brookstaylorjr/MACKtrack/git/blobs/439f28158dba4506837bb3bbcbf7a176ca35bd88"
+    },
+    "see_nfkb_native.m": {
+      "git_blob": "a399c25b0a80a1d492dcb2c77f04b34e8cab6f9c",
+      "sha256": "9d8acb63b4051434170d965f6935ddfc47b2bda10a3ec7fc20e9e09dc4c511d8",
+      "url": "https://api.github.com/repos/brookstaylorjr/MACKtrack/git/blobs/a399c25b0a80a1d492dcb2c77f04b34e8cab6f9c"
+    }
+  },
+  "recording_id_to_published_acquisition_date": {
+    "281": "2015-06-29",
+    "282": "2015-06-29",
+    "283": "2015-06-29",
+    "284": "2015-06-29",
+    "285": "2015-06-29",
+    "289": "2015-06-30",
+    "290": "2015-07-01",
+    "291": "2015-07-01",
+    "292": "2015-07-01",
+    "293": "2015-07-01",
+    "294": "2015-07-01",
+    "295": "2015-07-02",
+    "296": "2015-07-02",
+    "298": "2015-07-02",
+    "300": "2015-07-13",
+    "302": "2015-07-13",
+    "303": "2015-07-13",
+    "304": "2015-07-13",
+    "305": "2015-07-14",
+    "306": "2015-07-14",
+    "309": "2015-07-14",
+    "310": "2015-07-23",
+    "311": "2015-07-23",
+    "325": "2015-09-03",
+    "326": "2015-09-03",
+    "327": "2015-09-03"
+  },
+  "remaining": [
+    "pre-filter measurements and timestamps for the covered recordings or an authoritative export with prefix-visible eligibility and preprocessing",
+    "complete published coverage and donor or biological replicate mapping"
+  ],
+  "scope": "eight dated batches within the 27-recording public subset",
+  "source_id": "S10",
+  "undated_recording_counts": {
+    "274": 374
+  }
+}

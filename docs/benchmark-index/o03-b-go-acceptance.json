@@ -1,0 +1,404 @@
+{
+  "archive_sha256": {
+    "GSE250558_RAW.tar": "78c2dcf0364219c4ce8facd16871db5527d3fb0664f6ab024523a40b31368abd",
+    "GSE250558_feature_ref.csv.gz": "7b2fe1be11d5c5e279ff2cd8d6777e21710570289242cbe1ecf1a6c510756ea3"
+  },
+  "budgets": [
+    0,
+    1
+  ],
+  "comparisons": {
+    "B11": {
+      "fold_scores": {
+        "1": {
+          "budget_0_energy": 18.297858237002718,
+          "budget_1_energy": 4.995684905304971,
+          "budget_auc": 11.646771571153845
+        },
+        "2": {
+          "budget_0_energy": 17.687047829332123,
+          "budget_1_energy": 4.949555993072282,
+          "budget_auc": 11.318301911202202
+        },
+        "3": {
+          "budget_0_energy": 8.069398216932266,
+          "budget_1_energy": 4.664678790704328,
+          "budget_auc": 6.367038503818296
+        },
+        "4": {
+          "budget_0_energy": 16.56492432271444,
+          "budget_1_energy": 5.522102944305902,
+          "budget_auc": 11.043513633510171
+        },
+        "5": {
+          "budget_0_energy": 16.63314642500734,
+          "budget_1_energy": 5.466119657034198,
+          "budget_auc": 11.049633041020769
+        },
+        "6": {
+          "budget_0_energy": 18.413815093206594,
+          "budget_1_energy": 5.857198994996633,
+          "budget_auc": 12.135507044101614
+        }
+      },
+      "folds_better_than_matched_control_auc": 0,
+      "folds_improved_after_one_support_budget": 6,
+      "mean_budget_0_energy": 15.944365020699246,
+      "mean_budget_1_energy": 5.242556880903052,
+      "mean_budget_auc": 10.59346095080115,
+      "sample_sd_across_folds": 2.1112105971766804,
+      "sample_variance_across_folds": 4.457210185631115
+    },
+    "B13": {
+      "fold_scores": {
+        "1": {
+          "budget_0_energy": 1.539697028230522,
+          "budget_1_energy": 1.714009618322055,
+          "budget_auc": 1.6268533232762885
+        },
+        "2": {
+          "budget_0_energy": 1.9415901940212832,
+          "budget_1_energy": 1.876609601573409,
+          "budget_auc": 1.9090998977973461
+        },
+        "3": {
+          "budget_0_energy": 1.8440988272295358,
+          "budget_1_energy": 1.9899377939228595,
+          "budget_auc": 1.9170183105761978
+        },
+        "4": {
+          "budget_0_energy": 2.432348681526669,
+          "budget_1_energy": 1.8823780287223166,
+          "budget_auc": 2.1573633551244926
+        },
+        "5": {
+          "budget_0_energy": 2.5470879861342066,
+          "budget_1_energy": 1.7393078269567368,
+          "budget_auc": 2.143197906545472
+        },
+        "6": {
+          "budget_0_energy": 2.648334985776631,
+          "budget_1_energy": 1.7685124574622437,
+          "budget_auc": 2.2084237216194373
+        }
+      },
+      "folds_better_than_matched_control_auc": 0,
+      "folds_improved_after_one_support_budget": 4,
+      "mean_budget_0_energy": 2.158859617153141,
+      "mean_budget_1_energy": 1.8284592211599369,
+      "mean_budget_auc": 1.993659419156539,
+      "sample_sd_across_folds": 0.22038844235856658,
+      "sample_variance_across_folds": 0.04857106552523523
+    },
+    "matched_control": {
+      "fold_scores": {
+        "1": {
+          "budget_0_energy": 0.7136909704697578,
+          "budget_1_energy": 1.2512824955404536,
+          "budget_auc": 0.9824867330051057
+        },
+        "2": {
+          "budget_0_energy": 0.8089732023450822,
+          "budget_1_energy": 1.2392991496337367,
+          "budget_auc": 1.0241361759894094
+        },
+        "3": {
+          "budget_0_energy": 0.6951509439908078,
+          "budget_1_energy": 1.1278889155563714,
+          "budget_auc": 0.9115199297735896
+        },
+        "4": {
+          "budget_0_energy": 0.8224634701071072,
+          "budget_1_energy": 1.1116138081028535,
+          "budget_auc": 0.9670386391049803
+        },
+        "5": {
+          "budget_0_energy": 0.8992817397412871,
+          "budget_1_energy": 1.1034434110986662,
+          "budget_auc": 1.0013625754199766
+        },
+        "6": {
+          "budget_0_energy": 0.7945715560959269,
+          "budget_1_energy": 1.0999540134185668,
+          "budget_auc": 0.9472627847572468
+        }
+      },
+      "folds_better_than_matched_control_auc": 0,
+      "folds_improved_after_one_support_budget": 0,
+      "mean_budget_0_energy": 0.7890219804583282,
+      "mean_budget_1_energy": 1.1555802988917747,
+      "mean_budget_auc": 0.9723011396750514,
+      "sample_sd_across_folds": 0.03996036274879892,
+      "sample_variance_across_folds": 0.0015968305910155963
+    },
+    "training_mean": {
+      "fold_scores": {
+        "1": {
+          "budget_0_energy": 5.5565701151789995,
+          "budget_1_energy": 5.751892161884872,
+          "budget_auc": 5.6542311385319355
+        },
+        "2": {
+          "budget_0_energy": 5.687354051772335,
+          "budget_1_energy": 5.79180937360179,
+          "budget_auc": 5.7395817126870625
+        },
+        "3": {
+          "budget_0_energy": 5.65870951503858,
+          "budget_1_energy": 5.858647618660915,
+          "budget_auc": 5.758678566849747
+        },
+        "4": {
+          "budget_0_energy": 6.925263144352557,
+          "budget_1_energy": 6.532100286100737,
+          "budget_auc": 6.728681715226647
+        },
+        "5": {
+          "budget_0_energy": 7.031735654518491,
+          "budget_1_energy": 6.406510578931853,
+          "budget_auc": 6.7191231167251715
+        },
+        "6": {
+          "budget_0_energy": 6.865835218319913,
+          "budget_1_energy": 6.298858906610688,
+          "budget_auc": 6.582347062465301
+        }
+      },
+      "folds_better_than_matched_control_auc": 0,
+      "folds_improved_after_one_support_budget": 3,
+      "mean_budget_0_energy": 6.287577949863479,
+      "mean_budget_1_energy": 6.106636487631809,
+      "mean_budget_auc": 6.197107218747644,
+      "sample_sd_across_folds": 0.5291021621968984,
+      "sample_variance_across_folds": 0.279949098041433
+    }
+  },
+  "directions": 2,
+  "fit_hour": 12,
+  "fold_summary": "Descriptive mean, sample SD and variance over six folds. Three query panels share each replicate direction.",
+  "folds": {
+    "1": {
+      "fit_repeat": 1,
+      "libraries": {
+        "fit": "GSM7981573",
+        "query": "GSM7981576",
+        "support-1": "GSM7981575"
+      },
+      "query_groups": 8
+    },
+    "2": {
+      "fit_repeat": 1,
+      "libraries": {
+        "fit": "GSM7981573",
+        "query": "GSM7981576",
+        "support-1": "GSM7981575"
+      },
+      "query_groups": 8
+    },
+    "3": {
+      "fit_repeat": 1,
+      "libraries": {
+        "fit": "GSM7981573",
+        "query": "GSM7981576",
+        "support-1": "GSM7981575"
+      },
+      "query_groups": 7
+    },
+    "4": {
+      "fit_repeat": 2,
+      "libraries": {
+        "fit": "GSM7981574",
+        "query": "GSM7981575",
+        "support-1": "GSM7981576"
+      },
+      "query_groups": 8
+    },
+    "5": {
+      "fit_repeat": 2,
+      "libraries": {
+        "fit": "GSM7981574",
+        "query": "GSM7981575",
+        "support-1": "GSM7981576"
+      },
+      "query_groups": 8
+    },
+    "6": {
+      "fit_repeat": 2,
+      "libraries": {
+        "fit": "GSM7981574",
+        "query": "GSM7981575",
+        "support-1": "GSM7981576"
+      },
+      "query_groups": 7
+    }
+  },
+  "frozen_protocol": "O03/b-untargeted-v1/run-spec.json",
+  "frozen_protocol_sha256": "7d7867f992b147bce5428af4f85d0b290979a5c55b649040e92caba9db9daeb5",
+  "go_graph_artifact": "models/pretrained/B14/author_prior/data/graphs/go/go_top_50.csv",
+  "go_graph_sha256": "ad469c852ba9b8b5489749c7987467687aa566598fc0706fd7232aa27edce27b",
+  "independent_replays_per_method": 1,
+  "indexed_summary_format": "Canonical model summaries declare the method ID in a methods list for the shared evidence index; native metric fields are preserved.",
+  "primary_runs_per_method": 1,
+  "query_groups_across_folds": 46,
+  "query_hour": 18,
+  "runs": {
+    "B11": {
+      "device": "NVIDIA H100 80GB HBM3",
+      "fit_spec_sha256": "dffa8d16ca49d878a15081241265ed2ee8927f1fc9e889b889e70dbdf08b73d0",
+      "fold_digests": {
+        "1": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "42c9bddb8e74a35ce2beb17dddd8e010ad51dd2128214ddb025508582daf84b1",
+          "primary_metrics_sha256": "3ef33c7f75cb8804103b388ce6f32c75abbdae3e16f0a41ddb17eda63c5204f5",
+          "replay_checkpoint_sha256": "42c9bddb8e74a35ce2beb17dddd8e010ad51dd2128214ddb025508582daf84b1",
+          "replay_metrics_sha256": "3ef33c7f75cb8804103b388ce6f32c75abbdae3e16f0a41ddb17eda63c5204f5"
+        },
+        "2": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "22b3e2c2644983a3f51ecbcdbc30318427754be1e5c5657b1bdd19fa18b1c37b",
+          "primary_metrics_sha256": "adc80ee455dbb0be6aced160a69e85d99942ff5df1475cb58ce83d669d7a97a0",
+          "replay_checkpoint_sha256": "22b3e2c2644983a3f51ecbcdbc30318427754be1e5c5657b1bdd19fa18b1c37b",
+          "replay_metrics_sha256": "adc80ee455dbb0be6aced160a69e85d99942ff5df1475cb58ce83d669d7a97a0"
+        },
+        "3": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "157876f84709948032deb629dede52313d3c4e1fffa5b60f855446c447fb2293",
+          "primary_metrics_sha256": "9e76deccb35ba237eb98191ec44ab7ab1030276e86f42d0a084d9e32aa6ac117",
+          "replay_checkpoint_sha256": "157876f84709948032deb629dede52313d3c4e1fffa5b60f855446c447fb2293",
+          "replay_metrics_sha256": "9e76deccb35ba237eb98191ec44ab7ab1030276e86f42d0a084d9e32aa6ac117"
+        },
+        "4": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "2b4e7dd832db34e2a21589dd5d5edee6b5cba68264c0ffd6fc9b1864f6d367b4",
+          "primary_metrics_sha256": "ae2a87ebfce94e2ff47fba84b0bd6d53e9d6433d3e0dd1e686bb788e81d498bf",
+          "replay_checkpoint_sha256": "2b4e7dd832db34e2a21589dd5d5edee6b5cba68264c0ffd6fc9b1864f6d367b4",
+          "replay_metrics_sha256": "ae2a87ebfce94e2ff47fba84b0bd6d53e9d6433d3e0dd1e686bb788e81d498bf"
+        },
+        "5": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "c847ff6fe1ce2ebea59af8f117b36e6f046c7d268c20c8543fde27327b48a3de",
+          "primary_metrics_sha256": "b2fed0aa79bb240564f5471928532f151adb7abf161ac7e632fd7c56fae9b360",
+          "replay_checkpoint_sha256": "c847ff6fe1ce2ebea59af8f117b36e6f046c7d268c20c8543fde27327b48a3de",
+          "replay_metrics_sha256": "b2fed0aa79bb240564f5471928532f151adb7abf161ac7e632fd7c56fae9b360"
+        },
+        "6": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "d4029a3b47f959bd9258e4ba35ae774fbc1187e495f5b3253ccf5ad58b564435",
+          "primary_metrics_sha256": "c40620121628d25ba72a0ca6192a4e85be25aea652ed45ab62449c3c00e4db22",
+          "replay_checkpoint_sha256": "d4029a3b47f959bd9258e4ba35ae774fbc1187e495f5b3253ccf5ad58b564435",
+          "replay_metrics_sha256": "c40620121628d25ba72a0ca6192a4e85be25aea652ed45ab62449c3c00e4db22"
+        }
+      },
+      "metrics_equal": true,
+      "primary": "O03/b-untargeted-v1/B11-go-h100",
+      "primary_indexed_summary_sha256": "a69061289cc622bc093845a70f022b01559baca79e33c2f61f6174b321f4f0f8",
+      "primary_native_summary_sha256": "464eceeb510a53415e47b2a3b2e8bdef136c4c19eb44936e50f96807bd608685",
+      "prior_verified_utc": "2026-11-28T08:38:14+00:00",
+      "replay": "O03/b-untargeted-v1/B11-go-h100-replay",
+      "replay_indexed_summary_sha256": "a69061289cc622bc093845a70f022b01559baca79e33c2f61f6174b321f4f0f8",
+      "replay_native_summary_sha256": "464eceeb510a53415e47b2a3b2e8bdef136c4c19eb44936e50f96807bd608685",
+      "runtime_lock_sha256": "8c843ac6c9c96e316d47594f8107815626437fa33edaed2c35a9757167babd4d",
+      "storage": "runs"
+    },
+    "B13": {
+      "device": "NVIDIA H100 80GB HBM3",
+      "fit_spec_sha256": "cda5cee1431208706f6096494347cad28dfd4f1ba32329d580f4bca8dd4ccaa0",
+      "fold_digests": {
+        "1": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "5209ae506146ddb32267c901dd40b33c14dc1e1f7254fb00d6bdacbe17656eaf",
+          "primary_metrics_sha256": "eb18bf48a1a5ba8b0532270faf37c10071d8af370dbd476237296123f9c3d8a0",
+          "replay_checkpoint_sha256": "5209ae506146ddb32267c901dd40b33c14dc1e1f7254fb00d6bdacbe17656eaf",
+          "replay_metrics_sha256": "eb18bf48a1a5ba8b0532270faf37c10071d8af370dbd476237296123f9c3d8a0"
+        },
+        "2": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "c0237a5d28b77db65c7585acd5d9a8695dbf050eefc97043535b7cefd02e362c",
+          "primary_metrics_sha256": "55893a9919a591476e2865fd5f5d2b5993afddab275b301f4039b4c145f98d56",
+          "replay_checkpoint_sha256": "c0237a5d28b77db65c7585acd5d9a8695dbf050eefc97043535b7cefd02e362c",
+          "replay_metrics_sha256": "55893a9919a591476e2865fd5f5d2b5993afddab275b301f4039b4c145f98d56"
+        },
+        "3": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "89d6ff7609bb78498f99ab7ff98f693c776f4c4715763b244412bb0a6c1294ee",
+          "primary_metrics_sha256": "bb18bb3e14953836bde47d50360ed7a08e7898c67f4af1c5895c36b53ae51b1d",
+          "replay_checkpoint_sha256": "89d6ff7609bb78498f99ab7ff98f693c776f4c4715763b244412bb0a6c1294ee",
+          "replay_metrics_sha256": "bb18bb3e14953836bde47d50360ed7a08e7898c67f4af1c5895c36b53ae51b1d"
+        },
+        "4": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "3d82cc95b078f4f0bad62d78050e790cb2b068d3e9db23053ec1bc43a993527b",
+          "primary_metrics_sha256": "5749ee24ff83d828c40fc18628b8c74c0e48be7089ee111a152c0511436f7f9a",
+          "replay_checkpoint_sha256": "3d82cc95b078f4f0bad62d78050e790cb2b068d3e9db23053ec1bc43a993527b",
+          "replay_metrics_sha256": "5749ee24ff83d828c40fc18628b8c74c0e48be7089ee111a152c0511436f7f9a"
+        },
+        "5": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "e3a509b543e7758069aeb913430219491a11d7de9de5098113509d4e8ca268d4",
+          "primary_metrics_sha256": "a3464664c10500667f787c25a7d7ea59fcb5df997872b457e6c364b3a13a3015",
+          "replay_checkpoint_sha256": "e3a509b543e7758069aeb913430219491a11d7de9de5098113509d4e8ca268d4",
+          "replay_metrics_sha256": "a3464664c10500667f787c25a7d7ea59fcb5df997872b457e6c364b3a13a3015"
+        },
+        "6": {
+          "checkpoint_tensors_equal": true,
+          "primary_checkpoint_sha256": "bb892695099e860eef62d69bfc8870310116f97bb76e47e6e54fe0e54343bbdb",
+          "primary_metrics_sha256": "8f6a5ea22597086502307d97fca0bb2f595d63161474c338d9921445d85e1ee6",
+          "replay_checkpoint_sha256": "bb892695099e860eef62d69bfc8870310116f97bb76e47e6e54fe0e54343bbdb",
+          "replay_metrics_sha256": "8f6a5ea22597086502307d97fca0bb2f595d63161474c338d9921445d85e1ee6"
+        }
+      },
+      "metrics_equal": true,
+      "primary": "O03/b-untargeted-v1/B13-go-h100",
+      "primary_indexed_summary_sha256": "f5902734902023e4ee6372370ef58c406c90a4859a614d2dc812bd3acda312d3",
+      "primary_native_summary_sha256": "5ed69c671b9fe449eb20b30ec30ed003f34c2d76c1426b2822edd4f8ac65aa8f",
+      "prior_verified_utc": "2026-11-28T08:10:39+00:00",
+      "replay": "O03/b-untargeted-v1/B13-go-h100-replay",
+      "replay_indexed_summary_sha256": "f5902734902023e4ee6372370ef58c406c90a4859a614d2dc812bd3acda312d3",
+      "replay_native_summary_sha256": "5ed69c671b9fe449eb20b30ec30ed003f34c2d76c1426b2822edd4f8ac65aa8f",
+      "runtime_lock_sha256": "d0ef2e084691ed88c7a570868e9813868396238a5dc79a7cc6a88bf7f812a58e",
+      "storage": "runs"
+    },
+    "references": {
+      "device": "NVIDIA H100 80GB HBM3",
+      "fit_spec_sha256": "3e1b173e31ab751074bbdadcf8d858586e93f51938e8b6c54127644aba0d67f3",
+      "fold_digests": {
+        "1": {
+          "primary_metrics_sha256": "df3bb4528c02fc4dd594d007f150f5ae48e3d927981b34f005532e8c268fb0bf",
+          "replay_metrics_sha256": "df3bb4528c02fc4dd594d007f150f5ae48e3d927981b34f005532e8c268fb0bf"
+        },
+        "2": {
+          "primary_metrics_sha256": "bec75d274d03134861c0c521ac3f32548e58818bd16cb2cccaf0cb8df68ac856",
+          "replay_metrics_sha256": "bec75d274d03134861c0c521ac3f32548e58818bd16cb2cccaf0cb8df68ac856"
+        },
+        "3": {
+          "primary_metrics_sha256": "1562b3019b69e20b15f735698c87db333aff7b54ac92a0a96fa19d068a89a254",
+          "replay_metrics_sha256": "1562b3019b69e20b15f735698c87db333aff7b54ac92a0a96fa19d068a89a254"
+        },
+        "4": {
+          "primary_metrics_sha256": "7fd18b75f97339c0606eb562644c2e2b2709bbedde3542b59a75eb3903504428",
+          "replay_metrics_sha256": "7fd18b75f97339c0606eb562644c2e2b2709bbedde3542b59a75eb3903504428"
+        },
+        "5": {
+          "primary_metrics_sha256": "435d14df3511febc5bb7044c60d5f33f131edf920723fcfe05152bb24b621dc7",
+          "replay_metrics_sha256": "435d14df3511febc5bb7044c60d5f33f131edf920723fcfe05152bb24b621dc7"
+        },
+        "6": {
+          "primary_metrics_sha256": "3755c6d70e08c677c33cfcee7a1394805223d83d34276871d272ee51faebb4a8",
+          "replay_metrics_sha256": "3755c6d70e08c677c33cfcee7a1394805223d83d34276871d272ee51faebb4a8"
+        }
+      },
+      "metrics_equal": true,
+      "primary": "O03/b-references-h100-v1",
+      "prior_verified_utc": "2026-11-28T08:03:48+00:00",
+      "replay": "O03/b-references-h100-v1-replay",
+      "runtime_lock_sha256": "7d673b2d24911833d4f7fd829fb52360d92300952ea064e6eb373e85810e7693",
+      "storage": "pilot-runs"
+    }
+  },
+  "scoring": "Within each fold, use equal weights for query groups and trapezoidal mean energy between budgets 0 and 1.",
+  "source": "O03",
+  "status": "h100_replay_verified",
+  "task": "B",
+  "variant": "unseen_guide_at_later_time",
+  "verified_utc": "2026-11-29T09:03:43+00:00"
+}

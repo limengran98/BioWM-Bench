@@ -1,0 +1,115 @@
+{
+  "verified_at": "2026-12-01T10:50:40+08:00",
+  "source": "M02",
+  "task": "A1",
+  "method": "B07",
+  "fold": 2,
+  "holdout_group_count": 6,
+  "normalization_and_fold_plan_match": true,
+  "score_and_reference_independently_replayed": true,
+  "b07_mean_acquisition_nmae": 0.22840174331370539,
+  "persistence_mean_acquisition_nmae": 0.3292425986449361,
+  "mean_paired_gain": 0.10084085533123072,
+  "sample_sd_of_paired_gain_across_holdout_groups": 0.032106886511083677,
+  "relative_reduction_in_mean_nmae": 0.30628131276530274,
+  "heldout_group_wins": 6,
+  "scored_windows": 91402,
+  "groups": [
+    {
+      "holdout_group": "20151218",
+      "counts": {
+        "scored_cells": 5219,
+        "scored_windows": 37340,
+        "windows_without_truth": 1312
+      },
+      "b07_nmae": 0.28249788080347976,
+      "persistence_nmae": 0.3963545352415767,
+      "persistence_minus_b07": 0.11385665443809695
+    },
+    {
+      "holdout_group": "20161130",
+      "counts": {
+        "scored_cells": 2278,
+        "scored_windows": 14365,
+        "windows_without_truth": 535
+      },
+      "b07_nmae": 0.23568907826409835,
+      "persistence_nmae": 0.36488449745818263,
+      "persistence_minus_b07": 0.12919541919408428
+    },
+    {
+      "holdout_group": "20170920",
+      "counts": {
+        "scored_cells": 778,
+        "scored_windows": 10952,
+        "windows_without_truth": 159
+      },
+      "b07_nmae": 0.21521963784531348,
+      "persistence_nmae": 0.2643213711615124,
+      "persistence_minus_b07": 0.04910173331619891
+    },
+    {
+      "holdout_group": "20180122",
+      "counts": {
+        "scored_cells": 1875,
+        "scored_windows": 10483,
+        "windows_without_truth": 415
+      },
+      "b07_nmae": 0.21564672351956987,
+      "persistence_nmae": 0.34793974922472354,
+      "persistence_minus_b07": 0.13229302570515367
+    },
+    {
+      "holdout_group": "20180313",
+      "counts": {
+        "scored_cells": 409,
+        "scored_windows": 3481,
+        "windows_without_truth": 74
+      },
+      "b07_nmae": 0.1770639782262756,
+      "persistence_nmae": 0.25527103121411393,
+      "persistence_minus_b07": 0.07820705298783834
+    },
+    {
+      "holdout_group": "20180604",
+      "counts": {
+        "scored_cells": 2477,
+        "scored_windows": 14781,
+        "windows_without_truth": 605
+      },
+      "b07_nmae": 0.24429316122349523,
+      "persistence_nmae": 0.34668440756950736,
+      "persistence_minus_b07": 0.10239124634601213
+    }
+  ],
+  "scope": "Acquisition-weighted A1 comparison in holdout fold 2 of 6. The whole-source B07 result is awaiting the remaining folds.",
+  "protocol_sha256": {
+    "original_baseline": "506e78fb4f6778ab64852835520c142278784411ff83c96002e63ea3793242ab",
+    "b07": "3b6886bd544d724129bb2c191f9f9bcf232a6d79748d2130fa8959da82714fd2"
+  },
+  "metric_sha256": {
+    "b07_primary_and_replay": "6abbf9320b069731f9666372942c3aeb92bb8aab09724a5e93ae5c696ddb5d28",
+    "persistence_primary_and_replay": "7d538e70efd7e6ca276483e25cb6eec67877d73c2570d91b38c4083e3b52f84a"
+  },
+  "canonical_replay_receipt_sha256": "0f9b0a94690c13f236fdf968f398b7f8bd84ba2bcd1b8fddfee778a458290389",
+  "benchmarked_folds": 6,
+  "replay_evidence": {
+    "status": "verified_a1_fold_pair",
+    "artifact_sha256": {
+      "primary": {
+        "B07.fold-2.metrics.json": "6abbf9320b069731f9666372942c3aeb92bb8aab09724a5e93ae5c696ddb5d28",
+        "B07.fold-2.pt": "d4243723df7bc6de84af926e5f62d64ccb76549b97cea1548f272c306ed1d04c",
+        "fold-2.json": "fd36cd36f21cfa0c85f56b8d9918b0e582ad4478494ae2f086f09c5c104ca8c2",
+        "run-spec.json": "3b6886bd544d724129bb2c191f9f9bcf232a6d79748d2130fa8959da82714fd2",
+        "runtime-lock.json": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0"
+      },
+      "replay": {
+        "B07.fold-2.metrics.json": "6abbf9320b069731f9666372942c3aeb92bb8aab09724a5e93ae5c696ddb5d28",
+        "B07.fold-2.pt": "d4243723df7bc6de84af926e5f62d64ccb76549b97cea1548f272c306ed1d04c",
+        "fold-2.json": "fd36cd36f21cfa0c85f56b8d9918b0e582ad4478494ae2f086f09c5c104ca8c2",
+        "run-spec.json": "3b6886bd544d724129bb2c191f9f9bcf232a6d79748d2130fa8959da82714fd2",
+        "runtime-lock.json": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0"
+      }
+    }
+  }
+}

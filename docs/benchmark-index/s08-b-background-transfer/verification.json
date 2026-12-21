@@ -1,0 +1,21 @@
+{
+  "code_sha256": {
+    "bergen_benchmark.py": "459b06aa5b49a764f2ff3d6e509163e902fa4a89749dd01c9e293efcf1bda8f4",
+    "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+    "prefix_models.py": "64850af50abbbf38ffa6843fd18c8d0480cf76609c16430a5e2b88e88bdd1ac5",
+    "run_s08_background_transfer.py": "bb8bca8b32c3e0f0c6afeaf2725cc27f61421c6b967641e49c72a1b25688ee8b",
+    "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+    "s13_strain_prefix.py": "fd93b572d11c23427f3136de2a79ac07317470c6d3645a0309daf74ffb7a4a74",
+    "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+  },
+  "lane_sha256": {
+    "primary": "853f56fd6f351c1458d4372d57b92450d842a7019f5695e5b210e0c2e66ef66e",
+    "replay": "853f56fd6f351c1458d4372d57b92450d842a7019f5695e5b210e0c2e66ef66e"
+  },
+  "method": "B01",
+  "run_spec_sha256": "98877b8049fef08882ca16c4b648e0ee14b8446e4a5d1168378747c23bce4390",
+  "source": "S08",
+  "status": "h100_candidate_replays_verified",
+  "task": "B",
+  "variant": "ste1_to_beas2b_same_stimulus_prefix"
+}

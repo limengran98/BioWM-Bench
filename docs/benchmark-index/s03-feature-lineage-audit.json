@@ -1,0 +1,632 @@
+{
+  "affine_companion_comparison": {
+    "archive_sha256": "72d736c28efcdc342d6d5c3883e69944f214b97b2b86fd357c2ced890904549b",
+    "companions": {
+      "scmatLOqPCR_norm.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                5613,
+                26
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -4,
+              "queried_reference_windows": 2230850,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5613,
+                "14": 5613,
+                "7": 5613
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5613,
+                26
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -4,
+              "queried_reference_windows": 2230421,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5613,
+                "14": 5613,
+                "7": 5613
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          5613,
+          29
+        ],
+        "tested_leading_numeric_columns": 26
+      },
+      "scmatTS_norm.mat": {
+        "clock_minutes": 3,
+        "comparisons": {
+          "3_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                5476,
+                31
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -9,
+              "queried_reference_windows": 2399850,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5476,
+                "14": 5476,
+                "7": 5475
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5476,
+                31
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -9,
+              "queried_reference_windows": 2399391,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5476,
+                "14": 5476,
+                "7": 5475
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          },
+          "3_minute_origin_1": {
+            "first_83_columns": {
+              "companion_shape": [
+                5476,
+                30
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -8,
+              "queried_reference_windows": 2366050,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5476,
+                "14": 5476,
+                "7": 5475
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5476,
+                30
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -8,
+              "queried_reference_windows": 2365597,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5476,
+                "14": 5476,
+                "7": 5475
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          5476,
+          64
+        ],
+        "tested_leading_numeric_columns": 61
+      },
+      "scmat_LOqPCR_2.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                2512,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737850,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 2512,
+                "14": 2512,
+                "7": 2512
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                2512,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737331,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 2512,
+                "14": 2512,
+                "7": 2512
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          2512,
+          42
+        ],
+        "tested_leading_numeric_columns": 41
+      },
+      "scmat_LPSTS.mat": {
+        "clock_minutes": 3,
+        "comparisons": {
+          "3_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                5448,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737850,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5448,
+                "14": 5448,
+                "7": 5448
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5448,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737331,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5448,
+                "14": 5448,
+                "7": 5448
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          },
+          "3_minute_origin_1": {
+            "first_83_columns": {
+              "companion_shape": [
+                5448,
+                40
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -18,
+              "queried_reference_windows": 2704050,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5448,
+                "14": 5448,
+                "7": 5448
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5448,
+                40
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -18,
+              "queried_reference_windows": 2703537,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5448,
+                "14": 5448,
+                "7": 5448
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          5448,
+          84
+        ],
+        "tested_leading_numeric_columns": 81
+      },
+      "scmat_MydKO.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                11887,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737850,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 11887,
+                "14": 11887,
+                "7": 11887
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                11887,
+                41
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -19,
+              "queried_reference_windows": 2737331,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 11887,
+                "14": 11887,
+                "7": 11887
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          11887,
+          87
+        ],
+        "tested_leading_numeric_columns": 41
+      },
+      "scmat_PAMtitr.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                1209,
+                48
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -26,
+              "queried_reference_windows": 2974450,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 1209,
+                "14": 1209,
+                "7": 1209
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                1209,
+                48
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -26,
+              "queried_reference_windows": 2973889,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 1209,
+                "14": 1209,
+                "7": 1209
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          1209,
+          97
+        ],
+        "tested_leading_numeric_columns": 48
+      },
+      "scmat_PS1145v2.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                2056,
+                72
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -50,
+              "queried_reference_windows": 3785650,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 2056,
+                "14": 2056,
+                "7": 2056
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                2056,
+                72
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -50,
+              "queried_reference_windows": 3784945,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 2056,
+                "14": 2056,
+                "7": 2056
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          2056,
+          165
+        ],
+        "tested_leading_numeric_columns": 72
+      },
+      "scmat_TNFLPStitr.mat": {
+        "clock_minutes": 6,
+        "comparisons": {
+          "6_minute_origin_0": {
+            "first_83_columns": {
+              "companion_shape": [
+                5683,
+                48
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -26,
+              "queried_reference_windows": 2974450,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5683,
+                "14": 5683,
+                "7": 5683
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            },
+            "next_83_columns": {
+              "companion_shape": [
+                5683,
+                48
+              ],
+              "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+              "offset_max": 61,
+              "offset_min": -26,
+              "queried_reference_windows": 2973889,
+              "reference_shape": [
+                11267,
+                83
+              ],
+              "unshifted_indexed_companion_windows_by_anchor": {
+                "0": 5683,
+                "14": 5683,
+                "7": 5683
+              },
+              "validated_full_overlap_row_pairs_with_offsets": []
+            }
+          }
+        },
+        "matrix_shape": [
+          5683,
+          97
+        ],
+        "tested_leading_numeric_columns": 48
+      }
+    },
+    "comparison_script_sha256": "0c612ff824561098689e50b3634817124363ed373257f3a1af7a02b741f434fb",
+    "minimum_common_finite_frames": 22,
+    "positive_and_altered_tail_controls": {
+      "companion_shape": [
+        3,
+        29
+      ],
+      "distinct_anchor_candidate_row_pairs_with_offsets": 3,
+      "offset_max": 19,
+      "offset_min": -7,
+      "queried_reference_windows": 176,
+      "reference_shape": [
+        3,
+        41
+      ],
+      "unshifted_indexed_companion_windows_by_anchor": {
+        "0": 3,
+        "14": 3,
+        "7": 3
+      },
+      "validated_full_overlap_row_pairs_with_offsets": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          1,
+          1,
+          -4
+        ]
+      ]
+    },
+    "scope": "The comparison allows a positive affine intensity change and a constant integral frame offset. The three-minute exports are checked under both six-minute downsampling origins. The procedure cannot exclude matches after nonlinear processing or irregular resampling."
+  },
+  "chamber_labels": 75,
+  "checked_utc": "2026-12-05T07:45:44.736103+00:00",
+  "contiguous_chamber_blocks": 75,
+  "feature_audit_repeat_byte_identical": true,
+  "feature_rows": 11265,
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794069/",
+  "peak_bearing_feature_row_counts_by_matching_source_rows": {
+    "1": 10260
+  },
+  "phase_results": [
+    {
+      "minute_range_at_6_minute_cadence": [
+        18,
+        108
+      ],
+      "one_based_frame_range": [
+        4,
+        19
+      ],
+      "phase": 1,
+      "recorded_peak_rows": 8752,
+      "zero_frame_rows": 2513
+    },
+    {
+      "minute_range_at_6_minute_cadence": [
+        132,
+        228
+      ],
+      "one_based_frame_range": [
+        23,
+        39
+      ],
+      "phase": 2,
+      "recorded_peak_rows": 5903,
+      "zero_frame_rows": 5362
+    },
+    {
+      "minute_range_at_6_minute_cadence": [
+        252,
+        348
+      ],
+      "one_based_frame_range": [
+        43,
+        59
+      ],
+      "phase": 3,
+      "recorded_peak_rows": 4428,
+      "zero_frame_rows": 6837
+    },
+    {
+      "minute_range_at_6_minute_cadence": [
+        378,
+        468
+      ],
+      "one_based_frame_range": [
+        64,
+        79
+      ],
+      "phase": 4,
+      "recorded_peak_rows": 3885,
+      "zero_frame_rows": 7380
+    }
+  ],
+  "published_peak_frame_fields": [
+    2,
+    9,
+    16,
+    23
+  ],
+  "raw_release_rows": 11267,
+  "release": "https://doi.org/10.5281/zenodo.6626195",
+  "retained_rows_with_infinity_in_auxiliary_block": 10,
+  "rows_excluded_by_author_nan_mask_one_based": [
+    1757,
+    2723
+  ],
+  "rows_with_all_four_peak_frames_zero": 1005,
+  "scope": "The core release is a trajectory export. It provides 75 unique chamber condition labels and verified derived peak values. Independent acquisition grouping and trajectories prior to full-record filtration are still required for the eight original cells.",
+  "scripts_sha256": {
+    "audit-companion-crosswalk.py": "5db7ebbc68171cb2e21aadf33a3c5bf7bcf6e957ab81a590f6ff07b54357cc33",
+    "audit-feature-lineage.py": "21d6903a2960d975436ab13139ad7ad9420b2120aa05c4b4ce67e9bf99d0995f"
+  },
+  "source": "S03",
+  "total_verified_peak_amplitudes": 22968,
+  "unique_program_condition_keys": 75,
+  "verified_release_members_sha256": {
+    "f1and2_supps.m": "e2569f822c2bd511d08b8a99a71faae141cae5fb5434728ccc9c141b0ae7b588",
+    "featmat_sequentialstim.mat": "f1e83c31aae7c699dc81c737bcc6a1ac1405a8054b1ef39a1ba2e8e14b3d4eeb",
+    "scmat_sequentialstim.mat": "69495462c1ee0f7f10eb04963803b55a7f2852833aebcd95ca166a4e3cc415fa"
+  },
+  "zip_sha256": "72d736c28efcdc342d6d5c3883e69944f214b97b2b86fd357c2ced890904549b"
+}

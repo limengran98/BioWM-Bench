@@ -1,0 +1,34 @@
+{
+  "source": "S05",
+  "lane": "primary",
+  "device": "NVIDIA H100 80GB HBM3",
+  "torch": "2.3.1+cu121",
+  "cuda": "12.1",
+  "code": "70155e820d77c5455661125f299bcda920b6b3279a4c5780cc82367726486f2b",
+  "protocol": "ade418ed045715a978237d370fa7c9fc070059aafe85c020dc21bb9a3c50a85f",
+  "baseline": "fecb503d49d145bd04e85aaa7b17237a2470c03f02cae5d1ca931c0d6f62acda",
+  "folds": {
+    "1": {
+      "weights": {
+        "B03": "906a3ca0c236e6916c351dc86c82ac5e9c90e6583e55bec1f91619bfa613dc9d",
+        "B04": "e5073f99da0bf47561db8da9622b720741ac64eb342f7d72ec22790652a2c46f",
+        "B05": "53cffff053b4e055c4d8edf6593f2e43dd7af93b05e12927389603ccab204800"
+      },
+      "acquisition_windows": 132,
+      "too_few_candidates": 0,
+      "cell_windows": 721452
+    },
+    "2": {
+      "weights": {
+        "B03": "4382ee7b805bb3fc731ff762adc87f73bf5c5a08257bc4419dea199afdbbae33",
+        "B04": "a7b10f9cd0e59d21cc62be8c06b659713f5354bd1a9cd46052b618e9061bbeba",
+        "B05": "2dfdc4418cc726ea1b5cb938a99bfba587cec5731bcd7c0bbf62467137db5e2b"
+      },
+      "acquisition_windows": 148,
+      "too_few_candidates": 0,
+      "cell_windows": 959957
+    }
+  },
+  "seconds": 21.82,
+  "scores": "e0bb0a5f1c34bdb9e1e7faad6339cd0a8743f1aaf92ce097833fb0359d58e7b6"
+}

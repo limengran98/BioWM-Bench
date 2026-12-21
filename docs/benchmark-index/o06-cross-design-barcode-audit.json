@@ -1,0 +1,125 @@
+{
+  "affected_cells": {
+    "B03": "source_audit_pending",
+    "B05": "source_audit_pending",
+    "B07": "source_audit_pending"
+  },
+  "archive_sha256": "84d9494cc8bc452e0ec84f230546c8c71a90f6d7939da70a3377b493174bb1a0",
+  "assays": {
+    "EndTimePoint_Cytokine": {
+      "accession": "GSM6042325",
+      "rows": 4894,
+      "suffixes": {
+        "unsuffixed": 4894
+      }
+    },
+    "EndTimePoint_HTO": {
+      "accession": "GSM6042323",
+      "rows": 4881,
+      "suffixes": {
+        "unsuffixed": 4881
+      }
+    },
+    "EndTimePoint_RNA": {
+      "accession": "GSM6042322",
+      "rows": 4899,
+      "suffixes": {
+        "1": 4899
+      }
+    },
+    "EndTimePoint_SurfaceMarker": {
+      "accession": "GSM6042324",
+      "rows": 4894,
+      "suffixes": {
+        "unsuffixed": 4894
+      }
+    },
+    "Tracing_Cytokine": {
+      "accession": "GSM6042329",
+      "rows": 3302,
+      "suffixes": {
+        "unsuffixed": 3302
+      }
+    },
+    "Tracing_HTO": {
+      "accession": "GSM6042327",
+      "rows": 3225,
+      "suffixes": {
+        "unsuffixed": 3225
+      }
+    },
+    "Tracing_RNA": {
+      "accession": "GSM6042326",
+      "rows": 3305,
+      "suffixes": {
+        "1": 3305
+      }
+    },
+    "Tracing_SurfaceMarker": {
+      "accession": "GSM6042328",
+      "rows": 3302,
+      "suffixes": {
+        "unsuffixed": 3302
+      }
+    }
+  },
+  "author_archive_urls": [
+    "https://doi.org/10.5281/zenodo.7515637",
+    "https://doi.org/10.5281/zenodo.7759288"
+  ],
+  "author_code_release_inventory": [
+    {
+      "archive_sha256": "e8fb010ad6668b2831fe783f43016aa26e53e5de23f85cad927a3ad2178bf791",
+      "embedded_rds_files": [],
+      "explicit_acquisition_label_mentions": 0,
+      "read_rds_references": [
+        "PhenoSeq.TOnly.PosSecretion.rds",
+        "PhenoSeq.TOnly.rds",
+        "PhenoSeqFiltered.rds"
+      ],
+      "tracing_files_reviewed": [
+        "Code/ExtendedData_Fig.9A,B & ExtendedData_Fig.10A,B_T-cell annotation.txt",
+        "Code/Fig. 6B_SecretionTracing_AllCells.txt",
+        "Code/Fig. 6D & ExtendedData_Fig.9C,D_SecretionTransitionCharacterization_TCells.txt",
+        "Code/Fig. 6E,F_SecretionTransitionMolecularTraits_TCells.txt",
+        "Code/Not shown data_Cytokine background determination (SecretionTracing).txt",
+        "Code/Not shown data_Demultiplexing (SecretionTracing).txt"
+      ],
+      "version": "v1.0"
+    },
+    {
+      "archive_sha256": "4eb342a1857ea9cd3bd8c15f3879424ca934d1171162f9e9b4d8fa26ad240546",
+      "embedded_rds_files": [],
+      "explicit_acquisition_label_mentions": 0,
+      "read_rds_references": [
+        "PhenoSeq.TOnly.PosSecretion.rds",
+        "PhenoSeq.TOnly.rds",
+        "PhenoSeqFiltered.rds"
+      ],
+      "tracing_files_reviewed": [
+        "Fig. 6E,F_SecretionTransitionMolecularTraits_TCells.txt",
+        "Fig. 6D & ExtendedData_Fig.7C,D_SecretionTransitionCharacterization_TCells.txt",
+        "Fig. 6B_SecretionTracing_AllCells.txt",
+        "ExtendedData_Fig.7A,B & ExtendedData_Fig.8A,B_T-cell annotation.txt",
+        "Not shown data_Demultiplexing (SecretionTracing).txt",
+        "Not shown data_Cytokine background determination (SecretionTracing).txt"
+      ],
+      "version": "v2.0"
+    }
+  ],
+  "checked_utc": "2026-12-04T23:55:31+00:00",
+  "cross_design_colliding_barcodes_with_unequal_raw_rna_vectors": 7,
+  "cross_design_same_normalized_rna_barcodes": 7,
+  "decision": "Join cell modalities within an experiment only. Tracing condition labels and count vectors do not identify independent acquisition units.",
+  "four_assay_intersections": {
+    "EndTimePoint": 4875,
+    "Tracing": 3223
+  },
+  "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200690",
+  "index_commit": "acec45b78112740539a941860c4debb19bde8c58",
+  "rna_feature_rows": 36601,
+  "source": "O06",
+  "status": "waiting_for_independent_tracing_acquisition_mapping",
+  "study": "https://doi.org/10.1038/s41592-023-01841-y",
+  "task": "A3"
+}

@@ -1,0 +1,175 @@
+{
+  "checked_utc": "2026-11-29T15:54:49+00:00",
+  "conclusion": "The public count view matches the existing RNA and protein index in order. Every cell in the processed view is an existing cell. Both expose three conditions and one library preparation protocol, and no independent acquisition identifier is present in the audited observation or ancillary metadata.",
+  "objects": {
+    "processed": {
+      "ancillary_metadata_range_bytes": 6018533,
+      "ancillary_structures": {
+        "obs/__categories": [
+          "MOI",
+          "UMI_count",
+          "condition",
+          "leiden",
+          "library_preparation_protocol",
+          "perturbation_name",
+          "perturbation_type",
+          "perturbation_unit",
+          "sgRNA"
+        ],
+        "obsm": [
+          "X_pca",
+          "X_umap",
+          "protein_expression"
+        ],
+        "uns": [
+          "MOI_colors",
+          "condition_colors",
+          "doi",
+          "hvg",
+          "leiden",
+          "leiden_colors",
+          "library_preparation_protocol_colors",
+          "neighbors",
+          "pca",
+          "perturbation_type_colors",
+          "perturbation_unit_colors",
+          "perturbation_value_colors",
+          "preprocessing_nb_link",
+          "protein_names",
+          "umap"
+        ]
+      },
+      "checked_utc": "2026-11-29T15:50:51+00:00",
+      "comparisons": {
+        "FrangiehIzar2021_RNA.h5ad": {
+          "local_rows": 218331,
+          "same_order": false,
+          "shared_index_count": 126966
+        },
+        "FrangiehIzar2021_protein.h5ad": {
+          "local_rows": 218331,
+          "same_order": false,
+          "shared_index_count": 126966
+        }
+      },
+      "etag": "\"9a56485070ad16d0934a83db1770d3c1-61\"",
+      "file_bytes": 1039914469,
+      "grouping_fields": {
+        "condition": {
+          "distinct": 3,
+          "max_level_size": 50053,
+          "rows": 126966
+        },
+        "library_preparation_protocol": {
+          "distinct": 1,
+          "max_level_size": 126966,
+          "rows": 126966
+        }
+      },
+      "index_unique": 126966,
+      "metadata_range_bytes": 7340032,
+      "obs_columns": [
+        "MOI",
+        "UMI_count",
+        "__categories",
+        "condition",
+        "leiden",
+        "library_preparation_protocol",
+        "n_genes",
+        "perturbation_name",
+        "perturbation_type",
+        "perturbation_unit",
+        "perturbation_value",
+        "sgRNA"
+      ],
+      "obs_rows": 126966,
+      "root_groups": [
+        "X",
+        "obs",
+        "obsm",
+        "obsp",
+        "uns",
+        "var",
+        "varm"
+      ],
+      "source_id": "O11",
+      "url": "https://exampledata.scverse.org/pertpy/frangieh_2021.h5ad"
+    },
+    "raw": {
+      "ancillary_metadata_range_bytes": 5390308,
+      "ancillary_structures": {
+        "obs/__categories": [
+          "condition",
+          "library_preparation_protocol",
+          "sgRNA"
+        ],
+        "obsm": [
+          "protein_expression"
+        ],
+        "uns": [
+          "protein_names"
+        ]
+      },
+      "checked_utc": "2026-11-29T15:48:37+00:00",
+      "comparisons": {
+        "FrangiehIzar2021_RNA.h5ad": {
+          "local_rows": 218331,
+          "same_order": true,
+          "shared_index_count": 218331
+        },
+        "FrangiehIzar2021_protein.h5ad": {
+          "local_rows": 218331,
+          "same_order": true,
+          "shared_index_count": 218331
+        }
+      },
+      "etag": "\"191fc3df5b4957e54170cfbc4d67eeab-359\"",
+      "file_bytes": 6161580004,
+      "grouping_fields": {
+        "condition": {
+          "distinct": 3,
+          "max_level_size": 87590,
+          "rows": 218331
+        },
+        "library_preparation_protocol": {
+          "distinct": 1,
+          "max_level_size": 218331,
+          "rows": 218331
+        }
+      },
+      "index_unique": 218331,
+      "metadata_range_bytes": 13631488,
+      "obs_columns": [
+        "MOI",
+        "UMI_count",
+        "__categories",
+        "condition",
+        "library_preparation_protocol",
+        "sgRNA"
+      ],
+      "obs_rows": 218331,
+      "root_groups": [
+        "X",
+        "obs",
+        "obsm",
+        "uns",
+        "var"
+      ],
+      "source_id": "O11",
+      "url": "https://exampledata.scverse.org/pertpy/frangieh_2021_raw.h5ad"
+    }
+  },
+  "pertpy_documentation": "https://pertpy.scverse.org/en/stable/_modules/pertpy/data/_datasets.html",
+  "processed_index_vs_local_moi_one": {
+    "checked_utc": "2026-11-29T19:41:58+00:00",
+    "etag": "\"9a56485070ad16d0934a83db1770d3c1-61\"",
+    "input_selection": "Local scPerturb v1.3 RNA observation rows with MOI == 1, in release order.",
+    "metadata_range_bytes": 9164261,
+    "rows": 126966,
+    "same_cells_in_same_order": true,
+    "url": "https://exampledata.scverse.org/pertpy/frangieh_2021.h5ad"
+  },
+  "scope": "Metadata-only HTTP byte ranges were checked against one ETag per object.",
+  "source_id": "O11",
+  "status": "independent_acquisition_mapping_missing"
+}

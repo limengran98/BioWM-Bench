@@ -1,0 +1,165 @@
+{
+  "followup_doi": "10.17632/mwxrm8g5jz.1",
+  "followup_publication": "https://doi.org/10.1523/JNEUROSCI.0151-22.2022",
+  "followup_sha256": "e5cbd926df2fcb20198e3294f1c995c8b1a224198c03767e0e50c8c837a96f61",
+  "largest_followup_movie_table": {
+    "columns": [
+      "date",
+      "cage",
+      "mouse",
+      "mouse_id",
+      "age",
+      "sex",
+      "genotype",
+      "FOV",
+      "movie_name",
+      "ihc_img_name",
+      "experiment_type",
+      "drugs",
+      "checkedMatch",
+      "roi_name",
+      "OFF_strat_roi_names",
+      "strat_ref_img_dim",
+      "strat_ref_img_offset",
+      "metadata_added",
+      "notes",
+      "reg_to_prev",
+      "path",
+      "interleaved",
+      "framerate",
+      "inclusion_notes",
+      "include",
+      "exclude_cells",
+      "FOV_id",
+      "preprocessed",
+      "crop_rect",
+      "frame_limit",
+      "data_name",
+      "event_stats_name",
+      "stim_start_frames",
+      "stim_stop_frames",
+      "stim_log_irradiance",
+      "stim_wavelength",
+      "indicator"
+    ],
+    "date_fovs": 39,
+    "rows": 55,
+    "rows_flagged_preprocessed": 55
+  },
+  "largest_followup_trace_table": {
+    "by_date": {
+      "2020-03-25": {
+        "field_of_view_count": 4,
+        "rows": 80,
+        "unique_neuron_ids": 80
+      },
+      "2020-03-28": {
+        "field_of_view_count": 4,
+        "rows": 101,
+        "unique_neuron_ids": 101
+      },
+      "2020-04-03": {
+        "field_of_view_count": 4,
+        "rows": 114,
+        "unique_neuron_ids": 114
+      },
+      "2020-04-11": {
+        "field_of_view_count": 4,
+        "rows": 102,
+        "unique_neuron_ids": 102
+      },
+      "2020-05-16": {
+        "field_of_view_count": 3,
+        "rows": 77,
+        "unique_neuron_ids": 77
+      },
+      "2020-07-07": {
+        "field_of_view_count": 4,
+        "rows": 198,
+        "unique_neuron_ids": 117
+      },
+      "2020-07-08": {
+        "field_of_view_count": 3,
+        "rows": 195,
+        "unique_neuron_ids": 82
+      },
+      "2020-07-09": {
+        "field_of_view_count": 3,
+        "rows": 123,
+        "unique_neuron_ids": 74
+      },
+      "2020-07-24": {
+        "field_of_view_count": 2,
+        "rows": 109,
+        "unique_neuron_ids": 55
+      },
+      "2020-07-25": {
+        "field_of_view_count": 3,
+        "rows": 136,
+        "unique_neuron_ids": 68
+      }
+    },
+    "columns": [
+      "date",
+      "cage",
+      "mouse",
+      "age",
+      "sex",
+      "genotype",
+      "FOV_id",
+      "data_name",
+      "mouse_id",
+      "neuron_id",
+      "neuron_object",
+      "framerate",
+      "indicator",
+      "strat",
+      "stim_start_frames",
+      "stim_stop_frames",
+      "log_irradiance",
+      "trace",
+      "filt_trace",
+      "peak_locs",
+      "amplitudes",
+      "event_frames",
+      "experiment_type",
+      "stim_wavelength",
+      "cluster_idx",
+      "within_cluster_order",
+      "stim_log_irradiance",
+      "LR"
+    ],
+    "date_fovs": 34,
+    "rows": 1235,
+    "trace_finite_frames_range": [
+      400,
+      1200
+    ],
+    "trace_rows_without_finite_onsets_and_offsets": 305,
+    "unique_neuron_ids": 870
+  },
+  "matches_per_trace_by_date_and_fov": {
+    "1": 510,
+    "2": 632,
+    "3": 93
+  },
+  "matches_per_trace_with_finite_clocks_by_date_fov_and_exact_onset_offset": {
+    "0": 52,
+    "1": 756,
+    "2": 122
+  },
+  "original_date_counts": {
+    "2017-08-10": 207,
+    "2017-08-11": 139,
+    "2017-09-07": 66,
+    "2017-09-21": 213
+  },
+  "original_doi": "10.17632/ddsj9pjhf6.2",
+  "original_sha256": "f862a0afaf18847d9427aa71345bb8e7e9cd148c54812017136f870b393a5ae1",
+  "reader_sha256": "517308ccdbec62201eb72ff49b0eb77e64502ae9d52c7b6602aabae1930133bd",
+  "reader_source": "https://raw.githubusercontent.com/popylar-org/prfmodel/26ee836dda6171ee50c3e2308760c478679ace5f/src/prfmodel/examples/_matlab.py",
+  "shared_original_dates_in_followup_movie_metadata": [],
+  "shared_original_dates_in_followup_traces": [],
+  "source": "S14",
+  "task": "A1"
+}

@@ -1,0 +1,102 @@
+{
+  "folds": {
+    "plate1": {
+      "B11": 7.10231315638701,
+      "groups": 96,
+      "matched_training_mean": 8.573257305609237,
+      "matched_vehicle": 1.5697089518319634
+    },
+    "plate10": {
+      "B11": 7.937011655732867,
+      "groups": 48,
+      "matched_training_mean": 8.789059604330497,
+      "matched_vehicle": 1.4434393935395504
+    },
+    "plate11": {
+      "B11": 7.669456286589355,
+      "groups": 48,
+      "matched_training_mean": 8.811932271969674,
+      "matched_vehicle": 1.5398292214650553
+    },
+    "plate12": {
+      "B11": 7.8858282333276675,
+      "groups": 48,
+      "matched_training_mean": 8.426251701835579,
+      "matched_vehicle": 1.4910433780244317
+    },
+    "plate13": {
+      "B11": 7.2924852430386515,
+      "groups": 96,
+      "matched_training_mean": 8.488323511340816,
+      "matched_vehicle": 1.81641053211078
+    },
+    "plate14": {
+      "B11": 8.32213798684925,
+      "groups": 48,
+      "matched_training_mean": 9.454777944359181,
+      "matched_vehicle": 1.6597780313833161
+    },
+    "plate2": {
+      "B11": 7.055230415083369,
+      "groups": 96,
+      "matched_training_mean": 8.252413907640136,
+      "matched_vehicle": 1.6083891782951623
+    },
+    "plate3": {
+      "B11": 7.69812591797946,
+      "groups": 96,
+      "matched_training_mean": 9.164182718891876,
+      "matched_vehicle": 2.0647166080318407
+    },
+    "plate4": {
+      "B11": 7.622821993106385,
+      "groups": 48,
+      "matched_training_mean": 8.601664009359617,
+      "matched_vehicle": 1.5058515053077106
+    },
+    "plate5": {
+      "B11": 7.581472302959995,
+      "groups": 48,
+      "matched_training_mean": 8.591925482945356,
+      "matched_vehicle": 1.4847417843685196
+    },
+    "plate6": {
+      "B11": 7.115557549004517,
+      "groups": 48,
+      "matched_training_mean": 8.11780924235671,
+      "matched_vehicle": 1.4374789056971116
+    },
+    "plate7": {
+      "B11": 7.307471048359524,
+      "groups": 96,
+      "matched_training_mean": 9.282322945527659,
+      "matched_vehicle": 1.7698439193588866
+    },
+    "plate8": {
+      "B11": 7.392377683586494,
+      "groups": 96,
+      "matched_training_mean": 8.724388243355705,
+      "matched_vehicle": 1.7260894700090237
+    },
+    "plate9": {
+      "B11": 7.586156641600214,
+      "groups": 96,
+      "matched_training_mean": 9.009237188214374,
+      "matched_vehicle": 1.7096329550999791
+    }
+  },
+  "input_spec_sha256": "c72703f06f154972c09c78a684b27e889a2e4d0f1f5292bd735e97b709ea2de7",
+  "method": "B11",
+  "plate_macro_budget_auc": {
+    "B11": 7.540603293828911,
+    "matched_training_mean": 8.734824719838315,
+    "matched_vehicle": 1.6304967024659522
+  },
+  "plates_where_model_beats_vehicle": 0,
+  "query_groups": 1008,
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "O09",
+  "status": "h100_replays_verified",
+  "task": "B",
+  "variant": "controlled_all_eligible_plate_v1"
+}

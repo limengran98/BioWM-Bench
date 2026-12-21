@@ -1,0 +1,42 @@
+{
+  "folds": {
+    "1": {
+      "normalized_mae": {
+        "B07": 0.00135621090364678,
+        "persistence": 9.969209770106254e-06
+      },
+      "scored_cells": 40443,
+      "scored_windows": 350720,
+      "windows_without_truth": 855
+    },
+    "2": {
+      "normalized_mae": {
+        "B07": 0.0011178459845225654,
+        "persistence": 0.0007833090665211443
+      },
+      "scored_cells": 59178,
+      "scored_windows": 511699,
+      "windows_without_truth": 1332
+    },
+    "3": {
+      "normalized_mae": {
+        "B07": 0.0008608513474624421,
+        "persistence": 0.00039719764526679216
+      },
+      "scored_cells": 58367,
+      "scored_windows": 504258,
+      "windows_without_truth": 1361
+    }
+  },
+  "macro_nmae": {
+    "B07": 0.0011116360785439292,
+    "persistence": 0.00039682530718601427
+  },
+  "method": "B07",
+  "primary": "a1-b07-h100-v1",
+  "replay": "a1-b07-h100-v1-replay",
+  "source": "S09",
+  "status": "h100_replay_verified",
+  "task": "A1",
+  "verified_utc": "2026-11-30T06:31:28+00:00"
+}

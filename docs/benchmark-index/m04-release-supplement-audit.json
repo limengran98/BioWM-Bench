@@ -1,0 +1,97 @@
+{
+  "cell_finder": {
+    "bytes": 23290,
+    "member_count": 25,
+    "member_extension_counts": {
+      "": 2,
+      ".ini": 1,
+      ".m": 20,
+      ".md": 1,
+      ".txt": 1
+    },
+    "member_sha256_both_releases": {
+      ".gitignore": "0e2212a630cde512d7cb2a7b789b1c3ad012d6b6bc99fef59509ba4d45ba164d",
+      "Functions/append_ND2.m": "32cc68c8eb6c4c377bd189b07f08d5d69f68454d0172202126f7a632f36c913a",
+      "Functions/calc_COM.m": "f7abd457db50c907bc9e2b276abda3f69c650b9554243e30a4bb6e1d45da0fb3",
+      "Functions/calc_confluency_from_ROIs.m": "38f58ae9211189267bbb0fbee08281c1dffadb2b2b4418e97d418a08f3768949",
+      "Functions/clean_grpstats.m": "7e9d95e18bd6a894872c67257e4b60607cbacab6a269f65ac46ffa6d8a3bfcce",
+      "Functions/desktop.ini": "1c60f6f879956b84fc72a121250ef4e2cc41de8483075a11b07c19460324da74",
+      "Functions/export_cell_display.m": "bfc370a05ceb5aac0905b31ef9567b7ae37898a13e762d9c57c26d7362541b78",
+      "Functions/export_cell_measurements.m": "764c8be6ed12869620da766b7fe4d3e525ffd944cc34f1ac7d572a7b4b60e483",
+      "Functions/find_cells.m": "528726d83dafb98c3c366c96f40cc420efbce05cf68de758e12266b6e7b99fed",
+      "Functions/getTrackInit.m": "dc830b46224eb48aa0d8c906ccc411dff67397787360df4c472cbdbe6b7827a7",
+      "Functions/get_labels.m": "d82401e9f33737630b2d2a216be5155f9ceaa5f030c956483fb5f0bcd697f820",
+      "Functions/importMeasurements.m": "40c91d3dda273c67eda7143566996350b46587bb75b6f2ab31ebb8bc652dc8b6",
+      "Functions/import_mat_table.m": "61d76a3c3696d31d79454d622f3b68596f55a8f20d71311f124a34e3a0b9d075",
+      "Functions/interpolate_tracks.m": "ce83a99991b52862873ece020e44935a5c3320636cd9aa82f0e34e88e68250f0",
+      "Functions/list_3rd_party_functions.txt": "5510eff1d9016bb755bb42fee4df820652892c20d61cd3d1bb88d932d77f985b",
+      "Functions/load_ND2.m": "e6994d16955cb2c93d456ce1ea5496318160bc0918c95086900a68ccc9207de1",
+      "Functions/load_ND2_metadata.m": "c54d5ef82b740394d16e29edb473fd296248b1e2c5f314b814ad79911cad46c4",
+      "Functions/measure_cells.m": "d3a25ef53239d70f73bcf76139bfae5aacfd684083ab26c20e8c61bada0b67e3",
+      "Functions/register_images.m": "2ecb08b773e38465de381870b9b28412be218b8b30ecb058d2e8ebfbec0a3642",
+      "Functions/remove_overlap_by_metric.m": "4884d43d89c821ed67bc95e739b71de8ac7f05c225f5e1a808c09dfbf679308d",
+      "Functions/selectImages.m": "ec55118f7da946efecf65744956fadf1433beb8cf80e38550d773151534e8de7",
+      "Functions/smooth_tracks.m": "a46f3f74a4f21a754de2dfba0b48c901903b18d77bc7cb3c8056f17e9a995730",
+      "Functions/track_cells.m": "0c4e8b95b5da3bafbcab103b91eaf2285dc9b95cccdbd122fa6a1f0b5550c00d",
+      "LICENSE": "e5d58d19aa4e501fca9708ed8720839c8e39ac6a4e458942dd2b6f385e06dda3",
+      "README.md": "15f83de45ed015d0256ca3c90055d7ac708ab92df3a973241a94c5d66157730e"
+    },
+    "publisher_checksum": "md5:7f2b8162f4348c5f082fb413971ced71",
+    "repository": "https://github.com/mccleanlab/cell_finder/tree/2b406d1c7bf65bf03ace055503748e6383ea8dac",
+    "sha256": "e341912dd6dff3ecf45102f7ec8987c1318a2a1a8700c6f5e3c51fc3c3ae8bb9",
+    "zenodo": "https://doi.org/10.5281/zenodo.7789796"
+  },
+  "checked_utc": "2026-12-05T04:26:44.600698+00:00",
+  "decision": "Published supplements and the pinned tool release do not supply cross-frame identity or the original movies. Keep A1 pending until those identities or source ND2 sequences can be independently verified.",
+  "independent_repeat_byte_identical": true,
+  "local_audit_script_sha256": "72ad52e65103502835ba2f72b1839f50e06c698de64eadef88709a4b949a408c",
+  "pdf": {
+    "bytes": 15927051,
+    "catalog_attachment_filenames": [],
+    "file_specification_or_attachment_objects": [],
+    "indirect_objects_checked": 109,
+    "pages": 18,
+    "publication_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124723004370-mmc1.pdf",
+    "sha256": "0fee9a3b1d555170aecb94c9c7d943a1885886f3d5988c31e51ec9ba7a16fa7d"
+  },
+  "published_article": {
+    "companion_protocol": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11284393/",
+    "jats": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10292158/fullTextXML",
+    "jats_sha256": "06c46a3bc31bb9d2843bdaa894d1ca674f9a59ca2a287bea12f323b7e46a4619",
+    "publisher": "https://doi.org/10.1016/j.celrep.2023.112426",
+    "raw_movies_access": "The original paper says the time-lapse images require a request to the authors because of file size.",
+    "supplemental_filenames": [
+      "NIHMS1905351-supplement-1.pdf",
+      "NIHMS1905351-supplement-2.xlsx"
+    ]
+  },
+  "source": "M04",
+  "workbook": {
+    "bytes": 16227,
+    "data_rows": 104,
+    "embedded_objects": [],
+    "external_relationship_types": [],
+    "filename_comparison": {
+      "candidate_aliases_present": 52,
+      "distinct_filename_candidate_aliases": 52,
+      "files_with_all_candidate_aliases_in_workbook": 79,
+      "published_mat_files": 79,
+      "scope": "The cross-product of parent-strain and plasmid tokens in each filename yields candidate aliases. This does not assign a candidate alias to individual cells or wells."
+    },
+    "formula_count": 0,
+    "headings": [
+      "strain",
+      "alias",
+      "parent strain",
+      "plasmid",
+      "genotype",
+      "description"
+    ],
+    "publication_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124723004370-mmc2.xlsx",
+    "sha256": "4cf9630f41d8e54000a4dcc93ea21322f37d4df930ea1c64574666960f446b5c",
+    "sheet_dimension": "A1:F105",
+    "sheet_name": "Sheet1",
+    "unique_aliases": 104,
+    "unique_strain_ids": 104
+  }
+}

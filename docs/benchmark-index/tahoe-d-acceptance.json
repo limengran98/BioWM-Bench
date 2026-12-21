@@ -1,0 +1,97 @@
+{
+  "budgets": [
+    0,
+    4,
+    8,
+    16
+  ],
+  "conversion": "tahoe-plate-task-d-learning-v1",
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "measured_candidates": 448,
+  "mode": "learning",
+  "orders": [
+    "random_order",
+    "coverage_first"
+  ],
+  "origin": "huggingface:tahoebio/Tahoe-100M",
+  "query_groups": 224,
+  "query_plates": 14,
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "selection_plan_sha256": "cd4f8a1a5cfbcc653808add5353d8176dcc86ea28f7e75d2a6e5d2039c322131",
+  "selector_differences": {
+    "B11": {
+      "coverage_vs_random_terminal_gain": 1.5734090211206109,
+      "coverage_wins": 14,
+      "fold_differences": {
+        "plate1": 1.5465696596397693,
+        "plate10": 0.7979012733482547,
+        "plate11": 1.5852051118926163,
+        "plate12": 2.806371633608597,
+        "plate13": 1.9358858979507172,
+        "plate14": 1.1097762805158062,
+        "plate2": 1.6572484547369415,
+        "plate3": 1.088402764505954,
+        "plate4": 0.8256137626859141,
+        "plate5": 1.4141715972196307,
+        "plate6": 1.7549197440495323,
+        "plate7": 1.3157215861848304,
+        "plate8": 2.1173760548934704,
+        "plate9": 2.072562474456518
+      },
+      "paired_sample_sd": 0.5505263956426582
+    },
+    "B13": {
+      "coverage_vs_random_terminal_gain": -0.014491563043564313,
+      "coverage_wins": 8,
+      "fold_differences": {
+        "plate1": -0.017040870575073086,
+        "plate10": 0.1756849653867132,
+        "plate11": -0.15781543552997768,
+        "plate12": 0.18789490217828675,
+        "plate13": 0.14154257172313978,
+        "plate14": 0.14988589005165798,
+        "plate2": 0.03702805529739894,
+        "plate3": 0.007198395543972502,
+        "plate4": 0.06825085874091963,
+        "plate5": -0.31563269850158804,
+        "plate6": -0.08228483638451367,
+        "plate7": -0.4766807008042191,
+        "plate8": 0.08778545048667219,
+        "plate9": -0.008698430223289755
+      },
+      "paired_sample_sd": 0.19183488794486345
+    },
+    "matched_vehicle": {
+      "coverage_vs_random_terminal_gain": -0.20426471294363036,
+      "coverage_wins": 0,
+      "fold_differences": {
+        "plate1": -0.17233017856248978,
+        "plate10": -0.09054885838720472,
+        "plate11": -0.23517355632394654,
+        "plate12": -0.31146746830546146,
+        "plate13": -0.26163841295555335,
+        "plate14": -0.2321998651859527,
+        "plate2": -0.09770984193479038,
+        "plate3": -0.10495568401181687,
+        "plate4": -0.08640262458644932,
+        "plate5": -0.20611520847992537,
+        "plate6": -0.2430521863084345,
+        "plate7": -0.24133944235740157,
+        "plate8": -0.27004737807734847,
+        "plate9": -0.30672527573404995
+      },
+      "paired_sample_sd": 0.08004165318664547
+    }
+  },
+  "source": "O09",
+  "source_version": "Tahoe-100M-349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "status": "accepted_independent_h100_replay",
+  "task": "D",
+  "unit_cost": 1,
+  "variant": "fixed_measured_replay_learning_v1",
+  "verification_sha256": {
+    "B11": "4abf4ea205367a3965a23cf98b5fea15716fe63837e81f7251f6aa986cb3c878",
+    "B13": "6fcc10f81a02d830f5012f6469265b1f212b44d61792b7d4184b3f90fca426f4",
+    "matched_vehicle": "f0eb60d1319bebd8b017d032603f1ba40332fc7658b93fa4b41fe7a94bf5363e"
+  }
+}

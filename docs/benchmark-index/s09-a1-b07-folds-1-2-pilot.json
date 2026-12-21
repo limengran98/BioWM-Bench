@@ -1,0 +1,42 @@
+{
+  "source": "S09",
+  "task": "A1",
+  "method": "B07",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "status": "individual_h100_replay_folds_verified",
+  "verified_folds": {
+    "1": {
+      "normalized_mae": {
+        "B07": 0.00135621090364678,
+        "persistence": 9.969209770106254e-06
+      },
+      "scored_cells": 40443,
+      "scored_windows": 350720,
+      "windows_without_truth": 855,
+      "heldout": "replicate-1",
+      "metrics_sha256": "a925ebddc097beb1b54c12d716592017c3916a33202196b81e5add480caa2ed3",
+      "primary_weight_sha256": "e28a33ba77a0603520a62d9f189dfd2cdf02527d9de5c1a3aecd7ac99127724c",
+      "replay_weight_sha256": "e28a33ba77a0603520a62d9f189dfd2cdf02527d9de5c1a3aecd7ac99127724c"
+    },
+    "2": {
+      "normalized_mae": {
+        "B07": 0.0011178459845225654,
+        "persistence": 0.0007833090665211443
+      },
+      "scored_cells": 59178,
+      "scored_windows": 511699,
+      "windows_without_truth": 1332,
+      "heldout": "replicate-2",
+      "metrics_sha256": "a9eae84482b28a324083d4493fadd7714d1bf8b0476d8471c8ba3550b443f644",
+      "primary_weight_sha256": "d67c6afcdf0bbad9638361b389f59d9d53ee254a04f9fd8e88badaacd4ef6697",
+      "replay_weight_sha256": "4f05102585b0812e5f4902f827a1519b9a668b466f30034aaadf49bfdb36915d"
+    }
+  },
+  "planned_folds": 3,
+  "run_sha256": {
+    "run-spec.json": "31c0d8393c23274594ee7e230b9816174da0c227b4e6d3d53cee23bcf81c8792",
+    "runtime-lock.json": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0"
+  },
+  "verified_fold_persistence_minus_model_mean": -0.0008403893059390474,
+  "verified_fold_paired_sample_sd": 0.0007153833075802074
+}

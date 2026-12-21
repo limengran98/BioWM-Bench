@@ -1,0 +1,54 @@
+{
+  "byte_identical_files": {
+    "protocol.json": "5797e1b26573bbc8f384a3406fc17596e01ff0783fa7949aab7fce4ce64f9c47",
+    "s13_by_date.csv": "c8d16a39e3d891e10a3bb47e0a8b0dccce4824ae28725eb5f40570ac0a119a94",
+    "s13_by_strain.csv": "a30c48f69616e8ed35f5f2f78fd7180b4d81a714323a065c0f1669e2be71690d",
+    "s13_summary.json": "eef56f43016c0f6ce88cf4112eb5a6ebab581d0a9846c596f6ab559c0c1c9cf5",
+    "s02_by_field.csv": "d90d99e96d7d2a5495da50657efa3350f5befa7640a8a0853f5675dd4c1d1dfd",
+    "s02_by_replicate.csv": "e00a641ebf8c869a4a1a57e6b9520d90277abe8c4c8b60f78d9dbf511ca9b39d",
+    "s02_summary.json": "539f4f542a1efdd1fd00614db33fd64ab0014969dcd7ea7ec616c284dd6f0dc5"
+  },
+  "updated_error_model_minus_control": {
+    "GRU": {
+      "persistence": {
+        "mean": 0.012516878289357037,
+        "ci95": [
+          0.005861812224303282,
+          0.020088142286082942
+        ],
+        "n": 8,
+        "positive": 8
+      },
+      "linear_trend": {
+        "mean": 0.006963051432792894,
+        "ci95": [
+          0.0019907985980399646,
+          0.013382336342695717
+        ],
+        "n": 8,
+        "positive": 7
+      }
+    },
+    "ARX": {
+      "persistence": {
+        "mean": 0.0004946992347380197,
+        "ci95": [
+          -0.0002991604385431405,
+          0.0016357613632542853
+        ],
+        "n": 8,
+        "positive": 2
+      },
+      "linear_trend": {
+        "mean": -0.005059127621826121,
+        "ci95": [
+          -0.010644150762935763,
+          -0.0009064180020470285
+        ],
+        "n": 8,
+        "positive": 1
+      }
+    }
+  },
+  "independent_replays": "S13 refit and score in a separate CPU process; S02 re-score fixed archived checkpoints in a separate CPU process"
+}

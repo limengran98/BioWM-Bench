@@ -1,0 +1,114 @@
+{
+  "folds": {
+    "plate1": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.623598077145337,
+        "frozen": 2.6558350179011714
+      },
+      "retention_energy_change": -0.7640920524712813
+    },
+    "plate10": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.5097107332191393,
+        "frozen": 3.0562176683932196
+      },
+      "retention_energy_change": -0.6193898789489016
+    },
+    "plate11": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.6698723603452437,
+        "frozen": 2.3642365265988547
+      },
+      "retention_energy_change": -0.9481788441815726
+    },
+    "plate12": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.5023908647214106,
+        "frozen": 3.08261762253249
+      },
+      "retention_energy_change": -0.47023564688403097
+    },
+    "plate13": {
+      "query_budget_auc": {
+        "cumulative_residual": 3.0025156256416525,
+        "frozen": 3.5637336378359077
+      },
+      "retention_energy_change": -0.9814660137418718
+    },
+    "plate14": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.9987272896693593,
+        "frozen": 3.6739323928023953
+      },
+      "retention_energy_change": -0.5673925299759484
+    },
+    "plate2": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.417426839075764,
+        "frozen": 2.92909608333934
+      },
+      "retention_energy_change": -0.5788080372496904
+    },
+    "plate3": {
+      "query_budget_auc": {
+        "cumulative_residual": 3.1436996848396386,
+        "frozen": 2.760322538484318
+      },
+      "retention_energy_change": -0.0358663978460827
+    },
+    "plate4": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.5146089827353495,
+        "frozen": 2.7427111216489544
+      },
+      "retention_energy_change": -0.8302218371050167
+    },
+    "plate5": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.945653786544903,
+        "frozen": 2.2479853655707824
+      },
+      "retention_energy_change": -0.8139318784523359
+    },
+    "plate6": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.8024876899598388,
+        "frozen": 2.8087751173369986
+      },
+      "retention_energy_change": -0.6614395931309733
+    },
+    "plate7": {
+      "query_budget_auc": {
+        "cumulative_residual": 3.4321998852435116,
+        "frozen": 2.526730611756627
+      },
+      "retention_energy_change": -1.1062792803067403
+    },
+    "plate8": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.5538985585937253,
+        "frozen": 2.9597948283522943
+      },
+      "retention_energy_change": -1.0148338842053959
+    },
+    "plate9": {
+      "query_budget_auc": {
+        "cumulative_residual": 2.613404854093536,
+        "frozen": 2.3718484282618504
+      },
+      "retention_energy_change": -0.8711792661036668
+    }
+  },
+  "folds_improved": 9,
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "method": "B13",
+  "query_budget_auc": {
+    "cumulative_residual": 2.766442516559172,
+    "frozen": 2.838845497201086
+  },
+  "retention_energy_change": -0.7330939386145363,
+  "source": "O09",
+  "status": "h100_state_task_c_replays_verified",
+  "task": "C",
+  "variant": "fixed_reveal_plates_v1"
+}

@@ -1,0 +1,301 @@
+{
+  "adaptive_checkpoint_sha256": "f235dd79a7cc2429c58d264dbd8d561890c8b42c189d5de44a17cc369e5b7bcb",
+  "checked_utc": "2026-11-29T16:18:31+00:00",
+  "checkpoint_cursor": 218,
+  "clock_scale": "fixed prefix duration",
+  "folds": [
+    {
+      "batch_cursor": 218,
+      "batch_size": 512,
+      "checkpoint_weight_probe": false,
+      "comparisons": [
+        {
+          "arm": "train",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 5.185604095458984e-06,
+              "mean_absolute_difference": 1.9047624277845898e-07
+            },
+            "2": {
+              "max_absolute_difference": 3.069639205932617e-06,
+              "mean_absolute_difference": 1.96307823330244e-07
+            },
+            "4": {
+              "max_absolute_difference": 3.337860107421875e-06,
+              "mean_absolute_difference": 2.0954652768523374e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.2317439652979374,
+            "2": 0.445553470402956,
+            "4": 0.8930232375860214,
+            "8": 1.7956307791173458
+          }
+        },
+        {
+          "arm": "heldout",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 1.341104507446289e-06,
+              "mean_absolute_difference": 1.6300261052037968e-07
+            },
+            "2": {
+              "max_absolute_difference": 1.341104507446289e-06,
+              "mean_absolute_difference": 1.7217644199263304e-07
+            },
+            "4": {
+              "max_absolute_difference": 1.1622905731201172e-06,
+              "mean_absolute_difference": 1.9030171927170159e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.229278352111578,
+            "2": 0.4499316178262234,
+            "4": 0.8958731479942799,
+            "8": 1.79356724396348
+          }
+        }
+      ],
+      "consecutive_updates": 8,
+      "fold": "1",
+      "gradient_norms": [
+        1.135597825050354,
+        1.21519136428833,
+        1.0216606855392456,
+        0.8734337091445923,
+        0.791191041469574,
+        0.8927945494651794,
+        0.982470691204071,
+        1.2246277332305908
+      ],
+      "losses": [
+        6.557646751403809,
+        6.332742214202881,
+        5.899356365203857,
+        4.312668800354004,
+        4.117564678192139,
+        5.87930965423584,
+        6.000229358673096,
+        7.409375190734863
+      ],
+      "peak_allocated_bytes": 444217344,
+      "replicate": "replicate-1",
+      "training_seconds_per_update": [
+        1.1368620581924915,
+        0.7383997105062008,
+        0.7358399145305157,
+        0.6543531194329262,
+        0.649055190384388,
+        0.6413071863353252,
+        0.6375361680984497,
+        0.6525572501122952
+      ]
+    },
+    {
+      "batch_cursor": 0,
+      "batch_size": 512,
+      "checkpoint_weight_probe": false,
+      "comparisons": [
+        {
+          "arm": "train",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 1.2129545211791992e-05,
+              "mean_absolute_difference": 1.9503075066040765e-07
+            },
+            "2": {
+              "max_absolute_difference": 2.682209014892578e-06,
+              "mean_absolute_difference": 1.9199376311007654e-07
+            },
+            "4": {
+              "max_absolute_difference": 2.2649765014648438e-06,
+              "mean_absolute_difference": 2.097012838930823e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.22899021953344345,
+            "2": 0.4424263425171375,
+            "4": 0.9155646711587906,
+            "8": 1.8260892480611801
+          }
+        },
+        {
+          "arm": "heldout",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 2.562999725341797e-06,
+              "mean_absolute_difference": 1.517241514648049e-07
+            },
+            "2": {
+              "max_absolute_difference": 8.344650268554688e-07,
+              "mean_absolute_difference": 1.569445657878532e-07
+            },
+            "4": {
+              "max_absolute_difference": 1.0132789611816406e-06,
+              "mean_absolute_difference": 1.7161950438548956e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.22903680056333542,
+            "2": 0.44841110333800316,
+            "4": 0.8929461687803268,
+            "8": 1.7888989225029945
+          }
+        }
+      ],
+      "consecutive_updates": 8,
+      "fold": "2",
+      "gradient_norms": [
+        1.1524451971054077,
+        1.1302653551101685,
+        0.9513668417930603,
+        1.0766650438308716,
+        0.7923796772956848,
+        0.7589244246482849,
+        0.9195009469985962,
+        0.8067355155944824
+      ],
+      "losses": [
+        7.710289001464844,
+        7.249104976654053,
+        8.4498929977417,
+        7.733693599700928,
+        5.210607051849365,
+        3.789076089859009,
+        7.219797134399414,
+        5.298603534698486
+      ],
+      "peak_allocated_bytes": 476490240,
+      "replicate": "replicate-2",
+      "training_seconds_per_update": [
+        0.6536519676446915,
+        0.6472644321620464,
+        0.6469452939927578,
+        0.6478412598371506,
+        0.6397351548075676,
+        0.6621991544961929,
+        0.6842655166983604,
+        0.742565929889679
+      ]
+    },
+    {
+      "batch_cursor": 0,
+      "batch_size": 512,
+      "checkpoint_weight_probe": false,
+      "comparisons": [
+        {
+          "arm": "train",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 1.9073486328125e-06,
+              "mean_absolute_difference": 2.3360553313978016e-07
+            },
+            "2": {
+              "max_absolute_difference": 2.5033950805664062e-06,
+              "mean_absolute_difference": 2.4732474912525504e-07
+            },
+            "4": {
+              "max_absolute_difference": 2.0265579223632812e-06,
+              "mean_absolute_difference": 2.742976619174442e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.23015934228897095,
+            "2": 0.44778376445174217,
+            "4": 0.897914033383131,
+            "8": 1.794613290578127
+          }
+        },
+        {
+          "arm": "heldout",
+          "convergence": {
+            "1": {
+              "max_absolute_difference": 1.1920928955078125e-06,
+              "mean_absolute_difference": 2.2943238775496866e-07
+            },
+            "2": {
+              "max_absolute_difference": 1.2814998626708984e-06,
+              "mean_absolute_difference": 2.442247932776809e-07
+            },
+            "4": {
+              "max_absolute_difference": 1.430511474609375e-06,
+              "mean_absolute_difference": 2.710564217522915e-07
+            }
+          },
+          "elapsed_seconds": {
+            "1": 0.23132766410708427,
+            "2": 0.4491622634232044,
+            "4": 0.88891426846385,
+            "8": 1.7865038365125656
+          }
+        }
+      ],
+      "consecutive_updates": 8,
+      "fold": "3",
+      "gradient_norms": [
+        0.8999725580215454,
+        0.9118216037750244,
+        0.8147607445716858,
+        0.9109889268875122,
+        0.8158035278320312,
+        0.7200049757957458,
+        0.7737721800804138,
+        0.8460738062858582
+      ],
+      "losses": [
+        3.990554094314575,
+        4.242597579956055,
+        3.3106589317321777,
+        4.665544509887695,
+        4.104389190673828,
+        3.212186574935913,
+        5.475257396697998,
+        4.908164978027344
+      ],
+      "peak_allocated_bytes": 491260416,
+      "replicate": "replicate-3",
+      "training_seconds_per_update": [
+        0.6475128084421158,
+        0.6451406627893448,
+        0.6455243155360222,
+        0.6425746642053127,
+        0.6471775956451893,
+        0.6449382677674294,
+        0.6433962918817997,
+        0.6630281656980515
+      ]
+    }
+  ],
+  "max_reporter_variation": 2.0,
+  "median_h100_step_seconds": 0.6476770341396332,
+  "method": "B07",
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.3.1+cu121",
+      "torchcde": "0.2.5",
+      "torchdiffeq": "0.2.5"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "solver_substeps_per_interval": 1,
+  "source": "S09",
+  "source_code_sha256": {
+    "s09_a3_fixed_h100.py": "5c7be292ac01a717723a5110a267c92ec4ee92f2eb60be31efefea4c3d391a67",
+    "s09_a3_knot_cde.py": "204662fcfa57e20874655afcb1729bafcfe41433c5ca891315fb13cbc973f76a"
+  },
+  "status": "h100_solver_probes_completed",
+  "task": "A3",
+  "total_consecutive_updates": 24,
+  "worst_absolute_difference_vs_eight_substeps": 1.2129545211791992e-05
+}

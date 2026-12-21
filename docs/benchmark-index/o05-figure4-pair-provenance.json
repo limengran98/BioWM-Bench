@@ -1,0 +1,189 @@
+{
+  "affected_source_method_cells": {
+    "B03": "source_audit_pending",
+    "B05": "source_audit_pending",
+    "B07": "source_audit_pending"
+  },
+  "archive_hashes_sha256": {
+    "author_metadata": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+    "author_release": "c7c4c18f3a157b9e74443f3b091d1f9cee538e00589f672bf9ae7b90fdeab8b7",
+    "geo_gene_counts": "0e8a07d36a4b06bc8ced881bf97114adc2b55681b5ccf00d29e4f80e05107b22",
+    "sra_catalog": "cb46ffd65c9af6c1e612b01bd466988b184e73edd6dc6c26b6daf6d44543013f"
+  },
+  "author_code_release": "https://doi.org/10.5281/zenodo.6611232",
+  "checked_utc": "2026-12-04T23:39:04+00:00",
+  "decision": "The public data establish reporter expression, but do not identify the barcode-confirmed final pairs or independently map them to biological acquisitions.",
+  "official_release": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141064",
+  "paper_evidence": {
+    "aspc_pair_confirmation": "Dedicated tracking barcode assay; Figure 4e shows inter-sample barcode distances.",
+    "figure_4_final_pairs": {
+      "ASPC": 8,
+      "RAW": 4
+    }
+  },
+  "primary_article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9402441/",
+  "published_index_commit": "acec45b78112740539a941860c4debb19bde8c58",
+  "publisher_supplement_and_figure_audit": {
+    "biostudies_catalog_sha256": "fdc19fef3d67f4b01eef8711e93e2bfe74033c4051aaf2a4948ba2a27141b693",
+    "biostudies_supplement_catalog": "https://www.ebi.ac.uk/biostudies/studies/S-EPMC9402441",
+    "checked_utc": "2026-12-05T08:03:36.476028+00:00",
+    "decision": "Figure 4e labels eight study-local ASPC pairs. The five catalogued workbooks contain gene-level summaries. The figure and workbooks supply no crosswalk from the final Figure 4 pairs to GEO samples or independent collection units.",
+    "figure_4e": {
+      "axis_label_annotation_links": 0,
+      "axis_labels": 16,
+      "figure_4e_aspc_pair_axis_local_ids": [
+        "Cell1",
+        "Cell2",
+        "Cell3",
+        "Cell4",
+        "Cell5",
+        "Cell6",
+        "Cell7",
+        "Cell8"
+      ],
+      "pdf_page": 5,
+      "sha256": "cfaa5c013874dfc435158b77f557bbc07fcf9673d265c8e33b31fb6750e0e94a",
+      "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/9bacdc6e-abaa-4a46-b311-b2dd6f8e6c35/content"
+    },
+    "supplementary_tables_3_and_4_shared_distinct_gene_rows": 364,
+    "workbooks": {
+      "1": {
+        "bytes": 969447,
+        "data_cells_with_archive_sample_accessions": 0,
+        "data_rows": 8390,
+        "embedded_external_or_query_parts": 0,
+        "field_names": [
+          "Ensembl",
+          "logFC",
+          "logCPM",
+          "F",
+          "PValue",
+          "padj",
+          "Name",
+          "pct.1",
+          "pct.2",
+          "cat"
+        ],
+        "sha256": "18e0668c96640df2a092b7dea6a3721eba6a06f9fb4a025c2a2c87b9ed9bc3bd",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-022-05046-9/MediaObjects/41586_2022_5046_MOESM4_ESM.xlsx",
+        "visible_worksheet": "Supplementary Table 1. DE_genes"
+      },
+      "2": {
+        "bytes": 1884835,
+        "data_cells_with_archive_sample_accessions": 0,
+        "data_rows": 15656,
+        "embedded_external_or_query_parts": 0,
+        "field_names": [
+          "Ensembl",
+          "logFC",
+          "logCPM",
+          "F",
+          "PValue",
+          "padj",
+          "Name",
+          "pct.1",
+          "pct.2",
+          "cat"
+        ],
+        "sha256": "1fb5ba47ebf1d26a24c057fabd243a789d20b398da5bb8aeb5a97350ecb04817",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-022-05046-9/MediaObjects/41586_2022_5046_MOESM5_ESM.xlsx",
+        "visible_worksheet": "Supplementary Table 2. DE_genes"
+      },
+      "3": {
+        "bytes": 41658,
+        "data_cells_with_archive_sample_accessions": 0,
+        "data_rows": 364,
+        "embedded_external_or_query_parts": 0,
+        "field_names": [
+          "pval_lm",
+          "fdr_lm",
+          "r2",
+          "coef",
+          "gene",
+          "symbol",
+          "pval_bootstrap",
+          "fdr_bootstrap"
+        ],
+        "sha256": "e53e5b3fbabf1677765bb406fed220cf81559ff59ffad011af11c764dd41b18d",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-022-05046-9/MediaObjects/41586_2022_5046_MOESM6_ESM.xlsx",
+        "visible_worksheet": "intercept"
+      },
+      "4": {
+        "bytes": 42013,
+        "data_cells_with_archive_sample_accessions": 0,
+        "data_rows": 364,
+        "embedded_external_or_query_parts": 0,
+        "field_names": [
+          "pval_lm",
+          "fdr_lm",
+          "r2",
+          "coef",
+          "gene",
+          "symbol",
+          "pval_bootstrap",
+          "fdr_bootstrap"
+        ],
+        "sha256": "ffb1f233d7cd0c40d79086d92f3cf335fc6cbf0de14f64538bf063974784e925",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-022-05046-9/MediaObjects/41586_2022_5046_MOESM7_ESM.xlsx",
+        "visible_worksheet": "slope"
+      },
+      "5": {
+        "bytes": 13523,
+        "data_cells_with_archive_sample_accessions": 0,
+        "data_rows": 20,
+        "embedded_external_or_query_parts": 0,
+        "field_names": [
+          "ensembl_gene_id",
+          "chromosome_name",
+          "mgi_symbol",
+          "external_gene_name",
+          "start_position",
+          "end_position",
+          "description",
+          "gene_biotype",
+          "transcript_length",
+          "is_feature_control",
+          "is_feature_control_mito",
+          "mean_counts",
+          "log10_mean_counts",
+          "n_cells_by_counts",
+          "pct_dropout_by_counts",
+          "total_counts",
+          "log10_total_counts"
+        ],
+        "sha256": "ed4906969af6d813578b4948b4b898f68384d96faf1180cd23eba213a472a0c3",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-022-05046-9/MediaObjects/41586_2022_5046_MOESM8_ESM.xlsx",
+        "visible_worksheet": "Supplementary Table 5. Genes fo"
+      }
+    }
+  },
+  "ready_unverified_tasks": [
+    [
+      "S08",
+      "A1",
+      "B07",
+      "scored"
+    ]
+  ],
+  "source": "O05",
+  "status": "waiting_for_published_pair_and_collection_crosswalk",
+  "task": "A3",
+  "verified_archive": {
+    "aspc_candidate_pairs_with_both_dates": 0,
+    "aspc_egfp_detected_in_both": 4,
+    "aspc_egfp_detected_in_one": 5,
+    "aspc_ordered_candidate_pairs": 9,
+    "instrument_counts": {
+      "NextSeq 500": 1012
+    },
+    "raw_pairs_with_both_dates": 2,
+    "raw_two_member_pair_labels": 4,
+    "sra_library_source_counts": {
+      "TRANSCRIPTOMIC": 1012
+    },
+    "sra_run_count": 1012,
+    "sra_strategy_counts": {
+      "RNA-Seq": 1012
+    }
+  }
+}

@@ -1,0 +1,9 @@
+cohort	pattern_30_slots	replicates	fields	distinct_full_programs	decisions	peaks	direct_pct	direct_pooled_pct	GRU_pct	GRU_fields_above_direct	GRU_pooled_pct	LatentODE_pct	LatentODE_fields_above_direct	LatentODE_pooled_pct	GRU_last_and_schedule_pct	GRU_last_and_schedule_fields_above_direct	GRU_last_and_schedule_pooled_pct
+all_fields	all	5	66	15	1482	12416	69.75032	71.90722	52.86724	9	61.31604	53.72424	8	61.45296	45.24174	6	45.08698
+all_fields	seen	5	66	15	1187	8540	68.54939	73.23185	44.86001	0	52.52927	45.3925	1	52.28337	42.25612	0	50.26932
+rep1_novel_fields_all_periods	seen	1	20	5	375	580	58.06531	57.24138	10.38694	0	8.27586	8.59903	0	6.89655	8.17623	0	6.37931
+rep1_novel_fields_all_periods	unseen	1	20	5	295	3876	69.13258	68.98865	79.50725	11	80.67595	80.38894	11	81.65635	32.62486	7	33.66873
+rep1_novel_fields_period20	seen	1	10	2	170	192	62.47045	63.54167	18.11667	0	19.79167	13.6048	0	14.58333	14.98737	0	16.66667
+rep1_novel_fields_period20	unseen	1	10	2	110	1849	52.16167	50.24337	80.28616	9	83.23418	78.05567	9	81.01677	64.87328	7	70.14602
+rep1_novel_fields_period30	seen	1	10	3	205	388	53.66016	54.12371	2.6572	0	2.57732	3.59325	0	3.09278	1.36508	0	1.28866
+rep1_novel_fields_period30	unseen	1	10	3	185	2027	86.10349	86.08781	78.72833	2	78.34238	82.72221	2	82.23976	0.37644	0	0.39467

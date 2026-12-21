@@ -1,0 +1,38 @@
+{
+  "application_calcium_scope": "The published source table names the calcium parameter workbook.",
+  "application_source_table": "https://github.com/byandell/FounderCalciumStudy/blob/main/data/source.csv",
+  "calcium_measurement_scope": "The author describes the MATLAB and spectral-density workbooks as derived data. The author designates the separate Perifusions.pzfx as the insulin ELISA modality. ROI fluorescence prefix inputs are still required.",
+  "checked_utc": "2026-11-29T08:46:25+00:00",
+  "dryad_releases": {
+    "7": {
+      "api_http": 401,
+      "browser_download_http": 403,
+      "bytes": 123435557,
+      "official_api": "https://datadryad.org/api/v2/files/2192543/download",
+      "sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76"
+    },
+    "9": {
+      "api_http": 401,
+      "browser_download_http": 403,
+      "bytes": 123435557,
+      "official_api": "https://datadryad.org/api/v2/files/2613569/download",
+      "sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76"
+    }
+  },
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547476/#data-availability",
+  "raw_roi_workbook_manifest_date_count": 36,
+  "raw_roi_workbook_manifest_entries": 75,
+  "source_id": "S13",
+  "supplemental_asset": {
+    "bytes": 39912242,
+    "file": "Supplemental_data.zip",
+    "member_count": 25,
+    "sha256": "52fe67802defd1a00f4644b0d292fa2606bc9e63eeb751e9c000fb5fddf670f8",
+    "upstream_checksum": "md5:69e8b763511c88cfcef4b5b5619624c8",
+    "verifiable_xlsx_workbooks": 14,
+    "workbook_sheets": 60
+  },
+  "supplemental_license": "cc-by-4.0",
+  "supplemental_record": "https://doi.org/10.5281/zenodo.7776230",
+  "web_application": "https://github.com/byandell/FounderCalciumStudy"
+}

@@ -1,0 +1,2013 @@
+{
+  "calendar_evidence": {
+    "AJ_M_Exp1_4.16.21.xlsx": {
+      "index_date": "2021-04-16",
+      "matched_axes_movie_frames": {
+        "AJ_M_4.16.21_HFD_001.nd2": 254
+      },
+      "movie_filename_dates": {
+        "AJ_M_4.16.21_HFD_001.nd2": [
+          "2021-04-16"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_M_4.16.21_HFD_001.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-16",
+      "workbook_filename_dates": [
+        "2021-04-16"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "AJ_M_Exp1b_4.16.21.xlsx": {
+      "index_date": "2021-04-19",
+      "matched_axes_movie_frames": {
+        "AJ_M_4.16.21_HFD_002.nd2": 539
+      },
+      "movie_filename_dates": {
+        "AJ_M_4.16.21_HFD_002.nd2": [
+          "2021-04-16"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_M_4.16.21_HFD_002.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-16",
+      "workbook_filename_dates": [
+        "2021-04-16"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "AJ_M_Exp2_4.16.21.xlsx": {
+      "index_date": "2022-11-13",
+      "matched_axes_movie_frames": {
+        "AJ_M_4.16.21_HFD_003.nd2": 754
+      },
+      "movie_filename_dates": {
+        "AJ_M_4.16.21_HFD_003.nd2": [
+          "2021-04-16"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_M_4.16.21_HFD_003.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-16",
+      "workbook_filename_dates": [
+        "2021-04-16"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Ex3_PWK_DIRPM5_DiRNF6_6.9.21.xlsx": {
+      "index_date": "2021-06-09",
+      "matched_axes_movie_frames": {
+        "PWKF5_PWKM5_6.9.21_004.nd2": 1126
+      },
+      "movie_filename_dates": {
+        "PWKF5_PWKM5_6.9.21_004.nd2": [
+          "2021-06-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKF5_PWKM5_6.9.21_004.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-09",
+      "workbook_filename_dates": [
+        "2021-06-09"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_129M4f_DiRP_129M5_DirN_6.17.21.xlsx": {
+      "index_date": "2021-06-17",
+      "matched_axes_movie_frames": {
+        "129M4F_2129M5_6.17.21_002.nd2": 977
+      },
+      "movie_filename_dates": {
+        "129M4F_2129M5_6.17.21_002.nd2": [
+          "2021-06-17"
+        ]
+      },
+      "movie_filename_strains": {
+        "129M4F_2129M5_6.17.21_002.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-06-17",
+      "workbook_filename_dates": [
+        "2021-06-17"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp1_4.13.21_HFD_F_AJ.xlsx": {
+      "index_date": "2022-11-13",
+      "matched_axes_movie_frames": {
+        "AJ_F_4.13.21_HFD_001.nd2": 391,
+        "AJ_F_4.13.21_HFD_003.nd2": 182
+      },
+      "movie_filename_dates": {
+        "AJ_F_4.13.21_HFD_001.nd2": [
+          "2021-04-13"
+        ],
+        "AJ_F_4.13.21_HFD_003.nd2": [
+          "2021-04-13"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_F_4.13.21_HFD_001.nd2": [
+          "AJ"
+        ],
+        "AJ_F_4.13.21_HFD_003.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-13",
+      "workbook_filename_dates": [
+        "2021-04-13"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp1_4.27.21_AJM_DiRPAJ4DiRNAJ5.xlsx": {
+      "index_date": "2021-04-27",
+      "matched_axes_movie_frames": {
+        "AJ_M_4.27.21_HFD_001.nd2": 826
+      },
+      "movie_filename_dates": {
+        "AJ_M_4.27.21_HFD_001.nd2": [
+          "2021-04-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_M_4.27.21_HFD_001.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-27",
+      "workbook_filename_dates": [
+        "2021-04-27"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp1_5.11.21_129Fs_1and2_absentDIR.xlsx": {
+      "index_date": "2021-05-11",
+      "matched_axes_movie_frames": {
+        "129_HFD_F1DirP_F2DiRN_001.nd2": 1172
+      },
+      "movie_filename_dates": {
+        "129_HFD_F1DirP_F2DiRN_001.nd2": []
+      },
+      "movie_filename_strains": {
+        "129_HFD_F1DirP_F2DiRN_001.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-05-11",
+      "workbook_filename_dates": [
+        "2021-05-11"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp1_5.18.21_DiRP_B6F1_DiRN_B6F2_HFD.xlsx": {
+      "index_date": "2021-05-18",
+      "matched_axes_movie_frames": {
+        "B6_HFD_F1DirP_F2DiRN_001.nd2": 1048
+      },
+      "movie_filename_dates": {
+        "B6_HFD_F1DirP_F2DiRN_001.nd2": []
+      },
+      "movie_filename_strains": {
+        "B6_HFD_F1DirP_F2DiRN_001.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-05-18",
+      "workbook_filename_dates": [
+        "2021-05-18"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp1_5.21.21_129M_dirP1DirN2.xlsx": {
+      "index_date": "2021-05-21",
+      "matched_axes_movie_frames": {
+        "129_HFD_M1DirP_M2DiRN_001.nd2": 1010
+      },
+      "movie_filename_dates": {
+        "129_HFD_M1DirP_M2DiRN_001.nd2": []
+      },
+      "movie_filename_strains": {
+        "129_HFD_M1DirP_M2DiRN_001.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-05-21",
+      "workbook_filename_dates": [
+        "2021-05-21"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp1_7.7.21_PWKM6DirP_PWKM7DiRN.xlsx": {
+      "index_date": "2021-07-07",
+      "matched_axes_movie_frames": {
+        "PWKM6_PWKM7_7.7.21_001.nd2": 1145
+      },
+      "movie_filename_dates": {
+        "PWKM6_PWKM7_7.7.21_001.nd2": [
+          "2021-07-07"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKM6_PWKM7_7.7.21_001.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-07-07",
+      "workbook_filename_dates": [
+        "2021-07-07"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx": {
+      "index_date": "2021-04-23",
+      "matched_axes_movie_frames": {
+        "AJ_F_4.23.21_HFD_001.nd2": 817
+      },
+      "movie_filename_dates": {
+        "AJ_F_4.23.21_HFD_001.nd2": [
+          "2021-04-23"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_F_4.23.21_HFD_001.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-23",
+      "workbook_filename_dates": [
+        "2021-04-23"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp1_B6F5_B6F4_7.27.21.xlsx": {
+      "index_date": "2021-07-27",
+      "matched_axes_movie_frames": {
+        "Exp1_B6F5_B6F4_7.27.21_002.nd2": 1038
+      },
+      "movie_filename_dates": {
+        "Exp1_B6F5_B6F4_7.27.21_002.nd2": [
+          "2021-07-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_B6F5_B6F4_7.27.21_002.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-27",
+      "workbook_filename_dates": [
+        "2021-07-27"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp1_CASTF2DiRN_CASTF1_11.4.21.xlsx": {
+      "index_date": "2021-11-04",
+      "matched_axes_movie_frames": {
+        "Exp1_CASTF2_CASTF1_11.4.21_002.nd2": 739
+      },
+      "movie_filename_dates": {
+        "Exp1_CASTF2_CASTF1_11.4.21_002.nd2": [
+          "2021-11-04"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_CASTF2_CASTF1_11.4.21_002.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-04",
+      "workbook_filename_dates": [
+        "2021-11-04"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp1_CASTM1_CASTM2_11.5.21_001.nd2.xlsx": {
+      "index_date": "2021-11-05",
+      "matched_axes_movie_frames": {
+        "Exp1_CASTM1_CASTM3_11.5.21_002.nd2": 741
+      },
+      "movie_filename_dates": {
+        "Exp1_CASTM1_CASTM3_11.5.21_002.nd2": [
+          "2021-11-05"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_CASTM1_CASTM3_11.5.21_002.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-05",
+      "workbook_filename_dates": [
+        "2021-11-05"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp1_DiRPB6M1_DiRNB6M2_7.29.21.xlsx": {
+      "index_date": "2021-07-29",
+      "matched_axes_movie_frames": {
+        "Exp1_B6M1_B6M2_7.29.21_002.nd2": 1015
+      },
+      "movie_filename_dates": {
+        "Exp1_B6M1_B6M2_7.29.21_002.nd2": [
+          "2021-07-29"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_B6M1_B6M2_7.29.21_002.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-29",
+      "workbook_filename_dates": [
+        "2021-07-29"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp1_DiRPNODM5_DiRNNODM6_6.15.21.xlsx": {
+      "index_date": "2021-06-15",
+      "matched_axes_movie_frames": {
+        "NODM5_NODM6_6.15.21_002.nd2": 1113
+      },
+      "movie_filename_dates": {
+        "NODM5_NODM6_6.15.21_002.nd2": [
+          "2021-06-15"
+        ]
+      },
+      "movie_filename_strains": {
+        "NODM5_NODM6_6.15.21_002.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2021-06-15",
+      "workbook_filename_dates": [
+        "2021-06-15"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp1_DiRPWSBF1_DirNWSBF2_7.16.21.xlsx": {
+      "index_date": "2021-07-16",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBf1_WSBf2_7.16.21_002.nd2": 1151
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBf1_WSBf2_7.16.21_002.nd2": [
+          "2021-07-16"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBf1_WSBf2_7.16.21_002.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-16",
+      "workbook_filename_dates": [
+        "2021-07-16"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp1_DiRPWSBF3_DiRNWSBF4_7.20.21.xlsx": {
+      "index_date": "2021-07-20",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBf3_WSBf4_7.20.21_006.nd2": 1121
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBf3_WSBf4_7.20.21_006.nd2": [
+          "2021-07-20"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBf3_WSBf4_7.20.21_006.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-20",
+      "workbook_filename_dates": [
+        "2021-07-20"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp1_DiRP_AJF_DiRN_AJM_4.30.21.xlsx": {
+      "index_date": "2021-04-30",
+      "matched_axes_movie_frames": {
+        "AJ_HFD_FDirPMDiRN_001.nd2": 723
+      },
+      "movie_filename_dates": {
+        "AJ_HFD_FDirPMDiRN_001.nd2": []
+      },
+      "movie_filename_strains": {
+        "AJ_HFD_FDirPMDiRN_001.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-30",
+      "workbook_filename_dates": [
+        "2021-04-30"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp1_NODF1_NODF2_1.11.22.xlsx": {
+      "index_date": "2022-01-11",
+      "matched_axes_movie_frames": {
+        "Exp1_NODF1_NODF2_1.11.22_002.nd2": 743
+      },
+      "movie_filename_dates": {
+        "Exp1_NODF1_NODF2_1.11.22_002.nd2": [
+          "2022-01-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_NODF1_NODF2_1.11.22_002.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2022-01-11",
+      "workbook_filename_dates": [
+        "2022-01-11"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp1_NODF3_NODF4_1.12.22.xlsx": {
+      "index_date": "2022-01-12",
+      "matched_axes_movie_frames": {
+        "Exp1_NODF3_NODF4_1.12.22_006.nd2": 764
+      },
+      "movie_filename_dates": {
+        "Exp1_NODF3_NODF4_1.12.22_006.nd2": [
+          "2022-01-12"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_NODF3_NODF4_1.12.22_006.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2022-01-12",
+      "workbook_filename_dates": [
+        "2022-01-12"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp1_NODM_DiRP3_DirN4_6.11.21.xlsx": {
+      "index_date": "2021-06-11",
+      "matched_axes_movie_frames": {
+        "NODM3_NODM4_6.11.21_002.nd2": 1069
+      },
+      "movie_filename_dates": {
+        "NODM3_NODM4_6.11.21_002.nd2": [
+          "2021-06-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "NODM3_NODM4_6.11.21_002.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2021-06-11",
+      "workbook_filename_dates": [
+        "2021-06-11"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp1_NZOF1and2_11.10.21_002.xlsx": {
+      "index_date": "2021-11-10",
+      "matched_axes_movie_frames": {
+        "Exp1_NZOF1and2_11.5.21_002.nd2": 1571
+      },
+      "movie_filename_dates": {
+        "Exp1_NZOF1and2_11.5.21_002.nd2": [
+          "2021-11-05"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_NZOF1and2_11.5.21_002.nd2": [
+          "NZO"
+        ]
+      },
+      "workbook_created_date": "2021-11-10",
+      "workbook_filename_dates": [
+        "2021-11-10"
+      ],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp1_NZOF4and6_11.11.21_002.xlsx": {
+      "index_date": "2021-11-11",
+      "matched_axes_movie_frames": {
+        "Exp1_NZOF6_NZOF4_11.11.21_002.nd2": 740
+      },
+      "movie_filename_dates": {
+        "Exp1_NZOF6_NZOF4_11.11.21_002.nd2": [
+          "2021-11-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_NZOF6_NZOF4_11.11.21_002.nd2": [
+          "NZO"
+        ]
+      },
+      "workbook_created_date": "2021-11-11",
+      "workbook_filename_dates": [
+        "2021-11-11"
+      ],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp1_NZO_M1and2_M3and4_9.30.21.xlsx": {
+      "index_date": "2021-09-30",
+      "matched_axes_movie_frames": {
+        "Exp1_NZO_M1and2_M3and4_002.nd2": 380,
+        "Exp1_NZO_M1and2_M3and4_003.nd2": 399
+      },
+      "movie_filename_dates": {
+        "Exp1_NZO_M1and2_M3and4_002.nd2": [],
+        "Exp1_NZO_M1and2_M3and4_003.nd2": []
+      },
+      "movie_filename_strains": {
+        "Exp1_NZO_M1and2_M3and4_002.nd2": [
+          "NZO"
+        ],
+        "Exp1_NZO_M1and2_M3and4_003.nd2": [
+          "NZO"
+        ]
+      },
+      "workbook_created_date": "2021-09-30",
+      "workbook_filename_dates": [
+        "2021-09-30"
+      ],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp1_PWKF_HFD_5.26.21_DiRPF1DiRNF2.xlsx": {
+      "index_date": "2021-05-26",
+      "matched_axes_movie_frames": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_002.nd2": 1043
+      },
+      "movie_filename_dates": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_002.nd2": [
+          "2021-05-25"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_002.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-26",
+      "workbook_filename_dates": [
+        "2021-05-26"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_PWKM4DiRP_129F5DiRN_6.8.21.xlsx": {
+      "index_date": "2021-06-08",
+      "matched_axes_movie_frames": {
+        "PWKM4_AJF5_6.8.21_002.nd2": 1175
+      },
+      "movie_filename_dates": {
+        "PWKM4_AJF5_6.8.21_002.nd2": [
+          "2021-06-08"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKM4_AJF5_6.8.21_002.nd2": [
+          "AJ",
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-08",
+      "workbook_filename_dates": [
+        "2021-06-08"
+      ],
+      "workbook_filename_strains": [
+        "129",
+        "PWK"
+      ]
+    },
+    "Exp1_PWK_DIRPF6_DiRNF7_6.9.21.xlsx": {
+      "index_date": "2021-06-09",
+      "matched_axes_movie_frames": {
+        "PWKF6_PWKF7_6.9.21_002.nd2": 1121
+      },
+      "movie_filename_dates": {
+        "PWKF6_PWKF7_6.9.21_002.nd2": [
+          "2021-06-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKF6_PWKF7_6.9.21_002.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-09",
+      "workbook_filename_dates": [
+        "2021-06-09"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_PWK_DiRF3_DiRNF4_5.27.21.xlsx": {
+      "index_date": "2021-05-27",
+      "matched_axes_movie_frames": {
+        "PWK_F_HFD_5.27.21_DiRPF3DiRNF4_003.nd2": 1156
+      },
+      "movie_filename_dates": {
+        "PWK_F_HFD_5.27.21_DiRPF3DiRNF4_003.nd2": [
+          "2021-05-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_F_HFD_5.27.21_DiRPF3DiRNF4_003.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-27",
+      "workbook_filename_dates": [
+        "2021-05-27"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_PWK_M_HFD_5.25.21.xlsx": {
+      "index_date": "2021-05-25",
+      "matched_axes_movie_frames": {
+        "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2": 1027
+      },
+      "movie_filename_dates": {
+        "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2": [
+          "2021-05-25"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-25",
+      "workbook_filename_dates": [
+        "2021-05-25"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp1_WSBF7DirP_WSBF8_10.27.21_001.xlsx": {
+      "index_date": "2021-10-27",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBF7_WSBF8_10.27.21_002.nd2": 821
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBF7_WSBF8_10.27.21_002.nd2": [
+          "2021-10-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBF7_WSBF8_10.27.21_002.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-10-27",
+      "workbook_filename_dates": [
+        "2021-10-27"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp1_WSBM1DiRP_WSBM2DiRN_7.9.21.xlsx": {
+      "index_date": "2021-07-09",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBM1_WSBM2_7.9.21_006.nd2": 1121
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBM1_WSBM2_7.9.21_006.nd2": [
+          "2021-07-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBM1_WSBM2_7.9.21_006.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-09",
+      "workbook_filename_dates": [
+        "2021-07-09"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp1_WSBM4_WSBF6_10.6.21.xlsx": {
+      "index_date": "2021-10-06",
+      "matched_axes_movie_frames": {
+        "Exp_WSBM4_WSBF6_10.6.21_002.nd2": 764
+      },
+      "movie_filename_dates": {
+        "Exp_WSBM4_WSBF6_10.6.21_002.nd2": [
+          "2021-10-06"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp_WSBM4_WSBF6_10.6.21_002.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-10-06",
+      "workbook_filename_dates": [
+        "2021-10-06"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp1_WSBM5WSBM6_1.6.22.xlsx": {
+      "index_date": "2022-01-06",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBM5WSBM6_1.6.22_002.nd2": 772
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBM5WSBM6_1.6.22_002.nd2": [
+          "2022-01-06"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBM5WSBM6_1.6.22_002.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2022-01-06",
+      "workbook_filename_dates": [
+        "2022-01-06"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_129F4DiRP_129F6DiRN_6.8.21.xlsx": {
+      "index_date": "2021-06-08",
+      "matched_axes_movie_frames": {
+        "129F4_129F6_6.8.21_002.nd2": 1002
+      },
+      "movie_filename_dates": {
+        "129F4_129F6_6.8.21_002.nd2": [
+          "2021-06-08"
+        ]
+      },
+      "movie_filename_strains": {
+        "129F4_129F6_6.8.21_002.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-06-08",
+      "workbook_filename_dates": [
+        "2021-06-08"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp2_129M5_DiRP_129M6_DirN_6.17.21.xlsx": {
+      "index_date": "2021-06-17",
+      "matched_axes_movie_frames": {
+        "129M5_2129M6_6.17.21_004.nd2": 1016
+      },
+      "movie_filename_dates": {
+        "129M5_2129M6_6.17.21_004.nd2": [
+          "2021-06-17"
+        ]
+      },
+      "movie_filename_strains": {
+        "129M5_2129M6_6.17.21_004.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-06-17",
+      "workbook_filename_dates": [
+        "2021-06-17"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp2_129_F_5-11-21.xlsx": {
+      "index_date": "2021-05-14",
+      "matched_axes_movie_frames": {
+        "129_HFD_F3DirP_F2DiRN_002.nd2": 990
+      },
+      "movie_filename_dates": {
+        "129_HFD_F3DirP_F2DiRN_002.nd2": []
+      },
+      "movie_filename_strains": {
+        "129_HFD_F3DirP_F2DiRN_002.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-05-11",
+      "workbook_filename_dates": [
+        "2021-05-11"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp2_4.13.21_HFD_F_AJ.xlsx": {
+      "index_date": "2021-04-13",
+      "matched_axes_movie_frames": {
+        "AJ_F_4.13.21_HFD_004.nd2": 698
+      },
+      "movie_filename_dates": {
+        "AJ_F_4.13.21_HFD_004.nd2": [
+          "2021-04-13"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_F_4.13.21_HFD_004.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-13",
+      "workbook_filename_dates": [
+        "2021-04-13"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp2_4.27.21_AJM_DiRPAJ5DiRNAJ4.xlsx": {
+      "index_date": "2021-04-27",
+      "matched_axes_movie_frames": {
+        "AJ_M_4.27.21_HFD_002.nd2": 1027
+      },
+      "movie_filename_dates": {
+        "AJ_M_4.27.21_HFD_002.nd2": [
+          "2021-04-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "AJ_M_4.27.21_HFD_002.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-27",
+      "workbook_filename_dates": [
+        "2021-04-27"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp2_5.18.21_DiRP_B6F2_DiRN_B6F3_HFD.xlsx": {
+      "index_date": "2021-05-18",
+      "matched_axes_movie_frames": {
+        "B6_HFD_F1DirP_F2DiRN_002.nd2": 976
+      },
+      "movie_filename_dates": {
+        "B6_HFD_F1DirP_F2DiRN_002.nd2": []
+      },
+      "movie_filename_strains": {
+        "B6_HFD_F1DirP_F2DiRN_002.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-05-18",
+      "workbook_filename_dates": [
+        "2021-05-18"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp2_5.21.21_129M_dirP3DirN2.xlsx": {
+      "index_date": "2021-05-21",
+      "matched_axes_movie_frames": {
+        "129_HFD_M3DirP_M2DiRN_002.nd2": 995
+      },
+      "movie_filename_dates": {
+        "129_HFD_M3DirP_M2DiRN_002.nd2": []
+      },
+      "movie_filename_strains": {
+        "129_HFD_M3DirP_M2DiRN_002.nd2": [
+          "129"
+        ]
+      },
+      "workbook_created_date": "2021-05-21",
+      "workbook_filename_dates": [
+        "2021-05-21"
+      ],
+      "workbook_filename_strains": [
+        "129"
+      ]
+    },
+    "Exp2_7.7.21_PWKM6DirN_PWKM7DiRP.xlsx": {
+      "index_date": "2021-07-07",
+      "matched_axes_movie_frames": {
+        "Exp2_PWKM7_PWKM6_7.7.21_004.nd2": 1142
+      },
+      "movie_filename_dates": {
+        "Exp2_PWKM7_PWKM6_7.7.21_004.nd2": [
+          "2021-07-07"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_PWKM7_PWKM6_7.7.21_004.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-07-07",
+      "workbook_filename_dates": [
+        "2021-07-07"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp2_AJF_HFD_4.23.21_DiRPAJF3_DIRNAJF4.xlsx": {
+      "index_date": "2021-04-23",
+      "matched_axes_movie_frames": {},
+      "movie_filename_dates": {},
+      "movie_filename_strains": {},
+      "workbook_created_date": "2021-04-23",
+      "workbook_filename_dates": [
+        "2021-04-23"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp2_B6F4_B6F5_7.27.21.xlsx": {
+      "index_date": "2021-07-27",
+      "matched_axes_movie_frames": {
+        "Exp1_B6F4_B6F5_7.27.21_004.nd2": 1023
+      },
+      "movie_filename_dates": {
+        "Exp1_B6F4_B6F5_7.27.21_004.nd2": [
+          "2021-07-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_B6F4_B6F5_7.27.21_004.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-27",
+      "workbook_filename_dates": [
+        "2021-07-27"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp2_CASTF3DiRN_CASTF2_11.4.21.xlsx": {
+      "index_date": "2021-11-04",
+      "matched_axes_movie_frames": {
+        "Exp1_CASTF2_CASTF1_11.4.21_004.nd2": 748
+      },
+      "movie_filename_dates": {
+        "Exp1_CASTF2_CASTF1_11.4.21_004.nd2": [
+          "2021-11-04"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_CASTF2_CASTF1_11.4.21_004.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-04",
+      "workbook_filename_dates": [
+        "2021-11-04"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp2_CASTM2_CASTM3_11.5.21.xlsx": {
+      "index_date": "2021-11-05",
+      "matched_axes_movie_frames": {
+        "Exp2_CASTM2_CASTM3_11.5.21_004.nd2": 821
+      },
+      "movie_filename_dates": {
+        "Exp2_CASTM2_CASTM3_11.5.21_004.nd2": [
+          "2021-11-05"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_CASTM2_CASTM3_11.5.21_004.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-05",
+      "workbook_filename_dates": [
+        "2021-11-05"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp2_DiRNWSBF3_DiRPWSBF4_7.20.21.xlsx": {
+      "index_date": "2021-07-20",
+      "matched_axes_movie_frames": {
+        "Exp2_WSBf4_WSBf3_7.20.21_002.nd2": 1150
+      },
+      "movie_filename_dates": {
+        "Exp2_WSBf4_WSBf3_7.20.21_002.nd2": [
+          "2021-07-20"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_WSBf4_WSBf3_7.20.21_002.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-20",
+      "workbook_filename_dates": [
+        "2021-07-20"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_DiRPB6M2_DiRNB6M3_7.29.21.xlsx": {
+      "index_date": "2021-07-29",
+      "matched_axes_movie_frames": {
+        "Exp2_B6M2_B6M3_7.29.21_004.nd2": 1053
+      },
+      "movie_filename_dates": {
+        "Exp2_B6M2_B6M3_7.29.21_004.nd2": [
+          "2021-07-29"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_B6M2_B6M3_7.29.21_004.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-29",
+      "workbook_filename_dates": [
+        "2021-07-29"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp2_DiRPNODM6_DiRNNODM5_6.15.21.xlsx": {
+      "index_date": "2021-06-15",
+      "matched_axes_movie_frames": {
+        "NODM6_NODM5_6.15.21_004.nd2": 1119
+      },
+      "movie_filename_dates": {
+        "NODM6_NODM5_6.15.21_004.nd2": [
+          "2021-06-15"
+        ]
+      },
+      "movie_filename_strains": {
+        "NODM6_NODM5_6.15.21_004.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2021-06-15",
+      "workbook_filename_dates": [
+        "2021-06-15"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp2_DiRP_AJM_DiRN_AJF_4.30.21.xlsx": {
+      "index_date": "2021-04-30",
+      "matched_axes_movie_frames": {
+        "AJ_HFD_MDirP_FDiRN_002.nd2": 672
+      },
+      "movie_filename_dates": {
+        "AJ_HFD_MDirP_FDiRN_002.nd2": []
+      },
+      "movie_filename_strains": {
+        "AJ_HFD_MDirP_FDiRN_002.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-30",
+      "workbook_filename_dates": [
+        "2021-04-30"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp2_NODF2_NODF1_1.11.22.xlsx": {
+      "index_date": "2022-01-11",
+      "matched_axes_movie_frames": {
+        "Exp2_NODF2_NODF1_1.11.22_004.nd2": 786
+      },
+      "movie_filename_dates": {
+        "Exp2_NODF2_NODF1_1.11.22_004.nd2": [
+          "2022-01-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_NODF2_NODF1_1.11.22_004.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2022-01-11",
+      "workbook_filename_dates": [
+        "2022-01-11"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp2_NODF4_NODF3_1.12.22.xlsx": {
+      "index_date": "2022-01-12",
+      "matched_axes_movie_frames": {
+        "Exp2_NODF3_NODF4_1.12.22_008.nd2": 764
+      },
+      "movie_filename_dates": {
+        "Exp2_NODF3_NODF4_1.12.22_008.nd2": [
+          "2022-01-12"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_NODF3_NODF4_1.12.22_008.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2022-01-12",
+      "workbook_filename_dates": [
+        "2022-01-12"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp2_NODM_DiRP4_DirN3_6.11.21.xlsx": {
+      "index_date": "2021-06-11",
+      "matched_axes_movie_frames": {
+        "NODM4_NODM3_6.11.21_004.nd2": 1036
+      },
+      "movie_filename_dates": {
+        "NODM4_NODM3_6.11.21_004.nd2": [
+          "2021-06-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "NODM4_NODM3_6.11.21_004.nd2": [
+          "NOD"
+        ]
+      },
+      "workbook_created_date": "2021-06-11",
+      "workbook_filename_dates": [
+        "2021-06-11"
+      ],
+      "workbook_filename_strains": [
+        "NOD"
+      ]
+    },
+    "Exp2_NZOF2_NZOF3_11.10.21.xlsx": {
+      "index_date": "2021-11-10",
+      "matched_axes_movie_frames": {},
+      "movie_filename_dates": {},
+      "movie_filename_strains": {},
+      "workbook_created_date": "2021-11-10",
+      "workbook_filename_dates": [
+        "2021-11-10"
+      ],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp2_NZOF5and6_11.11.21_002.xlsx": {
+      "index_date": "2021-11-11",
+      "matched_axes_movie_frames": {
+        "Exp2_NZOF6_NZOF5_11.11.21_004.nd2": 813
+      },
+      "movie_filename_dates": {
+        "Exp2_NZOF6_NZOF5_11.11.21_004.nd2": [
+          "2021-11-11"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_NZOF6_NZOF5_11.11.21_004.nd2": [
+          "NZO"
+        ]
+      },
+      "workbook_created_date": "2021-11-11",
+      "workbook_filename_dates": [
+        "2021-11-11"
+      ],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp2_NZO_M3andM4_M1andM2.xlsx": {
+      "index_date": "2021-09-30",
+      "matched_axes_movie_frames": {
+        "Exp2_NZO_M1and2_M3and4_005.nd2": 695
+      },
+      "movie_filename_dates": {
+        "Exp2_NZO_M1and2_M3and4_005.nd2": []
+      },
+      "movie_filename_strains": {
+        "Exp2_NZO_M1and2_M3and4_005.nd2": [
+          "NZO"
+        ]
+      },
+      "workbook_created_date": "2021-09-30",
+      "workbook_filename_dates": [],
+      "workbook_filename_strains": [
+        "NZO"
+      ]
+    },
+    "Exp2_PWKF_HFD_5.26.21_DiRPF2DiRNF1.xlsx": {
+      "index_date": "2021-05-26",
+      "matched_axes_movie_frames": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_004.nd2": 1045
+      },
+      "movie_filename_dates": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_004.nd2": [
+          "2021-05-25"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_F_HFD_5.25.21_DiRPF1DiRNF2_004.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-26",
+      "workbook_filename_dates": [
+        "2021-05-26"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp2_PWK_DIRPF5_DiRNM5_6.9.21.xlsx": {
+      "index_date": "2021-06-09",
+      "matched_axes_movie_frames": {
+        "PWKF5_PWKM5_6.9.21_002.nd2": 1128
+      },
+      "movie_filename_dates": {
+        "PWKF5_PWKM5_6.9.21_002.nd2": [
+          "2021-06-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKF5_PWKM5_6.9.21_002.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-09",
+      "workbook_filename_dates": [
+        "2021-06-09"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp2_PWK_DiRF4_DiRNF3_5.27.21.xlsx": {
+      "index_date": "2021-05-27",
+      "matched_axes_movie_frames": {
+        "PWK_F_HFD_5.27.21_DiRPF4DiRNF3_005.nd2": 1037
+      },
+      "movie_filename_dates": {
+        "PWK_F_HFD_5.27.21_DiRPF4DiRNF3_005.nd2": [
+          "2021-05-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_F_HFD_5.27.21_DiRPF4DiRNF3_005.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-27",
+      "workbook_filename_dates": [
+        "2021-05-27"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp2_PWK_M_HFD_5.25.21.xlsx": {
+      "index_date": "2021-05-25",
+      "matched_axes_movie_frames": {
+        "PWK_M_HFD_5.25.21_DiRPM3DiRNM1_002.nd2": 1086
+      },
+      "movie_filename_dates": {
+        "PWK_M_HFD_5.25.21_DiRPM3DiRNM1_002.nd2": [
+          "2021-05-25"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWK_M_HFD_5.25.21_DiRPM3DiRNM1_002.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-05-25",
+      "workbook_filename_dates": [
+        "2021-05-25"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    },
+    "Exp2_WSBF1andF2_DiR_unclear_7.16.21.xlsx": {
+      "index_date": "2021-07-16",
+      "matched_axes_movie_frames": {
+        "Exp2_WSBf1_WSBf2_7.16.21_004.nd2": 1100
+      },
+      "movie_filename_dates": {
+        "Exp2_WSBf1_WSBf2_7.16.21_004.nd2": [
+          "2021-07-16"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_WSBf1_WSBf2_7.16.21_004.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-16",
+      "workbook_filename_dates": [
+        "2021-07-16"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_WSBF6_WSBM4_10.6.21.xlsx": {
+      "index_date": "2021-10-06",
+      "matched_axes_movie_frames": {
+        "Exp_WSBM4_WSBF6_10.6.21_004.nd2": 765
+      },
+      "movie_filename_dates": {
+        "Exp_WSBM4_WSBF6_10.6.21_004.nd2": [
+          "2021-10-06"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp_WSBM4_WSBF6_10.6.21_004.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-10-06",
+      "workbook_filename_dates": [
+        "2021-10-06"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_WSBF7DirN_WSBF8_10.27.21_003.xlsx": {
+      "index_date": "2021-10-27",
+      "matched_axes_movie_frames": {
+        "Exp2_WSBF8_WSBF7_10.27.21_004.nd2": 761
+      },
+      "movie_filename_dates": {
+        "Exp2_WSBF8_WSBF7_10.27.21_004.nd2": [
+          "2021-10-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_WSBF8_WSBF7_10.27.21_004.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-10-27",
+      "workbook_filename_dates": [
+        "2021-10-27"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_WSBM1DiRN_WSBM2DiRP_7.9.21.xlsx": {
+      "index_date": "2021-07-09",
+      "matched_axes_movie_frames": {
+        "Exp2_WSBM1_WSBM2_7.9.21_008.nd2": 1125
+      },
+      "movie_filename_dates": {
+        "Exp2_WSBM1_WSBM2_7.9.21_008.nd2": [
+          "2021-07-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp2_WSBM1_WSBM2_7.9.21_008.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2021-07-09",
+      "workbook_filename_dates": [
+        "2021-07-09"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp2_WSBM5WSBM6_1.6.22.xlsx": {
+      "index_date": "2022-01-06",
+      "matched_axes_movie_frames": {
+        "Exp1_WSBM5WSBM6_1.6.22_004.nd2": 763
+      },
+      "movie_filename_dates": {
+        "Exp1_WSBM5WSBM6_1.6.22_004.nd2": [
+          "2022-01-06"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp1_WSBM5WSBM6_1.6.22_004.nd2": [
+          "WSB"
+        ]
+      },
+      "workbook_created_date": "2022-01-06",
+      "workbook_filename_dates": [
+        "2022-01-06"
+      ],
+      "workbook_filename_strains": [
+        "WSB"
+      ]
+    },
+    "Exp3_129F6DiRP_PWKM4DiRN_6.8.21.xlsx": {
+      "index_date": "2021-06-08",
+      "matched_axes_movie_frames": {
+        "129F6_PWKM4_6.8.21_003.nd2": 1122
+      },
+      "movie_filename_dates": {
+        "129F6_PWKM4_6.8.21_003.nd2": [
+          "2021-06-08"
+        ]
+      },
+      "movie_filename_strains": {
+        "129F6_PWKM4_6.8.21_003.nd2": [
+          "129",
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-09",
+      "workbook_filename_dates": [
+        "2021-06-08"
+      ],
+      "workbook_filename_strains": [
+        "129",
+        "PWK"
+      ]
+    },
+    "Exp3_5.18.21_DiRP_B6F3_DiRN_B6F1_HFD.xlsx": {
+      "index_date": "2021-05-18",
+      "matched_axes_movie_frames": {
+        "B6_HFD_F3DirP_F1DiRN_003.nd2": 1010
+      },
+      "movie_filename_dates": {
+        "B6_HFD_F3DirP_F1DiRN_003.nd2": []
+      },
+      "movie_filename_strains": {
+        "B6_HFD_F3DirP_F1DiRN_003.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-05-18",
+      "workbook_filename_dates": [
+        "2021-05-18"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp3_B6F6_B6F7_7.27.21.xlsx": {
+      "index_date": "2021-07-27",
+      "matched_axes_movie_frames": {
+        "Exp3_B6F6_B6F7_7.27.21_006.nd2": 1043
+      },
+      "movie_filename_dates": {
+        "Exp3_B6F6_B6F7_7.27.21_006.nd2": [
+          "2021-07-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp3_B6F6_B6F7_7.27.21_006.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-27",
+      "workbook_filename_dates": [
+        "2021-07-27"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp3_CASTF1DiRN_CASTF3_11.4.21.xlsx": {
+      "index_date": "2022-02-18",
+      "matched_axes_movie_frames": {
+        "Exp3_CASTF3_CASTF1_11.4.21_006.nd2": 505
+      },
+      "movie_filename_dates": {
+        "Exp3_CASTF3_CASTF1_11.4.21_006.nd2": [
+          "2021-11-04"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp3_CASTF3_CASTF1_11.4.21_006.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-04",
+      "workbook_filename_dates": [
+        "2021-11-04"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp3_CASTM3_CASTM3_11.5.21.xlsx": {
+      "index_date": "2021-11-05",
+      "matched_axes_movie_frames": {
+        "Exp3_CASTM3_CASTM1_11.5.21_006.nd2": 1047
+      },
+      "movie_filename_dates": {
+        "Exp3_CASTM3_CASTM1_11.5.21_006.nd2": [
+          "2021-11-05"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp3_CASTM3_CASTM1_11.5.21_006.nd2": [
+          "CAST"
+        ]
+      },
+      "workbook_created_date": "2021-11-05",
+      "workbook_filename_dates": [
+        "2021-11-05"
+      ],
+      "workbook_filename_strains": [
+        "CAST"
+      ]
+    },
+    "Exp3_DiRPB6M3_DiRNB6M1_7.29.21.xlsx": {
+      "index_date": "2021-07-29",
+      "matched_axes_movie_frames": {
+        "Exp3_B6M1_B6M3_7.29.21_006.nd2": 1039
+      },
+      "movie_filename_dates": {
+        "Exp3_B6M1_B6M3_7.29.21_006.nd2": [
+          "2021-07-29"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp3_B6M1_B6M3_7.29.21_006.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-29",
+      "workbook_filename_dates": [
+        "2021-07-29"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp3_DiRP_AJF_DiRN_AJM_4.30.21_runs_1and2.xlsx": {
+      "index_date": "2021-04-30",
+      "matched_axes_movie_frames": {
+        "AJ_HFD_FDirP_MDiRN_003.nd2": 552,
+        "AJ_HFD_FDirP_MDiRN_004.nd2": 149
+      },
+      "movie_filename_dates": {
+        "AJ_HFD_FDirP_MDiRN_003.nd2": [],
+        "AJ_HFD_FDirP_MDiRN_004.nd2": []
+      },
+      "movie_filename_strains": {
+        "AJ_HFD_FDirP_MDiRN_003.nd2": [
+          "AJ"
+        ],
+        "AJ_HFD_FDirP_MDiRN_004.nd2": [
+          "AJ"
+        ]
+      },
+      "workbook_created_date": "2021-04-30",
+      "workbook_filename_dates": [
+        "2021-04-30"
+      ],
+      "workbook_filename_strains": [
+        "AJ"
+      ]
+    },
+    "Exp4_B6F6_B6F7_7.27.21.xlsx": {
+      "index_date": "2021-07-27",
+      "matched_axes_movie_frames": {
+        "Exp3_B6F6_B6F7_7.27.21_008.nd2": 1006
+      },
+      "movie_filename_dates": {
+        "Exp3_B6F6_B6F7_7.27.21_008.nd2": [
+          "2021-07-27"
+        ]
+      },
+      "movie_filename_strains": {
+        "Exp3_B6F6_B6F7_7.27.21_008.nd2": [
+          "B6"
+        ]
+      },
+      "workbook_created_date": "2021-07-28",
+      "workbook_filename_dates": [
+        "2021-07-27"
+      ],
+      "workbook_filename_strains": [
+        "B6"
+      ]
+    },
+    "Exp4_PWK_DIRPF7_DiRNF5_6.9.21.xlsx": {
+      "index_date": "2021-06-09",
+      "matched_axes_movie_frames": {
+        "PWKF7_PWKF5_6.9.21_004.nd2": 1113
+      },
+      "movie_filename_dates": {
+        "PWKF7_PWKF5_6.9.21_004.nd2": [
+          "2021-06-09"
+        ]
+      },
+      "movie_filename_strains": {
+        "PWKF7_PWKF5_6.9.21_004.nd2": [
+          "PWK"
+        ]
+      },
+      "workbook_created_date": "2021-06-10",
+      "workbook_filename_dates": [
+        "2021-06-09"
+      ],
+      "workbook_filename_strains": [
+        "PWK"
+      ]
+    }
+  },
+  "date_groups_with_multiple_strains_in_name_screen": [],
+  "index_and_native_date_conflicts": {
+    "AJ_M_Exp1b_4.16.21.xlsx": {
+      "index_date": "2021-04-19",
+      "movie_date": "2021-04-16",
+      "workbook_created_date_agrees": true,
+      "workbook_name_supports_movie_date": true
+    },
+    "AJ_M_Exp2_4.16.21.xlsx": {
+      "index_date": "2022-11-13",
+      "movie_date": "2021-04-16",
+      "workbook_created_date_agrees": true,
+      "workbook_name_supports_movie_date": true
+    },
+    "Exp1_4.13.21_HFD_F_AJ.xlsx": {
+      "index_date": "2022-11-13",
+      "movie_date": "2021-04-13",
+      "workbook_created_date_agrees": true,
+      "workbook_name_supports_movie_date": true
+    },
+    "Exp1_NZOF1and2_11.10.21_002.xlsx": {
+      "index_date": "2021-11-10",
+      "movie_date": "2021-11-05",
+      "workbook_created_date_agrees": false,
+      "workbook_name_supports_movie_date": false
+    },
+    "Exp1_PWKF_HFD_5.26.21_DiRPF1DiRNF2.xlsx": {
+      "index_date": "2021-05-26",
+      "movie_date": "2021-05-25",
+      "workbook_created_date_agrees": false,
+      "workbook_name_supports_movie_date": false
+    },
+    "Exp2_PWKF_HFD_5.26.21_DiRPF2DiRNF1.xlsx": {
+      "index_date": "2021-05-26",
+      "movie_date": "2021-05-25",
+      "workbook_created_date_agrees": false,
+      "workbook_name_supports_movie_date": false
+    },
+    "Exp3_CASTF1DiRN_CASTF3_11.4.21.xlsx": {
+      "index_date": "2022-02-18",
+      "movie_date": "2021-11-04",
+      "workbook_created_date_agrees": true,
+      "workbook_name_supports_movie_date": true
+    }
+  },
+  "native_movie_dates": 25,
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547476/",
+  "raw_archive_sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+  "raw_axis_audit_sha256": "192c6c49585bd90fb29229372bcff6893c67fb08e69729bfe13ae11857d59e77",
+  "raw_release": "https://doi.org/10.5061/dryad.j0zpc86jc",
+  "scope": "Movie dates use the names recorded on matched raw channel axes. Creation timestamps are workbook metadata. The strain screen checks matching strings and dates only. It does not identify individual animals or the stimulus clock.",
+  "source": "S13",
+  "spectral_dates": {
+    "2021-07-29": {
+      "animal_strings": 85,
+      "condition_rows": {
+        "8": 170,
+        "8AA": 169,
+        "8AA_GIP": 170
+      },
+      "raw_workbooks_with_confirming_movie_date": 3,
+      "rows": 509,
+      "strains": [
+        "129",
+        "AJ",
+        "B6",
+        "CAST",
+        "NOD",
+        "NZO",
+        "PWK",
+        "WSB"
+      ],
+      "strains_in_workbook_and_movie_names_on_date": [
+        "B6"
+      ]
+    }
+  },
+  "spectral_sheet": "untransformed_top2_zscores",
+  "status": "source_audit_pending",
+  "strain_name_screen": {
+    "129": [
+      {
+        "native_movie_date": "2021-06-17",
+        "workbook": "Exp1_129M4f_DiRP_129M5_DirN_6.17.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-17",
+        "workbook": "Exp2_129M5_DiRP_129M6_DirN_6.17.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-08",
+        "workbook": "Exp2_129F4DiRP_129F6DiRN_6.8.21.xlsx"
+      }
+    ],
+    "AJ": [
+      {
+        "native_movie_date": "2021-04-16",
+        "workbook": "AJ_M_Exp1_4.16.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-04-27",
+        "workbook": "Exp1_4.27.21_AJM_DiRPAJ4DiRNAJ5.xlsx"
+      },
+      {
+        "native_movie_date": "2021-04-27",
+        "workbook": "Exp2_4.27.21_AJM_DiRPAJ5DiRNAJ4.xlsx"
+      },
+      {
+        "native_movie_date": "2021-04-23",
+        "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+      },
+      {
+        "native_movie_date": "2021-04-13",
+        "workbook": "Exp2_4.13.21_HFD_F_AJ.xlsx"
+      }
+    ],
+    "B6": [
+      {
+        "native_movie_date": "2021-07-27",
+        "workbook": "Exp1_B6F5_B6F4_7.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-27",
+        "workbook": "Exp2_B6F4_B6F5_7.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-27",
+        "workbook": "Exp3_B6F6_B6F7_7.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-27",
+        "workbook": "Exp4_B6F6_B6F7_7.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-29",
+        "workbook": "Exp1_DiRPB6M1_DiRNB6M2_7.29.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-29",
+        "workbook": "Exp2_DiRPB6M2_DiRNB6M3_7.29.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-29",
+        "workbook": "Exp3_DiRPB6M3_DiRNB6M1_7.29.21.xlsx"
+      }
+    ],
+    "CAST": [
+      {
+        "native_movie_date": "2021-11-04",
+        "workbook": "Exp1_CASTF2DiRN_CASTF1_11.4.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-11-04",
+        "workbook": "Exp2_CASTF3DiRN_CASTF2_11.4.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-11-05",
+        "workbook": "Exp1_CASTM1_CASTM2_11.5.21_001.nd2.xlsx"
+      },
+      {
+        "native_movie_date": "2021-11-05",
+        "workbook": "Exp2_CASTM2_CASTM3_11.5.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-11-05",
+        "workbook": "Exp3_CASTM3_CASTM3_11.5.21.xlsx"
+      }
+    ],
+    "NOD": [
+      {
+        "native_movie_date": "2021-06-15",
+        "workbook": "Exp1_DiRPNODM5_DiRNNODM6_6.15.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-15",
+        "workbook": "Exp2_DiRPNODM6_DiRNNODM5_6.15.21.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-11",
+        "workbook": "Exp1_NODF1_NODF2_1.11.22.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-11",
+        "workbook": "Exp2_NODF2_NODF1_1.11.22.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-12",
+        "workbook": "Exp1_NODF3_NODF4_1.12.22.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-12",
+        "workbook": "Exp2_NODF4_NODF3_1.12.22.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-11",
+        "workbook": "Exp1_NODM_DiRP3_DirN4_6.11.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-11",
+        "workbook": "Exp2_NODM_DiRP4_DirN3_6.11.21.xlsx"
+      }
+    ],
+    "NZO": [
+      {
+        "native_movie_date": "2021-11-11",
+        "workbook": "Exp1_NZOF4and6_11.11.21_002.xlsx"
+      },
+      {
+        "native_movie_date": "2021-11-11",
+        "workbook": "Exp2_NZOF5and6_11.11.21_002.xlsx"
+      }
+    ],
+    "PWK": [
+      {
+        "native_movie_date": "2021-06-09",
+        "workbook": "Ex3_PWK_DIRPM5_DiRNF6_6.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-09",
+        "workbook": "Exp1_PWK_DIRPF6_DiRNF7_6.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-09",
+        "workbook": "Exp2_PWK_DIRPF5_DiRNM5_6.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-06-09",
+        "workbook": "Exp4_PWK_DIRPF7_DiRNF5_6.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-07",
+        "workbook": "Exp1_7.7.21_PWKM6DirP_PWKM7DiRN.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-07",
+        "workbook": "Exp2_7.7.21_PWKM6DirN_PWKM7DiRP.xlsx"
+      },
+      {
+        "native_movie_date": "2021-05-27",
+        "workbook": "Exp1_PWK_DiRF3_DiRNF4_5.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-05-27",
+        "workbook": "Exp2_PWK_DiRF4_DiRNF3_5.27.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-05-25",
+        "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-05-25",
+        "workbook": "Exp2_PWK_M_HFD_5.25.21.xlsx"
+      }
+    ],
+    "WSB": [
+      {
+        "native_movie_date": "2021-07-16",
+        "workbook": "Exp1_DiRPWSBF1_DirNWSBF2_7.16.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-16",
+        "workbook": "Exp2_WSBF1andF2_DiR_unclear_7.16.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-20",
+        "workbook": "Exp1_DiRPWSBF3_DiRNWSBF4_7.20.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-20",
+        "workbook": "Exp2_DiRNWSBF3_DiRPWSBF4_7.20.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-10-27",
+        "workbook": "Exp1_WSBF7DirP_WSBF8_10.27.21_001.xlsx"
+      },
+      {
+        "native_movie_date": "2021-10-27",
+        "workbook": "Exp2_WSBF7DirN_WSBF8_10.27.21_003.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-09",
+        "workbook": "Exp1_WSBM1DiRP_WSBM2DiRN_7.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-07-09",
+        "workbook": "Exp2_WSBM1DiRN_WSBM2DiRP_7.9.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-10-06",
+        "workbook": "Exp1_WSBM4_WSBF6_10.6.21.xlsx"
+      },
+      {
+        "native_movie_date": "2021-10-06",
+        "workbook": "Exp2_WSBF6_WSBM4_10.6.21.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-06",
+        "workbook": "Exp1_WSBM5WSBM6_1.6.22.xlsx"
+      },
+      {
+        "native_movie_date": "2022-01-06",
+        "workbook": "Exp2_WSBM5WSBM6_1.6.22.xlsx"
+      }
+    ]
+  },
+  "supplemental_archive_sha256": "52fe67802defd1a00f4644b0d292fa2606bc9e63eeb751e9c000fb5fddf670f8",
+  "supplemental_release": "https://doi.org/10.5281/zenodo.7776230",
+  "workbooks": 75,
+  "workbooks_with_one_native_movie_date": 61
+}

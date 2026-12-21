@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biowm-bench"
+version = "0.5.0"
+description = "Score biological world models against frozen experimental tasks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+prepare = ["pandas>=1.5", "torch>=2.0", "h5py>=3.7"]
+
+[project.urls]
+Repository = "https://github.com/limengran98/BioWM-Bench"
+
+[project.scripts]
+biowm = "biowm.__main__:main"
+
+[tool.setuptools]
+packages = ["biowm", "biowm.configs"]
+
+[tool.setuptools.package-dir]
+"biowm.configs" = "configs"
+
+[tool.setuptools.package-data]
+biowm = ["release_s04_v1.json", "release_s07_v1.json", "reference_results_v1.json", "measurement_results_v2.json", "timing_results.json", "external_v1.json", "panels/*.npz", "panels/NOTICE.md"]
+"biowm.configs" = ["*.json"]

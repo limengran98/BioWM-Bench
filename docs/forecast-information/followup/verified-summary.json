@@ -1,0 +1,30 @@
+{
+  "A1": {
+    "S02": {
+      "history": 0.12416287833184503,
+      "history_and_schedule": 0.09236312670497751,
+      "history_gain_when_schedule_hidden": 0.005032815388108838,
+      "history_gain_when_schedule_known": 0.013049640314104797,
+      "last_frame": 0.12919569371995387,
+      "last_frame_and_schedule": 0.10541276701908231,
+      "peak_mae_history_and_schedule_minutes": 2.568669519977487,
+      "peak_mae_last_frame_and_schedule_minutes": 3.022436498629779,
+      "persistence": 0.1252024068116682,
+      "schedule_gain_with_history": 0.0317997516268675,
+      "schedule_gain_with_last_frame": 0.023782926700871544
+    }
+  },
+  "A2": {
+    "O01": {
+      "persistence": 0.15656900710494528,
+      "state_first_origin_fit": 3.5279105596380687,
+      "state_multi_origin_fit": 1.2589335244109776
+    },
+    "O02": {
+      "persistence": 1.0190494606509088,
+      "state_first_origin_fit": 2.9514620985414846,
+      "state_multi_origin_fit": 1.8463662585560947
+    }
+  },
+  "status": "h100_replay_verified"
+}

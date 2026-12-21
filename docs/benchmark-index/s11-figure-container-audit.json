@@ -1,0 +1,126 @@
+{
+  "affected_cells": {
+    "B01": "subset_audit_pending",
+    "B02": "subset_audit_pending",
+    "B03": "subset_audit_pending",
+    "B04": "subset_audit_pending",
+    "B05": "subset_audit_pending",
+    "B06": "subset_audit_pending",
+    "B07": "subset_audit_pending",
+    "B08": "subset_audit_pending"
+  },
+  "affected_index_commit": "24c05b53295b9a2d08257722901788c0633f7f15",
+  "checked_utc": "2026-12-05T01:30:20+00:00",
+  "decision": "The verified figure containers do not supply separate time-indexed donor and FRET channels or an acquisition crosswalk.",
+  "lenus_cover_source_item": "https://hdl.handle.net/10197/9781",
+  "lenus_document_cover": "https://www.lenus.ie/bitstreams/3df10288-6dda-4067-8ffd-ce6bf531ad7e/download#page=2",
+  "previous_full_movie_roi_scope": "FRET ratio image analysis segments cells from a temporal average of the whole stack. Values in the recorded prefix use the resulting full-movie footprint. The required inputs are frame-local ROI ratios or original channel frames.",
+  "publication": "https://doi.org/10.15252/msb.20156458",
+  "publisher_attachment_source": "https://link.springer.com/article/10.15252/msb.20156458#Sec25",
+  "publisher_figure1d_endpoint_pdf": {
+    "embedded_files": 0,
+    "image_objects": [
+      {
+        "bits_per_component": 8,
+        "color_space": "Indexed",
+        "height": 1158,
+        "width": 1605
+      },
+      {
+        "bits_per_component": 8,
+        "color_space": "Indexed",
+        "height": 930,
+        "width": 1605
+      }
+    ],
+    "labels": [
+      "phosphoERK, Figure 1D",
+      "ERK2, Figure 1D"
+    ],
+    "member": "SourceData Fig 1/SourceData_Figure_1D/Source Data for Figure 1D.pdf",
+    "pages": 1,
+    "sha256": "8be1dacb21446b20d267219c039ec125aec2387fc47c0489481bafbb75a02711"
+  },
+  "publisher_video_tracks": {
+    "MSB-11-838-s003.zip": {
+      "codec": "mp4v",
+      "encoded_height": 600,
+      "encoded_sample_count": 165,
+      "encoded_width": 800,
+      "movie_sha256": "a6115801da10005923f2302b901beed1a88f861879549a61720fba6b3b3e4721",
+      "track_handlers": [
+        "vide"
+      ]
+    },
+    "MSB-11-838-s004.zip": {
+      "codec": "mp4v",
+      "encoded_height": 600,
+      "encoded_sample_count": 79,
+      "encoded_width": 800,
+      "movie_sha256": "8a85e10063d44f74d40ce10cffd3ae4dfd37089741ad5a0e074842ddcd44bc9a",
+      "track_handlers": [
+        "vide"
+      ]
+    },
+    "MSB-11-838-s005.zip": {
+      "codec": "mp4v",
+      "encoded_height": 600,
+      "encoded_sample_count": 414,
+      "encoded_width": 800,
+      "movie_sha256": "5f603c82fc29ec015c5a580f25615ee0125a02f7e6705ee752f136cfadd9f5c6",
+      "track_handlers": [
+        "vide"
+      ]
+    },
+    "MSB-11-838-s006.zip": {
+      "codec": "mp4v",
+      "encoded_height": 600,
+      "encoded_sample_count": 216,
+      "encoded_width": 800,
+      "movie_sha256": "171e7f1be14c16d7ab7571308e74a5eb7d6b32a5bb726b5b7c490c21cb9251db",
+      "track_handlers": [
+        "vide"
+      ]
+    }
+  },
+  "publisher_workbooks": {
+    "SourceData Fig 1/SourceData_Figure_1E_to_H/SourceData_Figure_1E_to_H.xlsx": {
+      "embedded_data_parts": {
+        "customXml/": 0,
+        "xl/embeddings/": 0,
+        "xl/media/": 0,
+        "xl/queryTables/": 0
+      },
+      "external_targets": [],
+      "sha256": "cc78e31dad880c99d4b0ed1c480f6df6ef845bf01390ce357f76a908d927914e"
+    },
+    "SourceData_Figure_3/Source Data for Figure 3.xlsx": {
+      "embedded_data_parts": {
+        "customXml/": 0,
+        "xl/embeddings/": 0,
+        "xl/media/": 0,
+        "xl/queryTables/": 0
+      },
+      "external_targets": [],
+      "sha256": "30f80ad54c31e00e87900f6d666654c262285608d29b82140387cd4a730eaefe"
+    },
+    "SourceData_Figure_4/Source Data for Figure 4.xlsx": {
+      "embedded_data_parts": {
+        "customXml/": 0,
+        "xl/embeddings/": 0,
+        "xl/media/": 0,
+        "xl/queryTables/": 0
+      },
+      "external_targets": [
+        {
+          "relationship": "externalLinkPath",
+          "target_extension": ".xlsx",
+          "target_scheme": "relative"
+        }
+      ],
+      "sha256": "47364e98680d6f32b51f7026cddeeab9c1695463c3ae309f1f5b47952a881e7d"
+    }
+  },
+  "source": "S11",
+  "status": "original_channel_frames_and_independent_acquisition_mapping_missing"
+}

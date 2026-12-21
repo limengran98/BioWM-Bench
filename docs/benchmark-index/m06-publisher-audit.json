@@ -1,0 +1,92 @@
+{
+  "checked_utc": "2026-11-29T08:20:26+00:00",
+  "license": "CC-BY-4.0",
+  "measurement_scope": "time-resolved per-field summaries in both releases",
+  "publisher_figures": {
+    "elife-88750-fig6-data1-v1.zip": {
+      "members": {
+        "Data.Figure.6c.txt": {
+          "bytes": 48974,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "d23b5ec868cc79023bf43e50696443b93c26b1bcaf4c2696178e649646ebe5eb"
+        },
+        "Data.Figure.6d.txt": {
+          "bytes": 46345,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "2d1d502d68c39f865a8fb5c43432b358dbaeff888608a888f51f20a3b9bc0f3e"
+        },
+        "Summary.Data.Figure.6c.txt": {
+          "bytes": 27641,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "31d370f565b7f6d073609efa0f94616dec227e35deae8b4e035610dda415c1f8"
+        },
+        "Summary.Data.Figure.6d.txt": {
+          "bytes": 31322,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "de9d335dec3bb4a314763e01f533aad2b5ac063329ca702b630d1dd0ffa20784"
+        }
+      },
+      "official_url": "https://cdn.elifesciences.org/articles/88750/elife-88750-fig6-data1-v1.zip",
+      "sha256": "7ade2272e76975555b97d225007b01fe6f8d5ce47dfe7d8674e1b68fdaf4673d"
+    },
+    "elife-88750-fig7-data1-v1.zip": {
+      "members": {
+        "Data.Figure.7b.txt": {
+          "bytes": 736637,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "8ab238e6d0b1b51779e8fc30d064a274ec735fb34d8658c187a8e610fe4e40ed"
+        },
+        "Data.Figure.7c.txt": {
+          "bytes": 575913,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "b8c1e31ac6ad82f8b419ef426f00d92714b66c2b3056ea98b9078b5b49652728"
+        },
+        "Summary.Data.Figure.7b.txt": {
+          "bytes": 71116,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "b9794212784390543de9b11ce7c50c42b6d6d4a6e4feb5bf0732ef67489780fc"
+        },
+        "Summary.Data.Figure.7c.txt": {
+          "bytes": 73681,
+          "matches_zenodo_member_bytes": true,
+          "sha256": "d3ef462531fca944e7535d00ad56480ea13d53b5e29131132c42650729c3d49f"
+        }
+      },
+      "official_url": "https://cdn.elifesciences.org/articles/88750/elife-88750-fig7-data1-v1.zip",
+      "sha256": "064093e91ace289217ccefe6bf6c2df2ac5be77f8d1c39f528fcab9b5613c9ad"
+    }
+  },
+  "record": "https://doi.org/10.5281/zenodo.10471016",
+  "remaining": "original cell-level tracking CSV with parent/child identity and frame visibility for A1 and A4",
+  "source_id": "M06",
+  "time_resolved_tables": {
+    "Data.Figure.6c.txt": {
+      "contains_cell_id_field": false,
+      "experiment_count": 1,
+      "experiment_field_count": 3,
+      "rows": 357
+    },
+    "Data.Figure.6d.txt": {
+      "contains_cell_id_field": false,
+      "experiment_count": 1,
+      "experiment_field_count": 3,
+      "rows": 357
+    },
+    "Data.Figure.7b.txt": {
+      "contains_cell_id_field": false,
+      "experiment_count": 1,
+      "experiment_field_count": 24,
+      "rows": 2856
+    },
+    "Data.Figure.7c.txt": {
+      "contains_cell_id_field": false,
+      "experiment_count": 1,
+      "experiment_field_count": 20,
+      "rows": 2380
+    }
+  },
+  "verified_zenodo_files": {
+    "Supplementary.File.1.R": "md5:32d456356ccc604410194078c24fd2a7",
+    "Supplementary.File.2.zip": "md5:428b992dd780c0b824e43b21d362c2cb"
+  }
+}

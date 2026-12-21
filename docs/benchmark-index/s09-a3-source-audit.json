@@ -1,0 +1,57 @@
+{
+  "archive_receipt_utc": "2026-11-28T08:48:53+00:00",
+  "folds": {
+    "1": {
+      "held_out": "replicate-1",
+      "maximum_heldout_pairs_per_readout": 27508,
+      "minimum_heldout_pairs_per_readout": 26644,
+      "minimum_train_pairs_per_readout": 79245,
+      "readouts": 19,
+      "training": [
+        "replicate-2",
+        "replicate-3"
+      ]
+    },
+    "2": {
+      "held_out": "replicate-2",
+      "maximum_heldout_pairs_per_readout": 40560,
+      "minimum_heldout_pairs_per_readout": 38243,
+      "minimum_train_pairs_per_readout": 67646,
+      "readouts": 19,
+      "training": [
+        "replicate-1",
+        "replicate-3"
+      ]
+    },
+    "3": {
+      "held_out": "replicate-3",
+      "maximum_heldout_pairs_per_readout": 41868,
+      "minimum_heldout_pairs_per_readout": 40680,
+      "minimum_train_pairs_per_readout": 64887,
+      "readouts": 19,
+      "training": [
+        "replicate-1",
+        "replicate-2"
+      ]
+    }
+  },
+  "paired_cells_by_replicate": {
+    "replicate-1": 29516,
+    "replicate-2": 43156,
+    "replicate-3": 44109
+  },
+  "paired_protocol_sha256": "e5dbc437f38f46966a1f6bc2e4fed81049e063f5224c07bfaddcf54e67e99d2e",
+  "prefix_frames": 151,
+  "readouts": 19,
+  "source": "S09",
+  "source_sha256": {
+    "d1.mat": "980e362564eca81c97b06d6e66fde07fdb7cc5ef9be4f3e884fc81b02445e102",
+    "d2.mat": "023074d6c9bcfbb2e4f4491992c4903a4a78469a4e3d7987bb00d84f18a59bac",
+    "d3.mat": "2135f81d0fca71e7212772af4f1a9506a32c39ef7903dc9ef8382fc6c61a0fcd"
+  },
+  "status": "paired_source_and_split_reverified",
+  "task": "A3",
+  "variant": "fret_to_paired_protein",
+  "verified_utc": "2026-11-29T13:13:51+00:00",
+  "wells": 288
+}

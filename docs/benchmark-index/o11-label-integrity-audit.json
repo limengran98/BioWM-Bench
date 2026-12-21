@@ -1,0 +1,90 @@
+{
+  "archives_sha256": {
+    "FrangiehIzar2021_RNA.h5ad": "cc42ef38bcf703a00e0c77c7945dd53159b12d814c438ae8afeaed9bc71f48d1",
+    "FrangiehIzar2021_protein.h5ad": "1f85827b5afad11a30d8ac99399772231110a1c3723bed6ecf7981a12cc3dbcc"
+  },
+  "counts": {
+    "any_reported_target_labeled_control": 18258,
+    "cells": 218331,
+    "more_than_one_reported_target": 57218,
+    "more_than_one_reported_target_labeled_control": 7945,
+    "multi_guide_by_moi": 68337,
+    "multi_guide_by_released_list": 68337,
+    "published_delimiter_replay_matches": 218331,
+    "reported_list_count_differs_from_moi": 43,
+    "single_guide_by_moi": 126966,
+    "single_guide_with_reported_target_labeled_control": 0
+  },
+  "counts_by_condition": {
+    "Co-culture": {
+      "any_reported_target_labeled_control": 4851,
+      "cells": 73114,
+      "more_than_one_reported_target": 15842,
+      "more_than_one_reported_target_labeled_control": 1815,
+      "multi_guide_by_moi": 19101,
+      "multi_guide_by_released_list": 19101,
+      "published_delimiter_replay_matches": 73114,
+      "reported_list_count_differs_from_moi": 1,
+      "single_guide_by_moi": 46427,
+      "single_guide_with_reported_target_labeled_control": 0
+    },
+    "Control": {
+      "any_reported_target_labeled_control": 6344,
+      "cells": 57627,
+      "more_than_one_reported_target": 18735,
+      "more_than_one_reported_target_labeled_control": 3217,
+      "multi_guide_by_moi": 22102,
+      "multi_guide_by_released_list": 22102,
+      "published_delimiter_replay_matches": 57627,
+      "reported_list_count_differs_from_moi": 39,
+      "single_guide_by_moi": 30486,
+      "single_guide_with_reported_target_labeled_control": 0
+    },
+    "IFNγ": {
+      "any_reported_target_labeled_control": 7063,
+      "cells": 87590,
+      "more_than_one_reported_target": 22641,
+      "more_than_one_reported_target_labeled_control": 2913,
+      "multi_guide_by_moi": 27134,
+      "multi_guide_by_released_list": 27134,
+      "published_delimiter_replay_matches": 87590,
+      "reported_list_count_differs_from_moi": 3,
+      "single_guide_by_moi": 50053,
+      "single_guide_with_reported_target_labeled_control": 0
+    }
+  },
+  "distinct_released_perturbation_labels": 249,
+  "modalities_match": [
+    "cell_index",
+    "MOI",
+    "perturbation_2",
+    "guide_id",
+    "perturbation"
+  ],
+  "original_metadata_provenance": {
+    "acquisition_mapping_fields_in_preview": [],
+    "harmonization_issue": "https://github.com/sanderlab/scPerturb/issues/35",
+    "notebooks": {
+      "data_access_and_preprocessing_JS.ipynb": {
+        "sha256": "1c63d27f4a1c7cbd5c8ca73d5de8e33ef9c4e4f835ccfeb861d225a51fb21c60",
+        "url": "https://github.com/sanderlab/scPerturb/blob/b69f72a070a92bcbaf41e7f9897b11598109ab48/dataset_processing/notebooks/data_access_and_preprocessing_JS.ipynb"
+      },
+      "data_processing_JS.ipynb": {
+        "sha256": "09837dd5ce1cc98648a9153ca337598e940262a51b475be92141e5f8ec61ae16",
+        "url": "https://github.com/sanderlab/scPerturb/blob/b69f72a070a92bcbaf41e7f9897b11598109ab48/dataset_processing/notebooks/data_processing_JS.ipynb"
+      }
+    },
+    "original_RNA_metadata_preview_headers": [
+      "NAME",
+      "library_preparation_protocol",
+      "condition",
+      "MOI",
+      "sgRNA",
+      "UMI_count"
+    ],
+    "original_metadata_file": "RNA_metadata.csv"
+  },
+  "revision": "scPerturb v1.3",
+  "scope": "Reported assignments only. This audit produces aggregate counts and no replacement labels.",
+  "source": "O11"
+}
