@@ -1,0 +1,139 @@
+{
+  "allocated_h100s": 4,
+  "allocation_heartbeat_sha256": "b19d0a0a9f70653da3be40bbe2ab96b4e0a749cf4bb9d04e58ec662bed224587",
+  "allocation_heartbeat_utc": "2026-11-30T02:31:18+00:00",
+  "fold_attempts": [
+    {
+      "attempt": 1,
+      "fold": "S01/B07/primary/2",
+      "observed_fit_seconds": 3003,
+      "optimizer_updates": 2938,
+      "planned_updates": 18936,
+      "status": "active",
+      "training_log_sha256": "d3f5a9edd9767c5075e14495270acc0ada8bfc4ae61824022ab63babdc5bae9f"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/primary/2",
+      "observed_fit_seconds": 53489,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "dcb1ed064fbb6c808f2a4efdfab134f74a3fa3f24b5b7dcbf3bb5e53262fa0ac"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/primary/3",
+      "observed_fit_seconds": 53587,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "371401f9795dc97522de825701d88b90fc87430a831124d2381ce44c64981133"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/primary/4",
+      "observed_fit_seconds": 54298,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "a55cdabfb38abd9dbceb2b6eaba38238d86df622db4c154301879edf050343f5"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/primary/5",
+      "observed_fit_seconds": 57642,
+      "optimizer_updates": 15924,
+      "planned_updates": 15924,
+      "status": "finished",
+      "training_log_sha256": "1a9530ee1001cad81670900a01d62beb8e0026cbb86bf796b601da3bc3c8562b"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/replay/2",
+      "observed_fit_seconds": 53713,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "dd23908bae9d12983854ab16fe5f0dc315ce155301a35407d4ef7bc3ec38019f"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/replay/3",
+      "observed_fit_seconds": 52049,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "6f3184689f09aeaf2ef81b123dac7c257164149eb1e8ebc0f177505317f34b52"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/replay/4",
+      "observed_fit_seconds": 53359,
+      "optimizer_updates": 15360,
+      "planned_updates": 15360,
+      "status": "finished",
+      "training_log_sha256": "9e6facc784ccdd7e7178b8bf04e4a5fa87d5151b29f942892d241df822477497"
+    },
+    {
+      "attempt": 1,
+      "fold": "S02/B07/replay/5",
+      "observed_fit_seconds": 56244,
+      "optimizer_updates": 15924,
+      "planned_updates": 15924,
+      "status": "finished",
+      "training_log_sha256": "97b2bcc92f57b0c77452f6314225f29f219622526a22888eb4e2ec23973b86e6"
+    },
+    {
+      "attempt": 1,
+      "fold": "S05/B07/replay/1",
+      "observed_fit_seconds": 12010,
+      "optimizer_updates": 10506,
+      "planned_updates": 23496,
+      "status": "active",
+      "training_log_sha256": "07f4d2a97e21f12a99053b17040d67ad5826bcf0e4a50bbae95db4f0e5eb009f"
+    },
+    {
+      "attempt": 1,
+      "fold": "S08/B07/primary/1",
+      "observed_fit_seconds": 225318,
+      "optimizer_updates": 129489,
+      "planned_updates": 188820,
+      "status": "active",
+      "training_log_sha256": "7f9e160291d1c45b3419c2cfa7b2a2e2e51182069a3bf72a33c22ca74a94c86b"
+    },
+    {
+      "attempt": 1,
+      "fold": "S08/B07/primary/2",
+      "observed_fit_seconds": 225302,
+      "optimizer_updates": 145689,
+      "planned_updates": 147228,
+      "status": "active",
+      "training_log_sha256": "97287751c08dfbe9201155a244a9e5122630f90b004b9aad1e01b91a76a06ce4"
+    }
+  ],
+  "observed_attempt_counts": {
+    "active": 4,
+    "finished": 8
+  },
+  "observed_h100_card_hours": 250.0038888888889,
+  "observed_h100_card_seconds": {
+    "active": 465633,
+    "finished": 434381
+  },
+  "per_source_h100_card_seconds": {
+    "S01": {
+      "active": 3003
+    },
+    "S02": {
+      "finished": 434381
+    },
+    "S05": {
+      "active": 12010
+    },
+    "S08": {
+      "active": 450620
+    }
+  },
+  "scope": "Sum recorded optimizer-loop wall time across the allocation's dedicated per-fold H100 workers. Active timing uses each last logged update. Scoring, setup, scheduling, and billing use other clocks."
+}

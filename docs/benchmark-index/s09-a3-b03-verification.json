@@ -1,0 +1,22 @@
+{
+  "folds": {
+    "1": {
+      "B03": 1.2975771578964437
+    },
+    "2": {
+      "B03": 1.348823130749619
+    },
+    "3": {
+      "B03": 1.2377166601679739
+    }
+  },
+  "methods": [
+    "B03"
+  ],
+  "primary": "a3-paired-b03-h100-v1",
+  "replay": "a3-paired-b03-h100-v1-replay",
+  "source": "S09",
+  "status": "h100_replay_verified",
+  "task": "A3",
+  "variant": "fret_to_paired_protein"
+}

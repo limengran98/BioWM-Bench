@@ -1,0 +1,1741 @@
+{
+  "methods": {
+    "B01": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "ec11cc3c020294875eb53311c47748e2ea3961206e945abf45e7020d7c84d5b6",
+            "replay": "ec11cc3c020294875eb53311c47748e2ea3961206e945abf45e7020d7c84d5b6"
+          },
+          "2": {
+            "primary": "9f28d36965de22d0ba77ad7c763c3574913a45fa29696f717d8511aef05fafb6",
+            "replay": "9f28d36965de22d0ba77ad7c763c3574913a45fa29696f717d8511aef05fafb6"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B01",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 1.3560589437362538,
+                  "update_gain": 1.290591723971812,
+                  "updated": 0.06546721976444164
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.6112801469901168,
+                  "update_gain": 0.6007992068602392,
+                  "updated": 0.010480940129877568
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.6338475873178824,
+                  "update_gain": 0.625350542068109,
+                  "updated": 0.008497045249773379
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "ba95c206a559b90a745c781190bad959668175d5187cb95dc85d41ef9919a06f",
+            "scores": {
+              "model": {
+                "frozen": 0.867062226014751,
+                "update_gain": 0.8389138243000535,
+                "updated": 0.02814840171469753
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.582834661462094,
+                  "update_gain": 0.5566460913197806,
+                  "updated": 0.026188570142313336
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.7170296325165189,
+                  "update_gain": 0.7076666798361081,
+                  "updated": 0.009362952680410768
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.8009706970778147,
+                  "update_gain": 0.7949681360082821,
+                  "updated": 0.00600256106953251
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "ba95c206a559b90a745c781190bad959668175d5187cb95dc85d41ef9919a06f",
+            "scores": {
+              "model": {
+                "frozen": 0.7002783303521425,
+                "update_gain": 0.6864269690547237,
+                "updated": 0.013851361297418872
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B01",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B02": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "de89bb4fa3393320d26661498970726a93c63d232291498693350ef65977a527",
+            "replay": "de89bb4fa3393320d26661498970726a93c63d232291498693350ef65977a527"
+          },
+          "2": {
+            "primary": "16b52548c9767aee072df606460204f082f3a35065dffa8c2f2780595a0f191a",
+            "replay": "16b52548c9767aee072df606460204f082f3a35065dffa8c2f2780595a0f191a"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B02",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.07711103776310854,
+                  "update_gain": 0.012806197883055218,
+                  "updated": 0.06430483988005332
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.015331387073356248,
+                  "update_gain": 0.0037413871208184374,
+                  "updated": 0.011589999952537811
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.012829755281349189,
+                  "update_gain": 0.00307654802139444,
+                  "updated": 0.009753207259954749
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "be89416cf028e1febd9d070ef644fc6f8e6812fc6ce4b9f96994509621745650",
+            "scores": {
+              "model": {
+                "frozen": 0.03509072670593799,
+                "update_gain": 0.006541377675089364,
+                "updated": 0.028549349030848627
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.03159192518793289,
+                  "update_gain": 0.005762258341184889,
+                  "updated": 0.025829666846748003
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.013363597152198824,
+                  "update_gain": 0.0031853733167196974,
+                  "updated": 0.010178223835479127
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.00849856262608948,
+                  "update_gain": 0.00187152757053133,
+                  "updated": 0.00662703505555815
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "be89416cf028e1febd9d070ef644fc6f8e6812fc6ce4b9f96994509621745650",
+            "scores": {
+              "model": {
+                "frozen": 0.017818028322073732,
+                "update_gain": 0.003606386409478638,
+                "updated": 0.014211641912595094
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B02",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B03": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "131cdf87f205e378692434ba00807e0f17e58c18198af09fc398d3cad3f847c1",
+            "replay": "131cdf87f205e378692434ba00807e0f17e58c18198af09fc398d3cad3f847c1"
+          },
+          "2": {
+            "primary": "6d9ad7cb587f385012157f0064ef89b897ab85e87b7af282a70339b0b889e8a6",
+            "replay": "6d9ad7cb587f385012157f0064ef89b897ab85e87b7af282a70339b0b889e8a6"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B03",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.13942400616995143,
+                  "update_gain": 0.06608910189784967,
+                  "updated": 0.07333490427210176
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.09875762095853302,
+                  "update_gain": 0.08267775131918631,
+                  "updated": 0.016079869639346715
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.08604654272896899,
+                  "update_gain": 0.07214893318012584,
+                  "updated": 0.013897609548843143
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "8c04361344bdbc4c9cc31ee7a1ef725ae9e3c95aaa5c75fe8fc7816a5b29e8a4",
+            "scores": {
+              "model": {
+                "frozen": 0.10807605661915115,
+                "update_gain": 0.0736385954657206,
+                "updated": 0.03443746115343054
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.07810792657885375,
+                  "update_gain": 0.04373828426969963,
+                  "updated": 0.03436964230915412
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.06091695473325863,
+                  "update_gain": 0.03795371637556535,
+                  "updated": 0.02296323835769328
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.05877637601037077,
+                  "update_gain": 0.03603924822026267,
+                  "updated": 0.0227371277901081
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "8c04361344bdbc4c9cc31ee7a1ef725ae9e3c95aaa5c75fe8fc7816a5b29e8a4",
+            "scores": {
+              "model": {
+                "frozen": 0.06593375244082772,
+                "update_gain": 0.03924374962184256,
+                "updated": 0.026690002818985165
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B03",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B04": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "4cb2c9a9d44cc7fede17fb8416124af54fc9d55f921c6274c7841f83658e42f3",
+            "replay": "4cb2c9a9d44cc7fede17fb8416124af54fc9d55f921c6274c7841f83658e42f3"
+          },
+          "2": {
+            "primary": "77c2972f9c9b88521fbcd90fd4fdedbb8230a4d1c201983ca1d0a2b11aeba589",
+            "replay": "77c2972f9c9b88521fbcd90fd4fdedbb8230a4d1c201983ca1d0a2b11aeba589"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B04",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.3437875309034459,
+                  "update_gain": 0.2763897917128044,
+                  "updated": 0.06739773919064147
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.06384495581056247,
+                  "update_gain": 0.052066919565346134,
+                  "updated": 0.011778036245216337
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.060059034152312764,
+                  "update_gain": 0.05031932703917443,
+                  "updated": 0.00973970711313833
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "9294a974aaa6b24fa42e4229f83c8b8ed507ba7de2a5b1470c8eb47c9791fc7d",
+            "scores": {
+              "model": {
+                "frozen": 0.15589717362210703,
+                "update_gain": 0.12625867943910832,
+                "updated": 0.029638494182998715
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.08526951996875218,
+                  "update_gain": 0.05829825683461802,
+                  "updated": 0.026971263134134157
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.07153377478535737,
+                  "update_gain": 0.0601414959939716,
+                  "updated": 0.011392278791385766
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.08431655151868706,
+                  "update_gain": 0.0757094080832966,
+                  "updated": 0.008607143435390454
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "9294a974aaa6b24fa42e4229f83c8b8ed507ba7de2a5b1470c8eb47c9791fc7d",
+            "scores": {
+              "model": {
+                "frozen": 0.0803732820909322,
+                "update_gain": 0.06471638697062873,
+                "updated": 0.01565689512030346
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B04",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B05": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "f90f510a15230c0fc85c9c77b48a40bc13f0b4d3d8e5cc780c8f3e1f155d0b5d",
+            "replay": "f90f510a15230c0fc85c9c77b48a40bc13f0b4d3d8e5cc780c8f3e1f155d0b5d"
+          },
+          "2": {
+            "primary": "bfb70d2accc21080d40fc97d9423469775acc8757741558d94e35b594529c5f5",
+            "replay": "bfb70d2accc21080d40fc97d9423469775acc8757741558d94e35b594529c5f5"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B05",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.16061795401305112,
+                  "update_gain": 0.08665482078431652,
+                  "updated": 0.0739631332287346
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.06840193509407685,
+                  "update_gain": 0.053689593112777684,
+                  "updated": 0.014712341981299172
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.06750064987510347,
+                  "update_gain": 0.05443709666961251,
+                  "updated": 0.013063553205490961
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "4ece841162a3f723c97920a9b95a7268a42b9d03b44b3710db795b08b47c067b",
+            "scores": {
+              "model": {
+                "frozen": 0.09884017966074382,
+                "update_gain": 0.06492717018890223,
+                "updated": 0.03391300947184158
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.05070336617001451,
+                  "update_gain": 0.022763009817604457,
+                  "updated": 0.027940356352410052
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.03414137289679126,
+                  "update_gain": 0.02095078901738751,
+                  "updated": 0.013190583879403753
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.03527988840726085,
+                  "update_gain": 0.023779777262722734,
+                  "updated": 0.011500111144538118
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "4ece841162a3f723c97920a9b95a7268a42b9d03b44b3710db795b08b47c067b",
+            "scores": {
+              "model": {
+                "frozen": 0.04004154249135554,
+                "update_gain": 0.022497858699238232,
+                "updated": 0.017543683792117307
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B05",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B06": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "4e4648c3d3533a035af00a0ad8d1be72b4fcfe2d396f0b0592f4aaa17514be76",
+            "replay": "4e4648c3d3533a035af00a0ad8d1be72b4fcfe2d396f0b0592f4aaa17514be76"
+          },
+          "2": {
+            "primary": "e8fcd02723758e13a76b033bbd11514a92e8b615a987a1f1005b2ecc5a9ca77c",
+            "replay": "e8fcd02723758e13a76b033bbd11514a92e8b615a987a1f1005b2ecc5a9ca77c"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B06",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchdiffeq": "0.2.5"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.9909442912203164,
+                  "update_gain": 0.9197829478175537,
+                  "updated": 0.07116134340276276
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.9160123769827382,
+                  "update_gain": 0.9023613106413053,
+                  "updated": 0.013651066341432871
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.9459270950529336,
+                  "update_gain": 0.9334471647384305,
+                  "updated": 0.012479930314503104
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "f873fe5f782797b42f3c1037069dea626ff32d019d7a448ebec518ab8204e88c",
+            "scores": {
+              "model": {
+                "frozen": 0.9509612544186627,
+                "update_gain": 0.9185304743990965,
+                "updated": 0.032430780019566244
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.620988504478391,
+                  "update_gain": 0.5937910451140089,
+                  "updated": 0.02719745936438215
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.7842972823867652,
+                  "update_gain": 0.7726425300222846,
+                  "updated": 0.01165475236448064
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.8719843765382325,
+                  "update_gain": 0.8630154492211364,
+                  "updated": 0.00896892731709605
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "f873fe5f782797b42f3c1037069dea626ff32d019d7a448ebec518ab8204e88c",
+            "scores": {
+              "model": {
+                "frozen": 0.7590900544677962,
+                "update_gain": 0.74314967478581,
+                "updated": 0.01594037968198628
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B06",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B07": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "45081dc931f290d5f521b14b71c6ea6ba894e97cbad8d7f62364b501a1087b01",
+            "replay": "45081dc931f290d5f521b14b71c6ea6ba894e97cbad8d7f62364b501a1087b01"
+          },
+          "2": {
+            "primary": "9bdec6b21d7fa4218984998663d91e2667de48b06e8c3000b212889dd16800d8",
+            "replay": "9bdec6b21d7fa4218984998663d91e2667de48b06e8c3000b212889dd16800d8"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B07",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "a234b8250e5ef0c5df8f8e29f7539a7cb13849596df6e98444ed4c5f286ff4a3",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchcde": "0.2.5",
+          "torchdiffeq": "0.2.5"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.08900197253657433,
+                  "update_gain": 0.016144643097635816,
+                  "updated": 0.07285732943893851
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.023225735203074385,
+                  "update_gain": 0.001554416350466787,
+                  "updated": 0.021671318852607598
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.02042793753455838,
+                  "update_gain": -0.00031538194936766087,
+                  "updated": 0.02074331948392604
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "4cc0d907e4da87af7fe82f63348b9de1da2af3ec07e223077a71423590cd96d3",
+            "scores": {
+              "model": {
+                "frozen": 0.044218548424735694,
+                "update_gain": 0.005794559166244981,
+                "updated": 0.038423989258490714
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.0389870147743515,
+                  "update_gain": 0.012941548064368008,
+                  "updated": 0.026045466709983492
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.024827381445546335,
+                  "update_gain": 0.01456636132919822,
+                  "updated": 0.010261020116348114
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.02046534768692793,
+                  "update_gain": 0.013345309726580545,
+                  "updated": 0.007120037960347384
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "4cc0d907e4da87af7fe82f63348b9de1da2af3ec07e223077a71423590cd96d3",
+            "scores": {
+              "model": {
+                "frozen": 0.02809324796894192,
+                "update_gain": 0.01361773970671559,
+                "updated": 0.01447550826222633
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B07",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    },
+    "B08": {
+      "run_spec": {
+        "baseline_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "481bde9ea203fcb247b5e0e727d4505116cf3ae53db179891ae24097495b8675",
+            "replay": "481bde9ea203fcb247b5e0e727d4505116cf3ae53db179891ae24097495b8675"
+          },
+          "2": {
+            "primary": "4566dfba31bd3f0306deaa1c184fc065de163819e36ce00f40395de2881be5c4",
+            "replay": "4566dfba31bd3f0306deaa1c184fc065de163819e36ce00f40395de2881be5c4"
+          }
+        },
+        "forecast_frames": 4,
+        "frame_minutes": 1.0,
+        "history_frames": 8,
+        "method": "B08",
+        "revealed_input": "Unmask the origin frame if observed. The same tracks and four future frames are used in both arms.",
+        "rng_policy": "Same explicit NumPy Brownian entropy and Torch seed in both views: base seed + fold + window start + batch offset.",
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "624ca7f1886b396daabde627e891e46d6533aa52bb142d533acafb242859513d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "source": "S08",
+        "splits": {
+          "1": {
+            "2024-07-30-STE1": "test",
+            "2024-08-08-STE1": "train",
+            "2024-10-22-BEAS2B": "test",
+            "2024-11-27-BEAS2B": "train",
+            "2024-12-23-BEAS2B": "test",
+            "2025-02-04-BEAS2B": "train"
+          },
+          "2": {
+            "2024-07-30-STE1": "train",
+            "2024-08-08-STE1": "test",
+            "2024-10-22-BEAS2B": "train",
+            "2024-11-27-BEAS2B": "test",
+            "2024-12-23-BEAS2B": "train",
+            "2025-02-04-BEAS2B": "test"
+          }
+        },
+        "stride_frames": 4,
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal",
+        "window_eligibility": "At least one finite observation in the seven frames before the origin"
+      },
+      "runtime_lock": {
+        "cuda": {
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8",
+          "cudnn": 8902,
+          "device_name": "NVIDIA H100 80GB HBM3",
+          "version": "12.1"
+        },
+        "deterministic_algorithms": true,
+        "device": "cuda",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.1.4",
+          "torch": "2.3.1+cu121",
+          "torchsde": "0.2.6",
+          "trampoline": "0.1.2"
+        },
+        "python": "3.10.20",
+        "torch_threads": 1
+      },
+      "verification": {
+        "folds": {
+          "1": {
+            "fold": 1,
+            "groups": {
+              "2024-07-30-STE1": {
+                "candidate_windows": 7667500,
+                "model": {
+                  "frozen": 0.9047325966101979,
+                  "update_gain": 0.8306024722679182,
+                  "updated": 0.07413012434227975
+                },
+                "observed_update_windows": 3548185,
+                "persistence": {
+                  "frozen": 0.07785876756867312,
+                  "update_gain": 0.013007924883009087,
+                  "updated": 0.06485084268566403
+                },
+                "revealed_windows": 3847545,
+                "scored_cells": 526734,
+                "scored_windows": 3548185
+              },
+              "2024-10-22-BEAS2B": {
+                "candidate_windows": 1365905,
+                "model": {
+                  "frozen": 0.7460599308436764,
+                  "update_gain": 0.7292908943931583,
+                  "updated": 0.01676903645051804
+                },
+                "observed_update_windows": 943250,
+                "persistence": {
+                  "frozen": 0.013482428896307028,
+                  "update_gain": 0.0032466005300987397,
+                  "updated": 0.010235828366208288
+                },
+                "revealed_windows": 969094,
+                "scored_cells": 49657,
+                "scored_windows": 943250
+              },
+              "2024-12-23-BEAS2B": {
+                "candidate_windows": 972732,
+                "model": {
+                  "frozen": 0.7893505578870841,
+                  "update_gain": 0.7741063327517136,
+                  "updated": 0.015244225135370512
+                },
+                "observed_update_windows": 829415,
+                "persistence": {
+                  "frozen": 0.010762359761064804,
+                  "update_gain": 0.0025210944466877994,
+                  "updated": 0.008241265314377005
+                },
+                "revealed_windows": 839276,
+                "scored_cells": 23316,
+                "scored_windows": 829415
+              }
+            },
+            "run_spec_sha256": "8dc76af3cee53da579db046f4e78d595ae394f8c21cf2f745ae5c5436c2a6b29",
+            "scores": {
+              "model": {
+                "frozen": 0.8133810284469861,
+                "update_gain": 0.7779998998042633,
+                "updated": 0.03538112864272277
+              },
+              "persistence": {
+                "frozen": 0.034034518742014984,
+                "update_gain": 0.00625853995326521,
+                "updated": 0.027775978788749774
+              }
+            }
+          },
+          "2": {
+            "fold": 2,
+            "groups": {
+              "2024-08-08-STE1": {
+                "candidate_windows": 10171537,
+                "model": {
+                  "frozen": 0.6335477908819587,
+                  "update_gain": 0.5998806901908785,
+                  "updated": 0.03366710069108018
+                },
+                "observed_update_windows": 4133395,
+                "persistence": {
+                  "frozen": 0.03178389292021917,
+                  "update_gain": 0.005830839612480092,
+                  "updated": 0.02595305330773908
+                },
+                "revealed_windows": 4587213,
+                "scored_cells": 840230,
+                "scored_windows": 4133395
+              },
+              "2024-11-27-BEAS2B": {
+                "candidate_windows": 1947275,
+                "model": {
+                  "frozen": 0.8188180278643742,
+                  "update_gain": 0.7995243427110794,
+                  "updated": 0.01929368515329474
+                },
+                "observed_update_windows": 1569296,
+                "persistence": {
+                  "frozen": 0.012151242380201497,
+                  "update_gain": 0.003007668850874747,
+                  "updated": 0.00914357352932675
+                },
+                "revealed_windows": 1597037,
+                "scored_cells": 62215,
+                "scored_windows": 1569296
+              },
+              "2025-02-04-BEAS2B": {
+                "candidate_windows": 1166578,
+                "model": {
+                  "frozen": 0.8994252382878618,
+                  "update_gain": 0.8819408505145457,
+                  "updated": 0.017484387773316058
+                },
+                "observed_update_windows": 981507,
+                "persistence": {
+                  "frozen": 0.006964855844861494,
+                  "update_gain": 0.0013931317869511368,
+                  "updated": 0.005571724057910357
+                },
+                "revealed_windows": 994128,
+                "scored_cells": 29157,
+                "scored_windows": 981507
+              }
+            },
+            "run_spec_sha256": "8dc76af3cee53da579db046f4e78d595ae394f8c21cf2f745ae5c5436c2a6b29",
+            "scores": {
+              "model": {
+                "frozen": 0.7839303523447315,
+                "update_gain": 0.7604486278055012,
+                "updated": 0.023481724539230326
+              },
+              "persistence": {
+                "frozen": 0.016966663715094053,
+                "update_gain": 0.0034105467501019913,
+                "updated": 0.013556116964992062
+              }
+            }
+          }
+        },
+        "method": "B08",
+        "source": "S08",
+        "status": "h100_candidate_replays_verified",
+        "task": "A4",
+        "variant": "nuclear_fluorescence_preorigin_reveal"
+      }
+    }
+  },
+  "source": "S08",
+  "task": "A4",
+  "variant": "nuclear_fluorescence_preorigin_reveal"
+}

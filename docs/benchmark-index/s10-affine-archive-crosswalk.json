@@ -1,0 +1,114 @@
+{
+  "anchor_frames": 8,
+  "anchor_starts_relative_to_overlap": [
+    0,
+    20,
+    40
+  ],
+  "checked_utc": "2026-12-05T02:15:26.080932+00:00",
+  "companion_experimental_group_count": 28,
+  "companion_to_dated_followup": {
+    "companion_shape": [
+      23268,
+      98
+    ],
+    "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+    "offset_max": 59,
+    "offset_min": -18,
+    "queried_reference_windows": 2140429,
+    "reference_shape": [
+      9180,
+      139
+    ],
+    "unshifted_indexed_companion_windows_by_anchor": {
+      "0": 23232,
+      "20": 23223,
+      "40": 23226
+    },
+    "validated_full_overlap_row_pairs_with_offsets": []
+  },
+  "companion_to_original": {
+    "companion_shape": [
+      23268,
+      98
+    ],
+    "distinct_anchor_candidate_row_pairs_with_offsets": 0,
+    "offset_max": 175,
+    "offset_min": -18,
+    "queried_reference_windows": 6354669,
+    "reference_shape": [
+      11545,
+      255
+    ],
+    "unshifted_indexed_companion_windows_by_anchor": {
+      "0": 23232,
+      "20": 23223,
+      "40": 23226
+    },
+    "validated_full_overlap_row_pairs_with_offsets": []
+  },
+  "controls": {
+    "companion_shape": [
+      3,
+      98
+    ],
+    "distinct_anchor_candidate_row_pairs_with_offsets": 3,
+    "offset_max": 31,
+    "offset_min": -18,
+    "queried_reference_windows": 398,
+    "reference_shape": [
+      3,
+      111
+    ],
+    "unshifted_indexed_companion_windows_by_anchor": {
+      "0": 3,
+      "20": 3,
+      "40": 3
+    },
+    "validated_full_overlap_row_pairs_with_offsets": [
+      [
+        0,
+        0,
+        11
+      ],
+      [
+        1,
+        1,
+        -6
+      ]
+    ]
+  },
+  "controls_expected_matches": [
+    [
+      0,
+      0,
+      11
+    ],
+    [
+      1,
+      1,
+      -6
+    ]
+  ],
+  "decision": "No date crosswalk is established from these comparisons. Original prefilter tracks or an authoritative crosswalk to frames and independent biological acquisitions are still needed.",
+  "input_sha256": {
+    "Exp_data_Ade.mat": "69bf49aafa8b77c6785cfd3d2350cbc3cf4ec895536d910fd66c76540287c75d",
+    "Exp_data_metrics_2024.mat": "11398587cec12bbb6b53f71767596838d1775f0b8bb0a779ea881652509fef03",
+    "nfkb.mat": "403ff5cd78102d0d8b2b837f47c26930d6a48b3e4c71188a63b08fbe694a874d"
+  },
+  "minimum_jointly_finite_overlap_frames": 80,
+  "original_record_count": 27,
+  "publication_sources": {
+    "Exp_data_Ade.mat": "https://doi.org/10.5061/dryad.8cz8w9h3d",
+    "Exp_data_metrics_2024.mat": "https://doi.org/10.17632/hcg272hzyd.1",
+    "nfkb.mat": "https://github.com/Adewunmi91/information_theory/blob/9fe3d81a55b156296576537c3d8698e35580a603/channel_capacity/nfkb.mat"
+  },
+  "reproduction": {
+    "byte_identical_repeat": true,
+    "inputs_match_prior_publisher_audits": true,
+    "script_sha256": "0c612ff824561098689e50b3634817124363ed373257f3a1af7a02b741f434fb"
+  },
+  "scope": "Positive affine intensity changes, no cadence change, integer offsets. An anchor requires finite, varying measurements in both arrays. No match cannot rule out shared acquisition with different resampling, filtering, or nonlinear preprocessing.",
+  "unit_shape_max_abs_anchor_tolerance": 1e-05,
+  "unit_shape_max_abs_overlap_tolerance": 1e-05
+}

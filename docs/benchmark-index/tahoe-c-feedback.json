@@ -1,0 +1,1728 @@
+{
+  "folds": {
+    "plate1": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "3850ecfb4ef72f702bf1886f79afb7d5b3896aeb60a478ccc79e66be9ee086d1",
+      "query_groups": 16,
+      "query_plate": "plate1",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.567095864678672,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.834526825803888,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.220075951905295,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.614056367047937
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.567095864678672,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.567095864678672,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.567095864678672,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.567095864678672
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1952148377987508,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.319898982953942,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.2340545362169721,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.2672668349809018
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1952148377987508,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1952148377987508,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1952148377987508,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1952148377987508
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate10": {
+      "feedback_plates": [
+        "plate2",
+        "plate12"
+      ],
+      "frozen_run_spec_sha256": "30085e055d0b4b9d6d0f3926a16b229467e73493029f8748cbae524177d27456",
+      "query_groups": 16,
+      "query_plate": "plate10",
+      "retention_groups": 16,
+      "retention_plate": "plate8",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.137822525980129,
+                "retention_energy": 9.061363223509831,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.33325235775311,
+                "retention_energy": 8.186609257373924,
+                "revealed_feedback_fit_energy": 7.501039289523399
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.25164029976042,
+                "retention_energy": 8.126877166745206,
+                "revealed_feedback_fit_energy": 7.556279484047249
+              }
+            ],
+            "query_budget_auc": 8.513991885311691
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.137822525980129,
+                "retention_energy": 9.061363223509831,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.137822525980129,
+                "retention_energy": 9.061363223509831,
+                "revealed_feedback_fit_energy": 8.71857055651762
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.137822525980129,
+                "retention_energy": 9.061363223509831,
+                "revealed_feedback_fit_energy": 8.829528162981031
+              }
+            ],
+            "query_budget_auc": 9.137822525980129
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.165290174443061,
+                "retention_energy": 1.1450181417770429,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1250436285301806,
+                "retention_energy": 1.0940710813016539,
+                "revealed_feedback_fit_energy": 0.9649839479744711
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1054114003424953,
+                "retention_energy": 1.066283492051973,
+                "revealed_feedback_fit_energy": 0.9931166383443919
+              }
+            ],
+            "query_budget_auc": 1.1301972079614795
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.165290174443061,
+                "retention_energy": 1.1450181417770429,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.165290174443061,
+                "retention_energy": 1.1450181417770429,
+                "revealed_feedback_fit_energy": 1.1004858784970941
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.165290174443061,
+                "retention_energy": 1.1450181417770429,
+                "revealed_feedback_fit_energy": 1.096231712758954
+              }
+            ],
+            "query_budget_auc": 1.165290174443061
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate11": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "aeedb6a7fcb84e1a0636ddaea59aa44913fc3939bacfd5afc4eb12d42338f038",
+      "query_groups": 16,
+      "query_plate": "plate11",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.811230386929047,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.804840956011734,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.067676743550221,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 9.372147260625685
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.811230386929047,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.811230386929047,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.811230386929047,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.811230386929047
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.259336237888108,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.359962305146776,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.272979768984493,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.3130601542915383
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.259336237888108,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.259336237888108,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.259336237888108,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.259336237888108
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate12": {
+      "feedback_plates": [
+        "plate9",
+        "plate13"
+      ],
+      "frozen_run_spec_sha256": "33dfbcc83b701b222f640d3d55e7185a270966c942bf444afbb1e3b045477215",
+      "query_groups": 16,
+      "query_plate": "plate12",
+      "retention_groups": 16,
+      "retention_plate": "plate10",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.940485769444443,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 7.7942752386384235,
+                "retention_energy": 8.266039348464115,
+                "revealed_feedback_fit_energy": 8.41340027688628
+              },
+              {
+                "budget": 2,
+                "query_energy": 7.679806697900998,
+                "retention_energy": 8.23953368710124,
+                "revealed_feedback_fit_energy": 7.954997799128336
+              }
+            ],
+            "query_budget_auc": 8.052210736155573
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.940485769444443,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.940485769444443,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": 9.077038909618805
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.940485769444443,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": 9.02078689157893
+              }
+            ],
+            "query_budget_auc": 8.940485769444443
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.091977547020814,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.0561041024006097,
+                "retention_energy": 1.110333370294988,
+                "revealed_feedback_fit_energy": 1.0639137148382556
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1570747745072167,
+                "retention_energy": 1.2177904077810995,
+                "revealed_feedback_fit_energy": 1.1823405094413177
+              }
+            ],
+            "query_budget_auc": 1.0903151315823125
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.091977547020814,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.091977547020814,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": 1.1705622589593199
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.091977547020814,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": 1.265638260680042
+              }
+            ],
+            "query_budget_auc": 1.091977547020814
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate13": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "0f4f551e4387d5a693df6019e046c8fc604f4ed53d1a51f3f3faa25db9fb9863",
+      "query_groups": 16,
+      "query_plate": "plate13",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.964534873539057,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.54696224020472,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 7.929631289866652,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.497022660953789
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.964534873539057,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.964534873539057,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.964534873539057,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.964534873539057
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.3607142624007644,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.8394552554276298,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.7329074935766877,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.6931330667081779
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.3607142624007644,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.3607142624007644,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.3607142624007644,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.3607142624007644
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate14": {
+      "feedback_plates": [
+        "plate9",
+        "plate13"
+      ],
+      "frozen_run_spec_sha256": "80b0deb5533675a007a7662ea0bb93182d410ca9796f5a2e69d6c10fb03fe861",
+      "query_groups": 16,
+      "query_plate": "plate14",
+      "retention_groups": 16,
+      "retention_plate": "plate10",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 10.493681410343743,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.949238613701052,
+                "retention_energy": 8.266039348464115,
+                "revealed_feedback_fit_energy": 8.41340027688628
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.85971208057235,
+                "retention_energy": 8.23953368710124,
+                "revealed_feedback_fit_energy": 7.954997799128336
+              }
+            ],
+            "query_budget_auc": 9.31296767957955
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 10.493681410343743,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 10.493681410343743,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": 9.077038909618805
+              },
+              {
+                "budget": 2,
+                "query_energy": 10.493681410343743,
+                "retention_energy": 9.171168263821368,
+                "revealed_feedback_fit_energy": 9.02078689157893
+              }
+            ],
+            "query_budget_auc": 10.493681410343743
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.334087174154027,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.3833103829313278,
+                "retention_energy": 1.110333370294988,
+                "revealed_feedback_fit_energy": 1.0639137148382556
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.5096748324610276,
+                "retention_energy": 1.2177904077810995,
+                "revealed_feedback_fit_energy": 1.1823405094413177
+              }
+            ],
+            "query_budget_auc": 1.4025956931194274
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.334087174154027,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.334087174154027,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": 1.1705622589593199
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.334087174154027,
+                "retention_energy": 1.0994001574984709,
+                "revealed_feedback_fit_energy": 1.265638260680042
+              }
+            ],
+            "query_budget_auc": 1.334087174154027
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate2": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "4faadbc61e8e2a82640ecab5a2b6e929b99d8907ec7ca269f83674f9b8753580",
+      "query_groups": 16,
+      "query_plate": "plate2",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.71857055651762,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.234592340491957,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 7.805334097865865,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.24827233384185
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.71857055651762,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.71857055651762,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.71857055651762,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.71857055651762
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1004858784970941,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1125668046729036,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.0481902807788077,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.0934524421554273
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1004858784970941,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1004858784970941,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1004858784970941,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1004858784970941
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate3": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "0131059e143145f1cf91f462be4747ca222bdf4e702f49c04442b3880009687b",
+      "query_groups": 16,
+      "query_plate": "plate3",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.518871902288893,
+                "retention_energy": 7.802275833903526,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.907051110664174,
+                "retention_energy": 8.182057507073257,
+                "revealed_feedback_fit_energy": 7.951731514038997
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.389680650242536,
+                "retention_energy": 7.877829681248657,
+                "revealed_feedback_fit_energy": 8.160653710733664
+              }
+            ],
+            "query_budget_auc": 9.680663693464943
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.518871902288893,
+                "retention_energy": 7.802275833903526,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.518871902288893,
+                "retention_energy": 7.802275833903526,
+                "revealed_feedback_fit_energy": 8.318179066030622
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.518871902288893,
+                "retention_energy": 7.802275833903526,
+                "revealed_feedback_fit_energy": 8.346482585748168
+              }
+            ],
+            "query_budget_auc": 9.518871902288893
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.297024175514092,
+                "retention_energy": 1.1185235149715154,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.356923131299261,
+                "retention_energy": 1.2778025197114495,
+                "revealed_feedback_fit_energy": 1.185737450210885
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.26467529325976,
+                "retention_energy": 1.170961749270075,
+                "revealed_feedback_fit_energy": 1.1492720336871196
+              }
+            ],
+            "query_budget_auc": 1.3188864328430934
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.297024175514092,
+                "retention_energy": 1.1185235149715154,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.297024175514092,
+                "retention_energy": 1.1185235149715154,
+                "revealed_feedback_fit_energy": 1.399991724950226
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.297024175514092,
+                "retention_energy": 1.1185235149715154,
+                "revealed_feedback_fit_energy": 1.2758964289258465
+              }
+            ],
+            "query_budget_auc": 1.297024175514092
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate4": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "10151361fb2c40778637504cacd195af00695223b545c651d5d13c2f06cfba67",
+      "query_groups": 16,
+      "query_plate": "plate4",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.08923738975598,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.489937485262416,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.114580441356734,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.545923200409387
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.08923738975598,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.08923738975598,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.08923738975598,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 9.08923738975598
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.2225989111022562,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.3318056194921974,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.2442032989370457,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.2826033622559243
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.2225989111022562,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.2225989111022562,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.2225989111022562,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.2225989111022562
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate5": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "eb1d8c80563ef971a6fc4ab0b7706e3702e8a73efd7297ce5e7cc5cbc71ee5a0",
+      "query_groups": 16,
+      "query_plate": "plate5",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.51968619188531,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 10.221178667290884,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.456042107577586,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 9.604521408511165
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.51968619188531,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.51968619188531,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.51968619188531,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.51968619188531
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1996514991131548,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.18417113958136,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1272070079631251,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.1738001965597502
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1996514991131548,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1996514991131548,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1996514991131548,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1996514991131548
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate6": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "cf2d7d4cd60096df9dfcf13f337278245f65191189f8448873ec91d1c12a6ec3",
+      "query_groups": 16,
+      "query_plate": "plate6",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.12707742026938,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.049671644274394,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.287537805675743,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.628489628623477
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.12707742026938,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.12707742026938,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.12707742026938,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.12707742026938
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1749889820676676,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.2305717116964252,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1435666880652746,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.194924773381448
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1749889820676676,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1749889820676676,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1749889820676676,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1749889820676676
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate7": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "055f88646117ea17c970a4884e01e342b378028d9bd312be82b870dd172b3a5d",
+      "query_groups": 16,
+      "query_plate": "plate7",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.869316978573814,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 10.099194943210493,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.345997778142278,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 9.60342616078427
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 8.869316978573814,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.869316978573814,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.869316978573814,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 8.869316978573814
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.4400196821784745,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.693004215317487,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.5759082753205458,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.6004840970334986
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.4400196821784745,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.4400196821784745,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.4400196821784745,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.4400196821784745
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate8": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "3d5e2c554b8a2cf8dde1c61af691f3357648598604e84d83eeb1aba2781d32bb",
+      "query_groups": 16,
+      "query_plate": "plate8",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.080781359149714,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 8.671274356951582,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.191481884912958,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 8.653702989491459
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.080781359149714,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.080781359149714,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.080781359149714,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 9.080781359149714
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1802140665193075,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.2805007931020347,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1863396221204665,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.231888818710961
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1802140665193075,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1802140665193075,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1802140665193075,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1802140665193075
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    },
+    "plate9": {
+      "feedback_plates": [
+        "plate14",
+        "plate10"
+      ],
+      "frozen_run_spec_sha256": "4eba71da758ebde4a8609d982044865151a9a0fed3a1ac3c08ad95f32e9ad395",
+      "query_groups": 16,
+      "query_plate": "plate9",
+      "retention_groups": 16,
+      "retention_plate": "plate12",
+      "runtime": "NVIDIA H100 80GB HBM3",
+      "scores": {
+        "matched_training_mean": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.077038909618805,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.398939118488784,
+                "retention_energy": 8.311466686016058,
+                "revealed_feedback_fit_energy": 7.987868322303462
+              },
+              {
+                "budget": 2,
+                "query_energy": 8.791284264778302,
+                "retention_energy": 7.86847190958321,
+                "revealed_feedback_fit_energy": 8.242527898905323
+              }
+            ],
+            "query_budget_auc": 9.166550352843668
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 9.077038909618805,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 9.077038909618805,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 10.493681410343743
+              },
+              {
+                "budget": 2,
+                "query_energy": 9.077038909618805,
+                "retention_energy": 8.996578107835287,
+                "revealed_feedback_fit_energy": 9.815751968161935
+              }
+            ],
+            "query_budget_auc": 9.077038909618805
+          }
+        },
+        "matched_vehicle": {
+          "cumulative_residual": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1705622589593199,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.3112130082787319,
+                "retention_energy": 1.211714743592002,
+                "revealed_feedback_fit_energy": 1.1094454189515246
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.221338675882489,
+                "retention_energy": 1.1128769699361034,
+                "revealed_feedback_fit_energy": 1.1091823203813478
+              }
+            ],
+            "query_budget_auc": 1.2535817378498182
+          },
+          "frozen": {
+            "points": [
+              {
+                "budget": 0,
+                "query_energy": 1.1705622589593199,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": null
+              },
+              {
+                "budget": 1,
+                "query_energy": 1.1705622589593199,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.334087174154027
+              },
+              {
+                "budget": 2,
+                "query_energy": 1.1705622589593199,
+                "retention_energy": 1.0947489980962568,
+                "revealed_feedback_fit_energy": 1.249688674298544
+              }
+            ],
+            "query_budget_auc": 1.1705622589593199
+          }
+        }
+      },
+      "source": "O09",
+      "status": "h100_replay_verified",
+      "task": "C",
+      "variant": "fixed_reveal_plates_v1"
+    }
+  },
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "query_groups": 224,
+  "query_plates": 14,
+  "retention_groups": 224,
+  "source": "O09",
+  "status": "h100_plate_feedback_replays_verified",
+  "summary": {
+    "matched_training_mean": {
+      "cumulative_residual": {
+        "points": [
+          {
+            "budget": 0,
+            "query_energy": 8.993959395641044,
+            "retention_energy": 8.940839761672068,
+            "revealed_feedback_fit_energy": null
+          },
+          {
+            "budget": 1,
+            "query_energy": 9.023923992767687,
+            "retention_energy": 8.286815165823999,
+            "revealed_feedback_fit_energy": 8.011303898597827
+          },
+          {
+            "budget": 2,
+            "query_energy": 8.527891578150568,
+            "retention_energy": 7.94060666557346,
+            "revealed_feedback_fit_energy": 8.146586270149344
+          }
+        ],
+        "query_budget_auc": 8.892424739831746
+      },
+      "frozen": {
+        "points": [
+          {
+            "budget": 0,
+            "query_energy": 8.993959395641044,
+            "retention_energy": 8.940839761672068,
+            "revealed_feedback_fit_energy": null
+          },
+          {
+            "budget": 1,
+            "query_energy": 8.993959395641044,
+            "retention_energy": 8.940839761672068,
+            "revealed_feedback_fit_energy": 10.009117253230235
+          },
+          {
+            "budget": 2,
+            "query_energy": 8.993959395641044,
+            "retention_energy": 8.940839761672068,
+            "revealed_feedback_fit_energy": 9.526793158107601
+          }
+        ],
+        "query_budget_auc": 8.993959395641044
+      },
+      "query_budget_auc_gain": 0.10153465580929755,
+      "query_energy_gain": [
+        0.0,
+        -0.0299645971266429,
+        0.466067817490476
+      ],
+      "retention_energy_change": [
+        0.0,
+        -0.6540245958480693,
+        -1.0002330960986079
+      ]
+    },
+    "matched_vehicle": {
+      "cumulative_residual": {
+        "points": [
+          {
+            "budget": 0,
+            "query_energy": 1.2280118348326352,
+            "retention_energy": 1.1007022823362906,
+            "revealed_feedback_fit_energy": null
+          },
+          {
+            "budget": 1,
+            "query_energy": 1.3274665057736332,
+            "retention_energy": 1.1935491269659355,
+            "revealed_feedback_fit_energy": 1.0980716440983653
+          },
+          {
+            "budget": 2,
+            "query_energy": 1.2731094248868862,
+            "retention_energy": 1.1286854111603772,
+            "revealed_feedback_fit_energy": 1.1142066353376876
+          }
+        ],
+        "query_budget_auc": 1.289013567816697
+      },
+      "frozen": {
+        "points": [
+          {
+            "budget": 0,
+            "query_energy": 1.2280118348326352,
+            "retention_energy": 1.1007022823362906,
+            "revealed_feedback_fit_energy": null
+          },
+          {
+            "budget": 1,
+            "query_energy": 1.2280118348326352,
+            "retention_energy": 1.1007022823362906,
+            "revealed_feedback_fit_energy": 1.2987481330647308
+          },
+          {
+            "budget": 2,
+            "query_energy": 1.2280118348326352,
+            "retention_energy": 1.1007022823362906,
+            "revealed_feedback_fit_energy": 1.2428779575735946
+          }
+        ],
+        "query_budget_auc": 1.2280118348326352
+      },
+      "query_budget_auc_gain": -0.06100173298406175,
+      "query_energy_gain": [
+        0.0,
+        -0.09945467094099802,
+        -0.04509759005425096
+      ],
+      "retention_energy_change": [
+        0.0,
+        0.09284684462964488,
+        0.0279831288240866
+      ]
+    }
+  },
+  "task": "C",
+  "variant": "fixed_reveal_plates_v1"
+}

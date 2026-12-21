@@ -1,0 +1,14 @@
+﻿source,first,lower_than_both
+M01,LGSSM,0
+M02,Transformer,6
+M03,GRU,5
+M05,LGSSM,0
+M07,GRU,6
+S01,LatentODE,7
+S02,GRU,6
+S04,GRU,7
+S05,GRU,6
+S06,GRU,5
+S07,LatentSDE,2
+S08,ARX,0
+S09,ARX,0

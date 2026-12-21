@@ -1,0 +1,122 @@
+{
+  "B01_folds_below_persistence": 0,
+  "archive": "https://doi.org/10.5281/zenodo.8114649",
+  "cells": 29709,
+  "fold_statistics": {
+    "B01": {
+      "mean": 0.08548520574830402,
+      "sample_sd": 0.008660818999595135,
+      "sample_variance": 7.500978574374807e-05
+    },
+    "persistence": {
+      "mean": 0.08006562162446185,
+      "sample_sd": 0.010776865462340317,
+      "sample_variance": 0.00011614082919338359
+    }
+  },
+  "folds": {
+    "1": {
+      "acquisition_date": "2022-04-13",
+      "cells": 3456,
+      "checkpoint_sha256": "b913c4e35bda6ac36934d6787a4b490a14ddb6e7d3d22249feaca530652b7098",
+      "nmae": {
+        "B01": 0.08015525841787738,
+        "persistence": 0.07571157839266118
+      },
+      "windows": 152064
+    },
+    "2": {
+      "acquisition_date": "2022-04-15",
+      "cells": 4133,
+      "checkpoint_sha256": "b6662be5b8ef351577a613b9fde5b5cf43449b03e6c606b2bc8effcfda8955b4",
+      "nmae": {
+        "B01": 0.08015948750273748,
+        "persistence": 0.07281883935490285
+      },
+      "windows": 285177
+    },
+    "3": {
+      "acquisition_date": "2022-04-19",
+      "cells": 4141,
+      "checkpoint_sha256": "d681a4a3359cbb9544f93657378798d8a683d3c2cba1c7eb80125722cc7846b1",
+      "nmae": {
+        "B01": 0.09609285844163212,
+        "persistence": 0.09279114188462118
+      },
+      "windows": 211191
+    },
+    "4": {
+      "acquisition_date": "2022-04-21",
+      "cells": 5527,
+      "checkpoint_sha256": "cc35abcfa27ae0e75d832cd4f22d74505e7c6b501bc47705f9e0efef1de8c4fa",
+      "nmae": {
+        "B01": 0.09209522489836149,
+        "persistence": 0.08786139868318335
+      },
+      "windows": 303985
+    },
+    "5": {
+      "acquisition_date": "2022-04-22",
+      "cells": 4158,
+      "checkpoint_sha256": "a36e12aa84b8e74c67a2db0927110d5ceb0bf53037e53b5adc89bc2e85d0885a",
+      "nmae": {
+        "B01": 0.0726718458871219,
+        "persistence": 0.06314628303674352
+      },
+      "windows": 232848
+    },
+    "6": {
+      "acquisition_date": "2022-04-23",
+      "cells": 4151,
+      "checkpoint_sha256": "f74f044b333cf58d740cd3b21701b050d5e9b4e510efb478735a7d0bd6751dd5",
+      "nmae": {
+        "B01": 0.0834460712974203,
+        "persistence": 0.07756876874189302
+      },
+      "windows": 240758
+    },
+    "7": {
+      "acquisition_date": "2022-04-24",
+      "cells": 4143,
+      "checkpoint_sha256": "8915e306999392465f245c0d0e305e1303fe0ad3e213cfee8c7a7db4164bd2b4",
+      "nmae": {
+        "B01": 0.09377569379297755,
+        "persistence": 0.09056134127722779
+      },
+      "windows": 194721
+    }
+  },
+  "frozen_protocol_sha256": "d7a3ad48e267d38949ab131254c2ee3c41241c437407e7fd744e87c4e987a1ca",
+  "license": "CC-BY-4.0",
+  "methods": [
+    "B01",
+    "persistence"
+  ],
+  "primary": "a1-b01-h100-v1",
+  "replay": "a1-b01-h100-v1-replay",
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.3.1+cu121"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "source": "M07",
+  "source_file_sha256": {
+    "datasets.zip": "03a788ddeaa08d3b9ef1511208c8c37263cc5bd55af7e9b41f4f3068ab5ab529"
+  },
+  "status": "h100_replay_verified",
+  "task": "A1",
+  "variant": "fluorescence_acquisition_day_holdout",
+  "windows": 1620744
+}

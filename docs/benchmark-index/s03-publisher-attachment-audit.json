@@ -1,0 +1,100 @@
+{
+  "attachments": {
+    "NIHMS1954430-supplement-st1.csv": {
+      "bytes": 1693163,
+      "data_rows": 11272,
+      "data_rows_with_exact_label_agreement": 0,
+      "data_values_exactly_equal_in_original_row_order": 135264,
+      "sha256": "3a137c15e114ca2800008a5dcb4e7b1211630cf73b8f467aa82cb0257dc6f7bb",
+      "shared_label_strings": 0,
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-EPMC10794069/NIHMS1954430-supplement-st1.csv"
+    },
+    "NIHMS1954430-supplement-supp_material.docx": {
+      "bytes": 4000047,
+      "embedded_parts": 0,
+      "figure_image_parts": 7,
+      "sha256": "a419c2d7a1e3a5c8f0cfaee9e156c84022ac8fce7b07098e02d40ab17ebb45af",
+      "tables_in_document": 0,
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-EPMC10794069/NIHMS1954430-supplement-supp_material.docx"
+    },
+    "NIHMS1954430-supplement-sv1.avi": {
+      "bytes": 13084422,
+      "chamber_condition_supported_by_caption": 41,
+      "first_last_detected_cursor_x": [
+        95,
+        826
+      ],
+      "frame_dimensions": [
+        875,
+        1190
+      ],
+      "frames": 88,
+      "microseconds_per_playback_frame": 200000,
+      "right_hand_plot_red_trace_min_jaccard_with_first_frame": 0.9589299171062547,
+      "right_hand_plot_red_trace_pixels_in_first_frame": 2651,
+      "sha256": "b63784335722aaf583dda472818c1d6a34d36983c46a9006c21f3fea7ef22385",
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-EPMC10794069/NIHMS1954430-supplement-sv1.avi",
+      "video_streams": 1
+    },
+    "NIHMS1954430-supplement-sv2.avi": {
+      "bytes": 13096598,
+      "chamber_condition_supported_by_caption": 34,
+      "first_last_detected_cursor_x": [
+        94,
+        826
+      ],
+      "frame_dimensions": [
+        875,
+        1190
+      ],
+      "frames": 88,
+      "microseconds_per_playback_frame": 200000,
+      "right_hand_plot_red_trace_min_jaccard_with_first_frame": 0.9723584485064646,
+      "right_hand_plot_red_trace_pixels_in_first_frame": 2241,
+      "sha256": "1c371d2b329c98e31d49fa852f563016b4c17f9c1221da6dd34d9d9ca9dbb1fd",
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-EPMC10794069/NIHMS1954430-supplement-sv2.avi",
+      "video_streams": 1
+    }
+  },
+  "audit_script_sha256": "f22f7a0648cd3251a585771d2d0e31f2f68147bd2a292dbbc4b6f2e395731b46",
+  "author_package_sha256": "72d736c28efcdc342d6d5c3883e69944f214b97b2b86fd357c2ced890904549b",
+  "biological_replicates_reported_in_figure_1_heatmap_per_condition": 2,
+  "checked_utc": "2026-12-05T09:12:36.375342+00:00",
+  "decision": "The two AVI previews identify experimental conditions and retain late trace pixels in their initial frames. The study reports two independent replicates for the Figure 1 heatmaps. Its three released design groups describe complete condition sets and supply no cell-to-acquisition mapping. Formal splits still require acquisition identifiers and measurements before retrospective filtering.",
+  "matrix_design_groups": {
+    "1": {
+      "chamber_condition_ids": 25,
+      "complete_four_item_permutations": 24,
+      "control_ids": [
+        25
+      ],
+      "published_cells": 2729
+    },
+    "2": {
+      "chamber_condition_ids": 25,
+      "complete_four_item_permutations": 24,
+      "control_ids": [
+        50
+      ],
+      "published_cells": 4274
+    },
+    "3": {
+      "chamber_condition_ids": 25,
+      "complete_four_item_permutations": 24,
+      "control_ids": [
+        75
+      ],
+      "published_cells": 4264
+    }
+  },
+  "matrix_sha256": "69495462c1ee0f7f10eb04963803b55a7f2852833aebcd95ca166a4e3cc415fa",
+  "numeric_observation_frames": 83,
+  "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794069/",
+  "publisher_catalog_sha256": "9d7b20594400bc479f0767bc8328d4a9e1373bea84caab47c946a842a8106fc9",
+  "raw_matrix_rows": 11267,
+  "removed_trace_rows_with_finite_first_eight_trace_values": 2,
+  "repeat_byte_identical": true,
+  "retained_trace_rows_with_infinities_in_second_block": 10,
+  "source": "S03",
+  "trace_rows_removed_by_author_full_row_nan_mask": 2
+}

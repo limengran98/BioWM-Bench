@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-11-30T21:24:06+00:00",
+  "first_full_replay_observed_utc": "2026-11-30T21:23:58+00:00",
+  "fold2_native_inference_seconds": 2360,
+  "fold_statistics": {
+    "fold_B07_nmae": {
+      "mean": 0.2398216588064564,
+      "sample_sd": 0.027024951159383866
+    },
+    "fold_persistence_nmae": {
+      "mean": 0.24541061656264468,
+      "sample_sd": 0.027179059003224218
+    },
+    "paired_improvement_nmae": {
+      "mean": 0.005588957756188312,
+      "sample_sd": 0.00015410784384035442
+    }
+  },
+  "folds": {
+    "1": {
+      "fold_B07_nmae": 0.25893118503249196,
+      "fold_persistence_nmae": 0.2646291134900938,
+      "heldout_acquisitions": [
+        "CpG_R1",
+        "LPS_R1",
+        "P3C4_R1",
+        "TNF_R1"
+      ],
+      "heldout_wells": 24,
+      "paired_improvement_nmae": 0.005697928457601864,
+      "primary_checkpoint_sha256": "7f341a88c2709224381a0a636fb88efdeac33336bc12e5a65af2615aa1fb2332",
+      "primary_metrics_sha256": "72aaf1cadb0fd75304c7af1a381d2ee96747215c0c35cceef1fcea934c3ca5b9",
+      "replay_checkpoint_sha256": "7f341a88c2709224381a0a636fb88efdeac33336bc12e5a65af2615aa1fb2332",
+      "replay_metrics_sha256": "72aaf1cadb0fd75304c7af1a381d2ee96747215c0c35cceef1fcea934c3ca5b9",
+      "scored_windows": 724887
+    },
+    "2": {
+      "fold_B07_nmae": 0.2207121325804208,
+      "fold_persistence_nmae": 0.22619211963519556,
+      "heldout_acquisitions": [
+        "CpG_R2",
+        "LPS_R2",
+        "P3C4_R2",
+        "TNF_R2"
+      ],
+      "heldout_wells": 24,
+      "paired_improvement_nmae": 0.00547998705477476,
+      "primary_checkpoint_sha256": "cf8c758c09d1b9b642728c4e0234ff245d5ab7620f987a5ebd552cd25e550822",
+      "primary_metrics_sha256": "605b67ad8ee432e895da05555908ff1e38f506ae48c68b18f4e05e9809b7b11c",
+      "replay_checkpoint_sha256": "cf8c758c09d1b9b642728c4e0234ff245d5ab7620f987a5ebd552cd25e550822",
+      "replay_metrics_sha256": "605b67ad8ee432e895da05555908ff1e38f506ae48c68b18f4e05e9809b7b11c",
+      "scored_windows": 965677
+    }
+  },
+  "method": "B07",
+  "run_spec_sha256": "84d1b933d9ba0af417cac2a661f25df2f845736f882da1ed5978f18b103a71cb",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "runtime_lock_sha256": "30e4f65e9c6a726bd430522b089ec7190161ec4164b7124c3c8ae17125e4fa36",
+  "same_metrics_and_weights_in_both_lanes": true,
+  "scored_windows": 1690564,
+  "source": "S05",
+  "status": "h100_independent_replay_verified",
+  "task": "A1",
+  "wins_over_persistence": 2
+}

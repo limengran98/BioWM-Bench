@@ -1,0 +1,22 @@
+{
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "h100_independent_replay": [
+    "B11",
+    "B13"
+  ],
+  "model_receipts_sha256": {
+    "B11": "9d4bd54d3f61b270b6af7ab69b015ce7b449349d1327c1047695bd084e8ca71e",
+    "B13": "ea58dd07d0c43a99c49a2024b2a783c495cfd896bdc5314ffda18577656e6807"
+  },
+  "origin": "huggingface:tahoebio/Tahoe-100M",
+  "parent_query_groups": 224,
+  "parent_variant": "known_condition_plate_pilot_v1",
+  "query_groups": 1008,
+  "query_plates": 14,
+  "reference_sha256": "7ee677816d8bed2122d323f8ef473f4651aeea1bbd9907f180372d9615b5c658",
+  "scope": "all eligible groups under the frozen known-condition plate assignments",
+  "source": "O09",
+  "source_version": "Tahoe-100M-349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "task": "B",
+  "variant": "known_condition_plate_all_eligible_v1"
+}

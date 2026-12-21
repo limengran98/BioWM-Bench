@@ -1,0 +1,47 @@
+{
+  "signature": {
+    "source": "S05",
+    "fold": 2,
+    "lane": "replay",
+    "models": [
+      "B07"
+    ],
+    "protocol": "3c9795e5246d787704a6fc89b01a0b2ed07ab877839fd01867895216f203ce25",
+    "engine": "a452fba9734b9ff5046d72cbaea10969ee0abaad5d13633eb143a1997931a219",
+    "helper": "70155e820d77c5455661125f299bcda920b6b3279a4c5780cc82367726486f2b",
+    "baseline": "fecb503d49d145bd04e85aaa7b17237a2470c03f02cae5d1ca931c0d6f62acda",
+    "device": "NVIDIA H100 80GB HBM3",
+    "torch": "2.3.1+cu121",
+    "cuda": "12.1"
+  },
+  "weights": {
+    "B07": "cf8c758c09d1b9b642728c4e0234ff245d5ab7620f987a5ebd552cd25e550822"
+  },
+  "seed": 20261723,
+  "scores": "fb1ea0c5da909e7edc0851ed0308226455d39402ec921a71c076bb144c26a347",
+  "cde_refinement": [
+    {
+      "n": 256,
+      "mean": 1.1496089427964762e-05,
+      "maximum": 0.0002570152282714844
+    },
+    {
+      "n": 256,
+      "mean": 1.1378010640328284e-05,
+      "maximum": 0.0003542900085449219
+    },
+    {
+      "n": 256,
+      "mean": 1.4831601220066659e-05,
+      "maximum": 0.00038552284240722656
+    },
+    {
+      "n": 256,
+      "mean": 1.2710522241832223e-05,
+      "maximum": 0.0004410743713378906
+    }
+  ],
+  "cells": 959957,
+  "rows": 888,
+  "seconds": 23.875
+}

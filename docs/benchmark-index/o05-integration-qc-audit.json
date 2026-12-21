@@ -1,0 +1,135 @@
+{
+  "article": "https://www.nature.com/articles/s41586-022-05046-9",
+  "aspc_batch_count": 1,
+  "aspc_rows_with_date": 0,
+  "author_release": "https://doi.org/10.5281/zenodo.6611232",
+  "blacklist_first_column_rows": 210,
+  "blacklist_named_id_column_available": false,
+  "checked_utc": "2026-11-29T16:05:25+00:00",
+  "count_table_sha256": "0e8a07d36a4b06bc8ced881bf97114adc2b55681b5ccf00d29e4f80e05107b22",
+  "joined_samples": 1012,
+  "metadata": "DeplanckeLab-Live-seq-fd47d7c/data/meta.final.csv",
+  "metadata_sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+  "min_recomputed_features_among_marked_rows": 1027,
+  "pair_order_reconciliation": {
+    "aspc_ordered_pairs_with_acquisition_date": 0,
+    "aspc_ordered_pairs_with_extraction_ids_confirmed": 9,
+    "author_metadata_sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+    "author_public_history": {
+      "companion": [
+        {
+          "commit": "8698e15ccbd87e38333636f50aa9d309edd9a7b7",
+          "matches_archive": true,
+          "sha256": "e3db710f40a193ff064af13e7e306a1ec369cd662ffdbfd3d31b6326686385eb",
+          "url": "https://raw.githubusercontent.com/DeplanckeLab/Live-seq/8698e15ccbd87e38333636f50aa9d309edd9a7b7/data/InfoContent_Updated_VX-ASPC-9_4.csv"
+        }
+      ],
+      "pairs": [
+        {
+          "commit": "a87e460953c279cfb017f890a3b30a0eebff2962",
+          "matches_archive": true,
+          "sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+          "url": "https://raw.githubusercontent.com/DeplanckeLab/Live-seq/a87e460953c279cfb017f890a3b30a0eebff2962/data/meta.final.csv"
+        }
+      ]
+    },
+    "auxiliary_metadata_sha256": "e3db710f40a193ff064af13e7e306a1ec369cd662ffdbfd3d31b6326686385eb",
+    "checked_utc": "2026-11-29T16:53:09+00:00",
+    "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9402441/#Fig4",
+    "geo_metadata": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141064",
+    "geo_sample_fields": [
+      "Sample name",
+      "title",
+      "source name",
+      "organism",
+      "characteristics: Batch",
+      "characteristics: ERCC_spike_dilution_0.1ul_added",
+      "characteristics: double_extraction_pairs",
+      "molecule",
+      "description",
+      "processed data file",
+      "processed data file",
+      "raw file",
+      "treatment protocol",
+      "extract protocol",
+      "double_extraction_order"
+    ],
+    "geo_workbook_sha256": "28385f24ea851f8c193c6a8bcba14c770eacaf4591ef5344fba5794ee481ad44",
+    "interpretation": "The fourth two-member RAW label has duplicate published orders in both exports. The published sampling states imply a candidate before-and-after order. Membership and order require author confirmation. The auxiliary extraction numbers corroborate all nine ASPC labels. The final eight ASPC labels still need to be identified.",
+    "joined_samples": 1012,
+    "pair_field_differences": {
+      "Batch": 0,
+      "double_extraction": 0,
+      "double_extraction_order": 0
+    },
+    "published_final_pairs": {
+      "ASPC": 8,
+      "Raw264.7_G9": 4
+    },
+    "raw_order_conflict": {
+      "batch": "9_4",
+      "candidate_orders_inferred_from_sampling_state": [
+        1,
+        2
+      ],
+      "pair_label": "31_44",
+      "published_orders": [
+        1,
+        1
+      ],
+      "sample_ids_in_condition_order": [
+        "sample816",
+        "sample842"
+      ]
+    },
+    "report_script_sha256": "fb52b0f8a046c65efd4f0c44d888810b25b7e5f8aad41f6969a7688cf8cb0e39",
+    "source_id": "O05",
+    "status": "published_final_pair_mapping_missing",
+    "task": "A3",
+    "two_member_labels": {
+      "ASPC": 9,
+      "Raw264.7_G9": 4
+    },
+    "unambiguous_ordered_pairs": {
+      "ASPC": 9,
+      "Raw264.7_G9": 3
+    },
+    "xls_reader": "xlrd 2.0.2"
+  },
+  "pairs_after_interpreting_blacklist_first_column_as_gene_id": {
+    "ASPC": 9,
+    "Raw264.7_G9": 3
+  },
+  "pairs_after_qc": {
+    "ASPC": 9,
+    "Raw264.7_G9": 3
+  },
+  "pairs_before_qc": {
+    "ASPC": 9,
+    "Raw264.7_G9": 3
+  },
+  "paper_final_pairs": {
+    "ASPC": 8,
+    "Raw264.7_G9": 4
+  },
+  "preprocessing_program": "DeplanckeLab-Live-seq-fd47d7c/01_preprocessing/1_preprocessing.R",
+  "preprocessing_program_sha256": "9504651e21e1798df0ababe1e4cafb3e3c9261bc0edea976aa7b886336bc849a",
+  "program": "DeplanckeLab-Live-seq-fd47d7c/04_Liveseq_scRNAseq_integration/4_Liveseq_scRNAseq_integration.R",
+  "program_sha256": "f3bcb604c063ffe0dd89ae5cb22be1c03091308c2d211948b42088c4033312f9",
+  "published_qc": {
+    "global_min_cells_per_gene": 2,
+    "max_mitochondrial_percent_exclusive": 30,
+    "min_detected_genes_exclusive": 1000,
+    "min_uniquely_mapped_fraction_exclusive": 0.3
+  },
+  "remaining": [
+    "final per-pair membership for the published sequencing figure",
+    "independent acquisition units within each design"
+  ],
+  "rows_with_marked_pair_after_qc": 66,
+  "rows_with_marked_pair_before_qc": 66,
+  "scope": "Recomputed detection counts after author preprocessing and ribosomal exclusion. Mitochondrial and unique-mapping fields are taken from archive metadata. Gene blacklist lookup and interpreted first-column variants are both reported.",
+  "source_id": "O05",
+  "status": "published_final_pair_mapping_missing",
+  "task": "A3"
+}

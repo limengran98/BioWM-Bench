@@ -1,0 +1,48 @@
+{
+  "a1_fitting_device": "cuda",
+  "folds": {
+    "1": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 812,
+      "scores": {
+        "B07": {
+          "frozen": 0.5826929435983638,
+          "update_gain": 0.05345956425871823,
+          "updated": 0.5292333793396455
+        },
+        "persistence": {
+          "frozen": 0.5502289478512419,
+          "update_gain": 0.08966959046493833,
+          "updated": 0.46055935738630355
+        }
+      }
+    },
+    "2": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 1718,
+      "scores": {
+        "B07": {
+          "frozen": 0.6980479894433326,
+          "update_gain": 0.04581898872165846,
+          "updated": 0.6522290007216741
+        },
+        "persistence": {
+          "frozen": 0.7174421267155412,
+          "update_gain": 0.12675739374436124,
+          "updated": 0.59068473297118
+        }
+      }
+    }
+  },
+  "mean_revealed_persistence_minus_model": -0.06510914485191807,
+  "method": "B07",
+  "reference_receipt_sha256": "5ac1a0b08eef2347e7a855cec21c8ea466a5fd532724d7adcbc84e2a9898a895",
+  "revealed_difference_sample_sd": 0.005041497545026994,
+  "run_spec_sha256": "29a860f745d1cb5abd2561bf5b07f99ba799647157c62acd7b140d154b0575c0",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "M05",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "figure1e_origin_frame_reveal",
+  "wins_after_reveal": 0
+}

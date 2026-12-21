@@ -1,0 +1,44 @@
+task,source,settings,main_cli,checkout,guide,additional_guide
+A,M01,8,manifest,,external-benchmark.md,
+A,M02,8,manifest,,external-benchmark.md,
+A,M03,8,manifest,,external-benchmark.md,
+A,M05,8,manifest,,external-benchmark.md,
+A,M07,8,manifest,,external-benchmark.md,
+A,S01,8,manifest,,external-benchmark.md,
+A,S02,8,manifest,,external-benchmark.md,
+A,S04,8,archive,,external-benchmark.md,
+A,S05,8,manifest,,external-benchmark.md,
+A,S06,8,manifest,,external-benchmark.md,
+A,S07,8,archive,,external-benchmark.md,
+A,S08,8,manifest,,external-benchmark.md,
+A,S09,8,manifest,,external-benchmark.md,
+B,M04,8,included,,external-benchmark.md,
+B,O01,8,,frozen RNA payload,,population-submissions.md
+B,O02,8,,frozen RNA payload,,population-submissions.md
+B,O03,8,,frozen RNA payload,,population-submissions.md
+B,O04,8,,frozen RNA payload,,population-submissions.md
+B,O06,8,,frozen RNA payload,,population-submissions.md
+C,S09,3,archive,,external-benchmark.md,
+D,M01,8,manifest,,external-benchmark.md,
+D,M02,8,manifest,,external-benchmark.md,
+D,M05,8,manifest,,external-benchmark.md,
+D,M07,8,manifest,,external-benchmark.md,
+D,S01,8,manifest,,external-benchmark.md,
+D,S02,8,manifest,,external-benchmark.md,
+D,S04,8,archive,,external-benchmark.md,
+D,S05,8,manifest,,external-benchmark.md,
+D,S06,8,manifest,,external-benchmark.md,
+D,S07,8,archive,,external-benchmark.md,
+E,O03,11,,frozen RNA payload,,population-submissions.md
+E,O04,6,,frozen RNA payload,,population-submissions.md
+E,O07,14,,frozen RNA payload,,population-submissions.md
+E,O08,6,,frozen RNA payload,,population-submissions.md
+E,O09,12,included,frozen RNA payload,external-benchmark.md,population-submissions.md
+E,O10,6,,frozen RNA payload,,population-submissions.md
+F,O09,2,included,,external-benchmark.md,
+G,O09,2,included,,external-benchmark.md,
+G,S05,32,,policy replay,,location-policies.md
+G,S06,32,,policy replay,,location-policies.md
+G,S07,32,,policy replay,,location-policies.md
+H,M03,8,included,,external-benchmark.md,
+H,S02,8,included,,external-benchmark.md,

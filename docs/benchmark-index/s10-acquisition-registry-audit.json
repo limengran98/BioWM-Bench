@@ -1,0 +1,242 @@
+{
+  "source": "S10",
+  "registry": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSmFCMOlGYOUzqYK1XMgyEWgAwx5bTqeNcgfr5BTIshxRnaeZPokbCggSAU5LXzSW9BF9zORoOmWASQ/pub?output=csv",
+  "macktrack_registry_config": "https://api.github.com/repos/brookstaylorjr/MACKtrack/git/blobs/735bac466372aa4f044a8a399e5c9e8536e5b7ff",
+  "registry_sha256": "16b964f85e261abf7edf7f9e737fc38bca5fd851804ea5296ccebdc7735363d8",
+  "mat_sha256": "403ff5cd78102d0d8b2b837f47c26930d6a48b3e4c71188a63b08fbe694a874d",
+  "published_table_s2": "https://www.ebi.ac.uk/biostudies/files/S-EPMC8184127/NIHMS1708596-supplement-4.xlsx",
+  "registry_numeric_recordings": 313,
+  "mat_recordings": 27,
+  "mat_rows_by_acquisition_date": {
+    "2015-06-24": 374,
+    "2015-06-29": 1833,
+    "2015-06-30": 330,
+    "2015-07-01": 2163,
+    "2015-07-02": 1232,
+    "2015-07-13": 2140,
+    "2015-07-14": 1238,
+    "2015-07-23": 1104,
+    "2015-09-03": 1131
+  },
+  "prior_dated_recordings_confirmed": 26,
+  "newly_dated_mat_recordings": [
+    274
+  ],
+  "paper_main_recordings": 29,
+  "paper_main_acquisition_date_count": 12,
+  "registry_only_main_recordings_relative_to_mat": [
+    335,
+    341,
+    352
+  ],
+  "shared_dates_with_dryad_followup": [],
+  "recordings": {
+    "274": {
+      "date": "2015-06-24",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 374,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "281": {
+      "date": "2015-06-29",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 378,
+      "in_main_paper_table": false
+    },
+    "282": {
+      "date": "2015-06-29",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 356,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "283": {
+      "date": "2015-06-29",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 396,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "284": {
+      "date": "2015-06-29",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 418,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "285": {
+      "date": "2015-06-29",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 285,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "289": {
+      "date": "2015-06-30",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 330,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "290": {
+      "date": "2015-07-01",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 540,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "291": {
+      "date": "2015-07-01",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 427,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "292": {
+      "date": "2015-07-01",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 428,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "293": {
+      "date": "2015-07-01",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 429,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "294": {
+      "date": "2015-07-01",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 339,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "295": {
+      "date": "2015-07-02",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 376,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "296": {
+      "date": "2015-07-02",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 427,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "298": {
+      "date": "2015-07-02",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 429,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "300": {
+      "date": "2015-07-13",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 519,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "302": {
+      "date": "2015-07-13",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 454,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "303": {
+      "date": "2015-07-13",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 605,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "304": {
+      "date": "2015-07-13",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 562,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "305": {
+      "date": "2015-07-14",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 397,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "306": {
+      "date": "2015-07-14",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 371,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "309": {
+      "date": "2015-07-14",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 470,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "310": {
+      "date": "2015-07-23",
+      "configured_frame_count": 255,
+      "mat_trajectory_rows": 565,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 249
+    },
+    "311": {
+      "date": "2015-07-23",
+      "configured_frame_count": 255,
+      "mat_trajectory_rows": 539,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 249
+    },
+    "325": {
+      "date": "2015-09-03",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 405,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "326": {
+      "date": "2015-09-03",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 359,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "327": {
+      "date": "2015-09-03",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": 367,
+      "in_main_paper_table": true,
+      "paper_reported_frame_count": 259
+    },
+    "335": {
+      "date": "2015-09-22",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": null,
+      "in_main_paper_table": true
+    },
+    "341": {
+      "date": "2015-09-23",
+      "configured_frame_count": 264,
+      "mat_trajectory_rows": null,
+      "in_main_paper_table": true
+    },
+    "352": {
+      "date": "2015-10-20",
+      "configured_frame_count": 265,
+      "mat_trajectory_rows": null,
+      "in_main_paper_table": true
+    }
+  },
+  "scope": "Dates come from recorded folder names. The frame selector records requested tracker indices. The archive still requires individual camera frame times, prefilter trajectories and independent biological preparation identifiers for the frozen benchmark split."
+}

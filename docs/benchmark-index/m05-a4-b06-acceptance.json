@@ -1,0 +1,100 @@
+{
+  "folds": {
+    "1": {
+      "acquisition": "author-20180529-group",
+      "acquisition_scores": {
+        "author-20180529-group": {
+          "reference_a1_max_abs_difference": 0.0,
+          "scored_cells": 119,
+          "scored_windows": 812,
+          "scores": {
+            "B06": {
+              "frozen": 0.6773951167292168,
+              "update_gain": 0.1000366574301631,
+              "updated": 0.5773584592990537
+            },
+            "persistence": {
+              "frozen": 0.5502289478512419,
+              "update_gain": 0.08966959046493833,
+              "updated": 0.46055935738630355
+            }
+          },
+          "windows_without_truth": 0
+        }
+      },
+      "fold": 1,
+      "fold_update_gain": {
+        "B06": 0.1000366574301631,
+        "persistence": 0.08966959046493833
+      },
+      "hidden_no_previous_observation": 51,
+      "scored_windows": 812,
+      "scores": {
+        "B06": {
+          "frozen": 0.6773951167292168,
+          "update_gain": 0.1000366574301631,
+          "updated": 0.5773584592990537
+        },
+        "persistence": {
+          "frozen": 0.5502289478512419,
+          "update_gain": 0.08966959046493833,
+          "updated": 0.46055935738630355
+        }
+      }
+    },
+    "2": {
+      "acquisition": "author-april-group",
+      "acquisition_scores": {
+        "author-april-group": {
+          "reference_a1_max_abs_difference": 0.0,
+          "scored_cells": 338,
+          "scored_windows": 1718,
+          "scores": {
+            "B06": {
+              "frozen": 0.8880084711955235,
+              "update_gain": 0.05528820339808316,
+              "updated": 0.8327202677974403
+            },
+            "persistence": {
+              "frozen": 0.7174421267155412,
+              "update_gain": 0.12675739374436124,
+              "updated": 0.59068473297118
+            }
+          },
+          "windows_without_truth": 0
+        }
+      },
+      "fold": 2,
+      "fold_update_gain": {
+        "B06": 0.05528820339808316,
+        "persistence": 0.12675739374436124
+      },
+      "hidden_no_previous_observation": 22,
+      "scored_windows": 1718,
+      "scores": {
+        "B06": {
+          "frozen": 0.8880084711955235,
+          "update_gain": 0.05528820339808316,
+          "updated": 0.8327202677974403
+        },
+        "persistence": {
+          "frozen": 0.7174421267155412,
+          "update_gain": 0.12675739374436124,
+          "updated": 0.59068473297118
+        }
+      }
+    }
+  },
+  "method": "B06",
+  "run_spec_sha256": "af78159d5b81189cb3b3691a5bdafe51e42e83f8f52626b83b37144f1802cf1b",
+  "scored_windows": 2530,
+  "source": "M05",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "updated_persistence_minus_model": {
+    "mean": -0.17941731836950528,
+    "sample_sd": 0.08855553096475721,
+    "wins": 0
+  },
+  "variant": "figure1e_origin_frame_reveal"
+}

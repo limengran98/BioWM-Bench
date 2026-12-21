@@ -1,0 +1,372 @@
+{
+  "source": "M06",
+  "release": "https://zenodo.org/records/10471016",
+  "paper": "https://elifesciences.org/articles/88750v1",
+  "archive_md5": "428b992dd780c0b824e43b21d362c2cb",
+  "source_tables": {
+    "Data/Data.Figure.2.Supplement.1.txt": {
+      "sha256": "88c0ce5d6d02bbcc75c1ae006e9f9725ef2c65ac2a15e36f3753e19c59997f38",
+      "keyed_rows": 4000,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.2.Supplement.2a-c.txt": {
+      "sha256": "cae3df96b3b870b4a8e0169e2707d578da1c7b5e32055b0570703cd2db964f88",
+      "keyed_rows": 4742,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.2.Supplement.2d-f.txt": {
+      "sha256": "f77bb203454af88a64bcfa70b66961fda639503750b223625cc5ba41d73ac522",
+      "keyed_rows": 3000,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.2.Supplement.3b-c.txt": {
+      "sha256": "10faa04fc29376afad7288873880c87f9b34a9b08e6ee7c23220d15f3213bc28",
+      "keyed_rows": 3189,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.2d.txt": {
+      "sha256": "88c0ce5d6d02bbcc75c1ae006e9f9725ef2c65ac2a15e36f3753e19c59997f38",
+      "keyed_rows": 4000,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.3c-d.txt": {
+      "sha256": "6a28906cb24f38ffd0e49ae68b76ec6958ea183c8701097d289814f103e356da",
+      "keyed_rows": 1099,
+      "blank_key_rows": 1175,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.4.Supplement.1d-e.txt": {
+      "sha256": "6d1106187ab342561fdc30250c97cfeda2f345bb6b24b4504f77c410da68aa2c",
+      "keyed_rows": 2266,
+      "blank_key_rows": 8,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.4b-c.txt": {
+      "sha256": "fc67c1073a9314d2b750ba516f3a3af81b12e0027825c48efa04868c94498f49",
+      "keyed_rows": 2294,
+      "blank_key_rows": 542,
+      "next_frame_column": "N.Cells.Tracked.In.t+1"
+    },
+    "Data/Data.Figure.5.Supplement.1c-d.txt": {
+      "sha256": "7198854ef88ce171e906a579b788dc6f73339441592efe69bd5748c2210a0fa0",
+      "keyed_rows": 6879,
+      "blank_key_rows": 0,
+      "next_frame_column": "N.Cells.Tracked.In.t.1"
+    }
+  },
+  "key": [
+    "Experiment",
+    "Position",
+    "Frame"
+  ],
+  "keyed_export_rows": 31469,
+  "blank_key_rows": 1725,
+  "unique_frames": 22977,
+  "experiment_position_pairs": 180,
+  "experiment_count": 13,
+  "experiments": {
+    "11": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        17,
+        18,
+        20,
+        23,
+        24,
+        25
+      ],
+      "frames": 1872,
+      "positions_with_pre_switch_time": 16
+    },
+    "12": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "frames": 3000,
+      "positions_with_pre_switch_time": 0
+    },
+    "31": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1200,
+      "positions_with_pre_switch_time": 10
+    },
+    "32": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1164,
+      "positions_with_pre_switch_time": 0
+    },
+    "43": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1042,
+      "positions_with_pre_switch_time": 10
+    },
+    "46": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1179,
+      "positions_with_pre_switch_time": 10
+    },
+    "47": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "frames": 2870,
+      "positions_with_pre_switch_time": 24
+    },
+    "51": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1099,
+      "positions_with_pre_switch_time": 10
+    },
+    "52": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1195,
+      "positions_with_pre_switch_time": 10
+    },
+    "68": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1167,
+      "positions_with_pre_switch_time": 10
+    },
+    "93": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1600,
+      "positions_with_pre_switch_time": 10
+    },
+    "96": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "frames": 1589,
+      "positions_with_pre_switch_time": 10
+    },
+    "102": {
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "frames": 4000,
+      "positions_with_pre_switch_time": 25
+    }
+  },
+  "nominal_cadence_seconds": 360,
+  "observed_intervals_by_seconds": {
+    "360": 22516,
+    "720": 196,
+    "1080": 64,
+    "1440": 10,
+    "1800": 6,
+    "2160": 2,
+    "3240": 1,
+    "3960": 2
+  },
+  "comparisons": {
+    "next_frame_count_pairs": 22797,
+    "equal_next_frame_count_pairs": 22797,
+    "pairs_with_non_nominal_clock": 281,
+    "frame_step_one_with_non_nominal_clock": 281
+  },
+  "current_frame_counts": [
+    "Total.Cells",
+    "N.Cells.In",
+    "N.Cells.Out"
+  ],
+  "requires_next_observed_frame": [
+    "N.Cells.Tracked.In.t+1",
+    "N.Cells.Tracked.In.t.1",
+    "N.Cells.New",
+    "Growth.Rate.t"
+  ],
+  "analysis_script_lines": {
+    "current_frame_counts": [
+      242,
+      254
+    ],
+    "next_frame_growth": [
+      285,
+      369
+    ]
+  },
+  "scope": "Field-level counts only. Use the experimental run as the outer group and positions as technical replicates.",
+  "benchmark_status": "Same-cell tasks require tracking identities. A2 requires measured per-cell samples or distributions."
+}

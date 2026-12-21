@@ -1,0 +1,121 @@
+{
+  "adaptation": "Refit the same fixed ridge on source data plus the complete target support acquisition at budget 1.",
+  "aggregation": "Within track, then tracks within well, wells within condition, conditions within acquisition and acquisitions within each query stratum.",
+  "archive_sha256": "ee6282b775fbcba5d961e1ddf20dabeac508afb8ca60998153c74b53f9219535",
+  "baseline_a1_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+  "comparison": "Same-window last observation persistence.",
+  "condition_encoding": "Canonical JSON of published inhibitors field; null when absent.",
+  "context_audit_sha256": "49308de16c99cd2ef8f361fb7fa168f33334b80cde2a5852e6ef63f502f590e2",
+  "forecast": {
+    "frame_minutes": 1.0,
+    "history_frames": 8,
+    "horizon_frames": 4,
+    "observation_rule": "reporters present at forecast origin",
+    "ridge": 0.001,
+    "stride_frames": 4
+  },
+  "method": "B01",
+  "normalization": "Source training acquisitions only, fixed for both budgets and all partitions.",
+  "query_condition_strata": {
+    "background_changed_condition_seen_in_source": [
+      "null"
+    ],
+    "condition_seen_only_in_target_support": [
+      "{\"cyclosporin\":1.0}",
+      "{\"trametinib\":0.5}"
+    ],
+    "condition_unseen_in_source_or_support": [
+      "{\"cyclosporin\":1.0,\"trametinib\":0.5}"
+    ]
+  },
+  "required_accelerator": "NVIDIA H100",
+  "scope": "One-way cross-background forecasting with the recorded stimulus schedule fixed.",
+  "source": "S08",
+  "splits": {
+    "query": [
+      "2024-12-23-BEAS2B",
+      "2025-02-04-BEAS2B"
+    ],
+    "support": [
+      "2024-10-22-BEAS2B"
+    ],
+    "train": [
+      "2024-07-30-STE1",
+      "2024-08-08-STE1"
+    ],
+    "validation": [
+      "2024-11-27-BEAS2B"
+    ]
+  },
+  "status": "candidate_split_frozen",
+  "stimulus_schedule_count": 1,
+  "support_budgets_in_acquisitions": [
+    0,
+    1
+  ],
+  "task": "B",
+  "validation": "Report the independent target validation acquisition; fixed ridge requires no tuning on it.",
+  "variant": "ste1_to_beas2b_same_stimulus_prefix",
+  "wells": {
+    "2024-07-30-STE1": {
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_03C_1-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_03C_2-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_0C_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_0C_2-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_1C_1-tracks_small.csv.gz": "{\"crizotinib\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_1C_2-tracks_small.csv.gz": "{\"crizotinib\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_3C_1-tracks_small.csv.gz": "{\"crizotinib\":3.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-07-30-STE1/01-tracking-16bit/ste1_3C_2-tracks_small.csv.gz": "{\"crizotinib\":3.0}"
+    },
+    "2024-08-08-STE1": {
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C03_1-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C03_2-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C0_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C0_2-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C1_1-tracks_small.csv.gz": "{\"crizotinib\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C1_2-tracks_small.csv.gz": "{\"crizotinib\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C3_1-tracks_small.csv.gz": "{\"crizotinib\":3.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-08-08-STE1/01-tracking-16bit/ste1_C3_2-tracks_small.csv.gz": "{\"crizotinib\":3.0}"
+    },
+    "2024-10-22-BEAS2B": {
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_B2B_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_B2B_2-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_CSA_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_CSA_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_criz_1-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_criz_2-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_trem_1-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-10-22-BEAS2B/01-tracking-16bit/b2b_trem_2-tracks_small.csv.gz": "{\"trametinib\":0.5}"
+    },
+    "2024-11-27-BEAS2B": {
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_1-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/criz_2-tracks_small.csv.gz": "{\"crizotinib\":0.3}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/csa_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_1-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/trm_2-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-11-27-BEAS2B/01-tracking-16bit/wt_2-tracks_small.csv.gz": "null"
+    },
+    "2024-12-23-BEAS2B": {
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_CSA_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0,\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_T_C_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0,\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_1-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2024-12-23-BEAS2B/01-tracking-16bit/b2b_tram_2-tracks_small.csv.gz": "{\"trametinib\":0.5}"
+    },
+    "2025-02-04-BEAS2B": {
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_c_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0}",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_1-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_ctrl_2-tracks_small.csv.gz": "null",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_1-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_t_2-tracks_small.csv.gz": "{\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_1-tracks_small.csv.gz": "{\"cyclosporin\":1.0,\"trametinib\":0.5}",
+      "Nalecz-Jawecki_et_al--Source_Data/2025-02-04-BEAS2B/01-tracking-16bit/b2b_tc_2-tracks_small.csv.gz": "{\"cyclosporin\":1.0,\"trametinib\":0.5}"
+    }
+  }
+}

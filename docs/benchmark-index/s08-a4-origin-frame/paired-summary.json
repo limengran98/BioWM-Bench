@@ -1,0 +1,1881 @@
+{
+  "awaiting_independent_replay": [],
+  "baseline_a1_protocol_sha256": "6b99638bb25885e91cfbe870c1462648f082978405f6c8c97262b1e418c29a26",
+  "cohort_audit_sha256": "65192385f406ba1522a5e73cec688b9cadaedcfa4bfc10e4f372f4b5099e690f",
+  "cohort_totals": {
+    "candidate_windows": 23291527,
+    "observed_update_windows": 12005048,
+    "revealed_windows": 12834293,
+    "scored_cells": 1531309,
+    "scored_windows": 12005048
+  },
+  "requested_methods": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08"
+  ],
+  "source": "S08",
+  "task": "A4",
+  "variant": "nuclear_fluorescence_preorigin_reveal",
+  "verified_methods": {
+    "B01": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 1.277583799088803,
+          "model_nmae": {
+            "frozen": 1.3560589437362538,
+            "updated": 0.06546721976444164
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -1.2782001761675807,
+            "updated": -0.0006163770787776107
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.5508152517073005,
+          "model_nmae": {
+            "frozen": 0.582834661462094,
+            "updated": 0.026188570142313336
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.5510507685418747,
+            "updated": -0.00023551683457425504
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.5975526063301405,
+          "model_nmae": {
+            "frozen": 0.6112801469901168,
+            "updated": 0.010480940129877568
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.5977977180938098,
+            "updated": -0.00024511176366927984
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.7046590109852333,
+          "model_nmae": {
+            "frozen": 0.7170296325165189,
+            "updated": 0.009362952680410768
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7048783901363174,
+            "updated": -0.000219379151084019
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.6228294476214212,
+          "model_nmae": {
+            "frozen": 0.6338475873178824,
+            "updated": 0.008497045249773379
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.6230852275568176,
+            "updated": -0.0002557799353963743
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.793575004221331,
+          "model_nmae": {
+            "frozen": 0.8009706970778147,
+            "updated": 0.00600256106953251
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7940058412329531,
+            "updated": -0.0004308370116221528
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "ec11cc3c020294875eb53311c47748e2ea3961206e945abf45e7020d7c84d5b6",
+            "replay": "ec11cc3c020294875eb53311c47748e2ea3961206e945abf45e7020d7c84d5b6"
+          },
+          "2": {
+            "primary": "9f28d36965de22d0ba77ad7c763c3574913a45fa29696f717d8511aef05fafb6",
+            "replay": "9f28d36965de22d0ba77ad7c763c3574913a45fa29696f717d8511aef05fafb6"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "bb0a03393d8318626a554c04566bbe3bf965723a64871b9f6274e54a6d550543",
+          "2": "64c916110bb0d11ffba7c15639541ffd3fc5d3e06d4e49e52ea8bd04ebdb99c6"
+        },
+        "run_spec_sha256": "ba95c206a559b90a745c781190bad959668175d5187cb95dc85d41ef9919a06f",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a",
+          "replay": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "dfc20befd11b152793a5c78cb366ba62d6a486b2989234808ad3079a7c46d44f"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.7836702781834468,
+            "sample_sd": 0.11793402361574011,
+            "sample_variance": 0.013908433926197946
+          },
+          "updated": {
+            "mean": 0.0209998815060582,
+            "sample_sd": 0.010109534229955886,
+            "sample_variance": 0.00010220268234664976
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.7581696869548922,
+            "sample_sd": 0.10586522758589538,
+            "sample_variance": 0.011207446411813423
+          },
+          "updated": {
+            "mean": -0.0003338336291872834,
+            "sample_sd": 5.457350684110148e-05,
+            "sample_variance": 2.97826764893575e-09
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.8326552843467883,
+          "model_nmae": {
+            "frozen": 0.867062226014751,
+            "updated": 0.02814840171469753
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.833027707272736,
+            "updated": -0.0003724229259477567
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.6830164223046217,
+          "model_nmae": {
+            "frozen": 0.7002783303521425,
+            "updated": 0.013851361297418872
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.6833116666370485,
+            "updated": -0.0002952443324268101
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.757835853325705,
+        "sample_sd": 0.10581065407905427,
+        "sample_variance": 0.011195894516637283
+      }
+    },
+    "B02": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": -0.000201726999953869,
+          "model_nmae": {
+            "frozen": 0.07711103776310854,
+            "updated": 0.06430483988005332
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": 0.0007477298055645759,
+            "updated": 0.0005460028056107069
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": -6.858127129520317e-05,
+          "model_nmae": {
+            "frozen": 0.03159192518793289,
+            "updated": 0.025829666846748003
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": 0.00019196773228628145,
+            "updated": 0.00012338646099107828
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.0004947865907196976,
+          "model_nmae": {
+            "frozen": 0.015331387073356248,
+            "updated": 0.011589999952537811
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.0018489581770492203,
+            "updated": -0.0013541715863295226
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.00017770446584495017,
+          "model_nmae": {
+            "frozen": 0.013363597152198824,
+            "updated": 0.010178223835479127
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.0012123547719973277,
+            "updated": -0.0010346503061523776
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.0005554535747066408,
+          "model_nmae": {
+            "frozen": 0.012829755281349189,
+            "updated": 0.009753207259954749
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.0020673955202843847,
+            "updated": -0.0015119419455777439
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.0004783957835801933,
+          "model_nmae": {
+            "frozen": 0.00849856262608948,
+            "updated": 0.00662703505555815
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.001533706781227986,
+            "updated": -0.0010553109976477928
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 2,
+        "updated": 2
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "de89bb4fa3393320d26661498970726a93c63d232291498693350ef65977a527",
+            "replay": "de89bb4fa3393320d26661498970726a93c63d232291498693350ef65977a527"
+          },
+          "2": {
+            "primary": "16b52548c9767aee072df606460204f082f3a35065dffa8c2f2780595a0f191a",
+            "replay": "16b52548c9767aee072df606460204f082f3a35065dffa8c2f2780595a0f191a"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "b5f62aac140982d0522c22c621ffb206cb1f793a4deda49c55b591e33015ee78",
+          "2": "273839f64610b18e190e8ba974cdf55e98e8f4cc55a8eb2409407946b863fa0b"
+        },
+        "run_spec_sha256": "be89416cf028e1febd9d070ef644fc6f8e6812fc6ce4b9f96994509621745650",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a",
+          "replay": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "e113b9cd5fa8f618c0c2c74498f3080d27d09714bb6aaad1b0cfee6a41da845e"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.02645437751400586,
+            "sample_sd": 0.012213642156620337,
+            "sample_variance": 0.00014917305472997349
+          },
+          "updated": {
+            "mean": 0.021380495471721862,
+            "sample_sd": 0.010138289929983706,
+            "sample_variance": 0.00010278492270440902
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.000953786285451343,
+            "sample_sd": 0.00014484612677564422,
+            "sample_variance": 2.0980400441905997e-08
+          },
+          "updated": {
+            "mean": -0.0007144475948509428,
+            "sample_sd": 8.332920686892141e-05,
+            "sample_variance": 6.943756717403499e-09
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.0002828377218241536,
+          "model_nmae": {
+            "frozen": 0.03509072670593799,
+            "updated": 0.028549349030848627
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.0010562079639230074,
+            "updated": -0.0007733702420988538
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.00019583965937664677,
+          "model_nmae": {
+            "frozen": 0.017818028322073732,
+            "updated": 0.014211641912595094
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.0008513646069796786,
+            "updated": -0.0006555249476030318
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.00023933869060040018,
+        "sample_sd": 6.15169199067228e-05,
+        "sample_variance": 3.784331434810148e-09
+      }
+    },
+    "B03": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.05308117701484058,
+          "model_nmae": {
+            "frozen": 0.13942400616995143,
+            "updated": 0.07333490427210176
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.06156523860127831,
+            "updated": -0.008484061586437733
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.03790744465721954,
+          "model_nmae": {
+            "frozen": 0.07810792657885375,
+            "updated": 0.03436964230915412
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.04632403365863458,
+            "updated": -0.008416589001415037
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.07943115078908757,
+          "model_nmae": {
+            "frozen": 0.09875762095853302,
+            "updated": 0.016079869639346715
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.08527519206222599,
+            "updated": -0.005844041273138426
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.034946047524690604,
+          "model_nmae": {
+            "frozen": 0.06091695473325863,
+            "updated": 0.02296323835769328
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.048765712353057135,
+            "updated": -0.013819664828366532
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.06962783873343804,
+          "model_nmae": {
+            "frozen": 0.08604654272896899,
+            "updated": 0.013897609548843143
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.07528418296790418,
+            "updated": -0.005656344234466138
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.03464611643331154,
+          "model_nmae": {
+            "frozen": 0.05877637601037077,
+            "updated": 0.0227371277901081
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.05181152016550928,
+            "updated": -0.017165403732197743
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "131cdf87f205e378692434ba00807e0f17e58c18198af09fc398d3cad3f847c1",
+            "replay": "131cdf87f205e378692434ba00807e0f17e58c18198af09fc398d3cad3f847c1"
+          },
+          "2": {
+            "primary": "6d9ad7cb587f385012157f0064ef89b897ab85e87b7af282a70339b0b889e8a6",
+            "replay": "6d9ad7cb587f385012157f0064ef89b897ab85e87b7af282a70339b0b889e8a6"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "816a6f6565f58df9f7b8c07229334f4941dd90afa88299358d70945cd2e806c1",
+          "2": "d4ab8eb1c859f1886d6fcb2525b6fba77bdbb47c33aa29eb8eefb22a247c4015"
+        },
+        "run_spec_sha256": "8c04361344bdbc4c9cc31ee7a1ef725ae9e3c95aaa5c75fe8fc7816a5b29e8a4",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a",
+          "replay": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "6aae5d7281688d69a8a8f415035d2d33bbc76d44bbe82d822692984a889b8a66"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.08700490452998944,
+            "sample_sd": 0.029799109059318672,
+            "sample_variance": 0.0008879869007291682
+          },
+          "updated": {
+            "mean": 0.030563731986207855,
+            "sample_sd": 0.005478280325246561,
+            "sample_variance": 3.0011555321983562e-05
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.06150431330143491,
+            "sample_sd": 0.017730313029473976,
+            "sample_variance": 0.0003143640001231346
+          },
+          "updated": {
+            "mean": -0.009897684109336936,
+            "sample_sd": 0.004576680397868224,
+            "sample_variance": 2.0946003464231247e-05
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.06738005551245539,
+          "model_nmae": {
+            "frozen": 0.10807605661915115,
+            "updated": 0.03443746115343054
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.07404153787713616,
+            "updated": -0.006661482364680768
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.03583320287174056,
+          "model_nmae": {
+            "frozen": 0.06593375244082772,
+            "updated": 0.026690002818985165
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.048967088725733666,
+            "updated": -0.013133885853993103
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.05160662919209798,
+        "sample_sd": 0.0223069934273422,
+        "sample_variance": 0.0004976019557674881
+      }
+    },
+    "B04": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.26338186682979536,
+          "model_nmae": {
+            "frozen": 0.3437875309034459,
+            "updated": 0.06739773919064147
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.2659287633347728,
+            "updated": -0.0025468965049774417
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.05246741722213793,
+          "model_nmae": {
+            "frozen": 0.08526951996875218,
+            "updated": 0.026971263134134157
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.053485627048533005,
+            "updated": -0.0010182098263950765
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.048820319035247396,
+          "model_nmae": {
+            "frozen": 0.06384495581056247,
+            "updated": 0.011778036245216337
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.05036252691425545,
+            "updated": -0.001542207879008049
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.05713382714309686,
+          "model_nmae": {
+            "frozen": 0.07153377478535737,
+            "updated": 0.011392278791385766
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.059382532405155876,
+            "updated": -0.002248705262059017
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.04779823259248664,
+          "model_nmae": {
+            "frozen": 0.060059034152312764,
+            "updated": 0.00973970711313833
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.04929667439124796,
+            "updated": -0.0014984417987613258
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.07431627629634546,
+          "model_nmae": {
+            "frozen": 0.08431655151868706,
+            "updated": 0.008607143435390454
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.07735169567382556,
+            "updated": -0.003035419377480097
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "4cb2c9a9d44cc7fede17fb8416124af54fc9d55f921c6274c7841f83658e42f3",
+            "replay": "4cb2c9a9d44cc7fede17fb8416124af54fc9d55f921c6274c7841f83658e42f3"
+          },
+          "2": {
+            "primary": "77c2972f9c9b88521fbcd90fd4fdedbb8230a4d1c201983ca1d0a2b11aeba589",
+            "replay": "77c2972f9c9b88521fbcd90fd4fdedbb8230a4d1c201983ca1d0a2b11aeba589"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "1edc1853634ad0fed8e39c3fc58a9c46e1cebf66cc0a77ff8167c0a098b286c6",
+          "2": "1618b81d6d0c363dd8a984e065be2aa32f17d7c28a8b28c9fc3b8ca427868fc5"
+        },
+        "run_spec_sha256": "9294a974aaa6b24fa42e4229f83c8b8ed507ba7de2a5b1470c8eb47c9791fc7d",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a",
+          "replay": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "dfd2706bf7f3f6fd9433bf6a58fade019bc311b3644fb02dcfe61b0b3fb41dc1"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.11813522785651961,
+            "sample_sd": 0.053403455843290995,
+            "sample_variance": 0.002851929096006331
+          },
+          "updated": {
+            "mean": 0.022647694651651087,
+            "sample_sd": 0.009886483509063293,
+            "sample_variance": 9.774255617498043e-05
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.09263463662796509,
+            "sample_sd": 0.0413346598134463,
+            "sample_variance": 0.0017085541018933327
+          },
+          "updated": {
+            "mean": -0.001981646774780169,
+            "sample_sd": 0.00016847721405149245,
+            "sample_variance": 2.8384571654552407e-08
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.1200001394858431,
+          "model_nmae": {
+            "frozen": 0.15589717362210703,
+            "updated": 0.029638494182998715
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.12186265488009204,
+            "updated": -0.0018625153942489411
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.061305840220526736,
+          "model_nmae": {
+            "frozen": 0.0803732820909322,
+            "updated": 0.01565689512030346
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.06340661837583814,
+            "updated": -0.0021007781553113967
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.09065298985318491,
+        "sample_sd": 0.04150313702749779,
+        "sample_variance": 0.0017225103831232582
+      }
+    },
+    "B05": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.07364689590130744,
+          "model_nmae": {
+            "frozen": 0.16061795401305112,
+            "updated": 0.0739631332287346
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.082759186444378,
+            "updated": -0.00911229054307057
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.016932170205124365,
+          "model_nmae": {
+            "frozen": 0.05070336617001451,
+            "updated": 0.027940356352410052
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.018919473249795336,
+            "updated": -0.001987303044670971
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.050442992582678946,
+          "model_nmae": {
+            "frozen": 0.06840193509407685,
+            "updated": 0.014712341981299172
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.05491950619776983,
+            "updated": -0.004476513615090884
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.017943120166512762,
+          "model_nmae": {
+            "frozen": 0.03414137289679126,
+            "updated": 0.013190583879403753
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.021990130516589768,
+            "updated": -0.004047010350077004
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.05191600222292471,
+          "model_nmae": {
+            "frozen": 0.06750064987510347,
+            "updated": 0.013063553205490961
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.056738290114038664,
+            "updated": -0.004822287891113957
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.0223866454757716,
+          "model_nmae": {
+            "frozen": 0.03527988840726085,
+            "updated": 0.011500111144538118
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.02831503256239936,
+            "updated": -0.005928387086627761
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "f90f510a15230c0fc85c9c77b48a40bc13f0b4d3d8e5cc780c8f3e1f155d0b5d",
+            "replay": "f90f510a15230c0fc85c9c77b48a40bc13f0b4d3d8e5cc780c8f3e1f155d0b5d"
+          },
+          "2": {
+            "primary": "bfb70d2accc21080d40fc97d9423469775acc8757741558d94e35b594529c5f5",
+            "replay": "bfb70d2accc21080d40fc97d9423469775acc8757741558d94e35b594529c5f5"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "eca07ddbfc6bba5d2c97349787dc31bc412f0d92b0d1c0c7555fcf7f58351e06",
+          "2": "8d758557e18e4406d284b6a3ef21b89d89a2d3d1f35ee725779080cafbb13028"
+        },
+        "run_spec_sha256": "4ece841162a3f723c97920a9b95a7268a42b9d03b44b3710db795b08b47c067b",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a",
+          "replay": "c0ec3585262b774076fa1e8eb855a8fd116257a0e50dac26edea37627bad807a"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "375a83ef92124e932932d5fa27a0b839abe86c0835065ee57a0c07f7e9ad9047"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.06944086107604969,
+            "sample_sd": 0.04157691506700184,
+            "sample_variance": 0.0017286398664886845
+          },
+          "updated": {
+            "mean": 0.025728346631979444,
+            "sample_sd": 0.011574861191584126,
+            "sample_variance": 0.00013397741160444028
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.04394026984749516,
+            "sample_sd": 0.02950811903715714,
+            "sample_variance": 0.0008707290891110357
+          },
+          "updated": {
+            "mean": -0.005062298755108526,
+            "sample_sd": 0.0015199004684693406,
+            "sample_variance": 2.310097434053321e-06
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.05866863023563702,
+          "model_nmae": {
+            "frozen": 0.09884017966074382,
+            "updated": 0.03391300947184158
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.06480566091872883,
+            "updated": -0.006137030683091807
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.01908731194913624,
+          "model_nmae": {
+            "frozen": 0.04004154249135554,
+            "updated": 0.017543683792117307
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.023074878776261486,
+            "updated": -0.003987566827125245
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.03887797109238663,
+        "sample_sd": 0.0279882185686878,
+        "sample_variance": 0.0007833403786486406
+      }
+    },
+    "B06": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.9067750229345445,
+          "model_nmae": {
+            "frozen": 0.9909442912203164,
+            "updated": 0.07116134340276276
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.9130855236516432,
+            "updated": -0.006310500717098724
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.5879602055015287,
+          "model_nmae": {
+            "frozen": 0.620988504478391,
+            "updated": 0.02719745936438215
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.5892046115581718,
+            "updated": -0.0012444060566430687
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.8991147101112066,
+          "model_nmae": {
+            "frozen": 0.9160123769827382,
+            "updated": 0.013651066341432871
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.9025299480864312,
+            "updated": -0.003415237975224583
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.7696348611714099,
+          "model_nmae": {
+            "frozen": 0.7842972823867652,
+            "updated": 0.01165475236448064
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7721460400065637,
+            "updated": -0.00251117883515389
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.9309260702917427,
+          "model_nmae": {
+            "frozen": 0.9459270950529336,
+            "updated": 0.012479930314503104
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.9351647352918688,
+            "updated": -0.0042386650001261
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.8616223174341853,
+          "model_nmae": {
+            "frozen": 0.8719843765382325,
+            "updated": 0.00896892731709605
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.865019520693371,
+            "updated": -0.0033972032591856934
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "4e4648c3d3533a035af00a0ad8d1be72b4fcfe2d396f0b0592f4aaa17514be76",
+            "replay": "4e4648c3d3533a035af00a0ad8d1be72b4fcfe2d396f0b0592f4aaa17514be76"
+          },
+          "2": {
+            "primary": "e8fcd02723758e13a76b033bbd11514a92e8b615a987a1f1005b2ecc5a9ca77c",
+            "replay": "e8fcd02723758e13a76b033bbd11514a92e8b615a987a1f1005b2ecc5a9ca77c"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "638aaa8d500d1b391e2c807de63c6ceca6b86d990ba5bd6bc97d052c8e4d3b57",
+          "2": "23a94da49bf14ec78de4a30302f5ce1eee0a7432dc7200013e9cd0ee47e1a928"
+        },
+        "run_spec_sha256": "f873fe5f782797b42f3c1037069dea626ff32d019d7a448ebec518ab8204e88c",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121",
+            "torchdiffeq": "0.2.5"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "726c7d87ddb2d4dbb43dbdc9900be48006586f6310289883037119310c1765de",
+          "replay": "726c7d87ddb2d4dbb43dbdc9900be48006586f6310289883037119310c1765de"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "fc2bf46b3e7d16eb6f8688751fe9c2fa45e38aa5973d22341a2b0cc9c8e49a8d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "5be2a0890c46c6ff2995db93ac4e7fb545571e98d3c9693ae05f1cea492c3be1"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.8550256544432295,
+            "sample_sd": 0.1356734265996577,
+            "sample_variance": 0.018407278685292704
+          },
+          "updated": {
+            "mean": 0.02418557985077626,
+            "sample_sd": 0.011660473903183725,
+            "sample_variance": 0.00013596665164682868
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.8295250632146749,
+            "sample_sd": 0.12360463056981297,
+            "sample_variance": 0.015278104698299941
+          },
+          "updated": {
+            "mean": -0.0035195319739053446,
+            "sample_sd": 0.0016055131800689394,
+            "sample_variance": 2.5776725713750785e-06
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.9122719344458312,
+          "model_nmae": {
+            "frozen": 0.9509612544186627,
+            "updated": 0.032430780019566244
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.9169267356766477,
+            "updated": -0.00465480123081647
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.739739128035708,
+          "model_nmae": {
+            "frozen": 0.7590900544677962,
+            "updated": 0.01594037968198628
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7421233907527022,
+            "updated": -0.002384262716994219
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.8260055312407696,
+        "sample_sd": 0.12199911738974399,
+        "sample_variance": 0.014883784643876534
+      }
+    },
+    "B07": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.0031367182146267297,
+          "model_nmae": {
+            "frozen": 0.08900197253657433,
+            "updated": 0.07285732943893851
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.011143204967901207,
+            "updated": -0.008006486753274478
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.007110708451887916,
+          "model_nmae": {
+            "frozen": 0.0389870147743515,
+            "updated": 0.026045466709983492
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.007203121854132327,
+            "updated": -9.241340224441091e-05
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": -0.0016921841796319528,
+          "model_nmae": {
+            "frozen": 0.023225735203074385,
+            "updated": 0.021671318852607598
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.009743306306767356,
+            "updated": -0.01143549048639931
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.011558692478323473,
+          "model_nmae": {
+            "frozen": 0.024827381445546335,
+            "updated": 0.010261020116348114
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.012676139065344838,
+            "updated": -0.001117446587021365
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": -0.0028364763960554602,
+          "model_nmae": {
+            "frozen": 0.02042793753455838,
+            "updated": 0.02074331948392604
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.009665577773493576,
+            "updated": -0.012502054169549037
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.011952177939629409,
+          "model_nmae": {
+            "frozen": 0.02046534768692793,
+            "updated": 0.007120037960347384
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.013500491842066436,
+            "updated": -0.001548313902437027
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "45081dc931f290d5f521b14b71c6ea6ba894e97cbad8d7f62364b501a1087b01",
+            "replay": "45081dc931f290d5f521b14b71c6ea6ba894e97cbad8d7f62364b501a1087b01"
+          },
+          "2": {
+            "primary": "9bdec6b21d7fa4218984998663d91e2667de48b06e8c3000b212889dd16800d8",
+            "replay": "9bdec6b21d7fa4218984998663d91e2667de48b06e8c3000b212889dd16800d8"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "109e6260c3072cb62af6cf27b83532511669083e068afe2025063bef3407b42c",
+          "2": "2f3665ee644356a56cc58464487e66d4e1192641c5e6e7a85b9ff8e73161fea0"
+        },
+        "run_spec_sha256": "4cc0d907e4da87af7fe82f63348b9de1da2af3ec07e223077a71423590cd96d3",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121",
+            "torchcde": "0.2.5",
+            "torchdiffeq": "0.2.5"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "4a99a3d3d6eaba79731251d2a8a154e00f51342421dc92212217136f7a32fa54",
+          "replay": "4a99a3d3d6eaba79731251d2a8a154e00f51342421dc92212217136f7a32fa54"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "a234b8250e5ef0c5df8f8e29f7539a7cb13849596df6e98444ed4c5f286ff4a3",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "44b4b69f5809a77719dfc1a80e789ef9798725807e90ebcb9955c10654aff2c3"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.03615589819683881,
+            "sample_sd": 0.011402309300962303,
+            "sample_variance": 0.00013001265739481143
+          },
+          "updated": {
+            "mean": 0.02644974876035852,
+            "sample_sd": 0.01693413331157571,
+            "sample_variance": 0.00028676487101421817
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.01065530696828429,
+            "sample_sd": 0.0006664867288823912,
+            "sample_variance": 4.4420455977635005e-07
+          },
+          "updated": {
+            "mean": -0.005783700883487604,
+            "sample_sd": 0.006879172588460926,
+            "sample_variance": 4.732301550183219e-05
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": -0.0004639807870202295,
+          "model_nmae": {
+            "frozen": 0.044218548424735694,
+            "updated": 0.038423989258490714
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.01018402968272071,
+            "updated": -0.01064801046974094
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.0102071929566136,
+          "model_nmae": {
+            "frozen": 0.02809324796894192,
+            "updated": 0.01447550826222633
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.011126584253847868,
+            "updated": -0.0009193912972342688
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.004871606084796685,
+        "sample_sd": 0.007545659317343317,
+        "sample_variance": 5.6936974533410016e-05
+      }
+    },
+    "B08": {
+      "acquisitions": {
+        "2024-07-30-STE1": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.817594547384909,
+          "model_nmae": {
+            "frozen": 0.9047325966101979,
+            "updated": 0.07413012434227975
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.8268738290415247,
+            "updated": -0.00927928165661572
+          },
+          "persistence_nmae": {
+            "frozen": 0.07785876756867312,
+            "updated": 0.06485084268566403
+          }
+        },
+        "2024-08-08-STE1": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.5940498505783983,
+          "model_nmae": {
+            "frozen": 0.6335477908819587,
+            "updated": 0.03366710069108018
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.6017638979617395,
+            "updated": -0.007714047383341097
+          },
+          "persistence_nmae": {
+            "frozen": 0.03178389292021917,
+            "updated": 0.02595305330773908
+          }
+        },
+        "2024-10-22-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.7260442938630596,
+          "model_nmae": {
+            "frozen": 0.7460599308436764,
+            "updated": 0.01676903645051804
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7325775019473694,
+            "updated": -0.006533208084309752
+          },
+          "persistence_nmae": {
+            "frozen": 0.013482428896307028,
+            "updated": 0.010235828366208288
+          }
+        },
+        "2024-11-27-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.7965166738602047,
+          "model_nmae": {
+            "frozen": 0.8188180278643742,
+            "updated": 0.01929368515329474
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.8066667854841727,
+            "updated": -0.01015011162396799
+          },
+          "persistence_nmae": {
+            "frozen": 0.012151242380201497,
+            "updated": 0.00914357352932675
+          }
+        },
+        "2024-12-23-BEAS2B": {
+          "fold": 1,
+          "model_gain_minus_persistence_gain": 0.7715852383050258,
+          "model_nmae": {
+            "frozen": 0.7893505578870841,
+            "updated": 0.015244225135370512
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7785881981260193,
+            "updated": -0.007002959820993507
+          },
+          "persistence_nmae": {
+            "frozen": 0.010762359761064804,
+            "updated": 0.008241265314377005
+          }
+        },
+        "2025-02-04-BEAS2B": {
+          "fold": 2,
+          "model_gain_minus_persistence_gain": 0.8805477187275946,
+          "model_nmae": {
+            "frozen": 0.8994252382878618,
+            "updated": 0.017484387773316058
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.8924603824430003,
+            "updated": -0.0119126637154057
+          },
+          "persistence_nmae": {
+            "frozen": 0.006964855844861494,
+            "updated": 0.005571724057910357
+          }
+        }
+      },
+      "acquisitions_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "evidence": {
+        "checkpoint_sha256": {
+          "1": {
+            "primary": "481bde9ea203fcb247b5e0e727d4505116cf3ae53db179891ae24097495b8675",
+            "replay": "481bde9ea203fcb247b5e0e727d4505116cf3ae53db179891ae24097495b8675"
+          },
+          "2": {
+            "primary": "4566dfba31bd3f0306deaa1c184fc065de163819e36ce00f40395de2881be5c4",
+            "replay": "4566dfba31bd3f0306deaa1c184fc065de163819e36ce00f40395de2881be5c4"
+          }
+        },
+        "pairwise_identical_fold_sha256": {
+          "1": "4fb44b833c966d58cf4059f2ce4daf4144cefec5fdf295b194ddb17557bfdbb8",
+          "2": "5fc47ddd32b90c858b6df44f5e880c634b593576a38e037b0dde0b5737d682a4"
+        },
+        "rng_policy": "Same explicit NumPy Brownian entropy and Torch seed in both views: base seed + fold + window start + batch offset.",
+        "run_spec_sha256": "8dc76af3cee53da579db046f4e78d595ae394f8c21cf2f745ae5c5436c2a6b29",
+        "runtime": {
+          "cuda": {
+            "allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "cudnn": 8902,
+            "device_name": "NVIDIA H100 80GB HBM3",
+            "version": "12.1"
+          },
+          "deterministic_algorithms": true,
+          "device": "cuda",
+          "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.1.4",
+            "torch": "2.3.1+cu121",
+            "torchsde": "0.2.6",
+            "trampoline": "0.1.2"
+          },
+          "python": "3.10.20",
+          "torch_threads": 1
+        },
+        "runtime_lock_sha256": {
+          "primary": "97b72f0db021796902ef5425e62750d5a9b61cd7f0f3ed8fb38fdffbad4a331d",
+          "replay": "97b72f0db021796902ef5425e62750d5a9b61cd7f0f3ed8fb38fdffbad4a331d"
+        },
+        "scoring_code_sha256": {
+          "prefix_forecast.py": "e580d05c1ce3056c1f10df581cb3ce9cb95a752c05cd3ba7fbef59cd4dc4f0c4",
+          "run_s08_a4.py": "624ca7f1886b396daabde627e891e46d6533aa52bb142d533acafb242859513d",
+          "s02_observation_update.py": "84e7e8cd7c98488e22d61f6360bdaa2dd3400685958dcdedef3036d36417bf64",
+          "s04_a4.py": "eeee01ca0075fa961e8698e6a2f206a15a9c8cd13eb41c23b3b234569be3fe3e",
+          "s08_benchmark.py": "815a50cf690669f3a1382b34e52494f0294f3ddb772bbdfeb47049571cdb64ae",
+          "trajectory_models.py": "daa62929222082b0235c20a6552ba86f6db22cee969962b41c91603f5eb0d11d"
+        },
+        "verification_sha256": "fa7fe6600497f4d52be06e22a4b27ff021ff62288e830bda6592d9e8cda9a036"
+      },
+      "fold_statistics": {
+        "model_nmae": {
+          "frozen": {
+            "mean": 0.7986556903958588,
+            "sample_sd": 0.02082477278243283,
+            "sample_variance": 0.00043367116143995516
+          },
+          "updated": {
+            "mean": 0.02943142659097655,
+            "sample_sd": 0.008414149333658538,
+            "sample_variance": 7.07979090091064e-05
+          }
+        },
+        "persistence_minus_model_nmae": {
+          "frozen": {
+            "mean": -0.7731550991673043,
+            "sample_sd": 0.008755976752588096,
+            "sample_variance": 7.66671288918632e-05
+          },
+          "updated": {
+            "mean": -0.00876537871410563,
+            "sample_sd": 0.0016408113894562485,
+            "sample_variance": 2.6922620157693448e-06
+          }
+        },
+        "persistence_nmae": {
+          "frozen": {
+            "mean": 0.02550059122855452,
+            "sample_sd": 0.012068796029844694,
+            "sample_variance": 0.00014565583760999505
+          },
+          "updated": {
+            "mean": 0.020666047876870916,
+            "sample_sd": 0.010054960723114785,
+            "sample_variance": 0.000101102235143381
+          }
+        }
+      },
+      "folds": {
+        "1": {
+          "model_gain_minus_persistence_gain": 0.7717413598509981,
+          "model_nmae": {
+            "frozen": 0.8133810284469861,
+            "updated": 0.03538112864272277
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7793465097049711,
+            "updated": -0.007605149853972995
+          },
+          "persistence_nmae": {
+            "frozen": 0.034034518742014984,
+            "updated": 0.027775978788749774
+          }
+        },
+        "2": {
+          "model_gain_minus_persistence_gain": 0.7570380810553993,
+          "model_nmae": {
+            "frozen": 0.7839303523447315,
+            "updated": 0.023481724539230326
+          },
+          "persistence_minus_model_nmae": {
+            "frozen": -0.7669636886296375,
+            "updated": -0.009925607574238264
+          },
+          "persistence_nmae": {
+            "frozen": 0.016966663715094053,
+            "updated": 0.013556116964992062
+          }
+        }
+      },
+      "folds_with_lower_model_nmae": {
+        "frozen": 0,
+        "updated": 0
+      },
+      "model_gain_minus_persistence_gain": {
+        "mean": 0.7643897204531986,
+        "sample_sd": 0.010396788142044321,
+        "sample_variance": 0.0001080932036705534
+      }
+    }
+  }
+}

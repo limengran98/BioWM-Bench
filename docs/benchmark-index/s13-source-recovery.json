@@ -1,0 +1,251 @@
+{
+  "analysis_segment_audit": {
+    "audit_script_sha256": "86522de7458bce095341801c7ec4759f194afebdcfdb4e5e86385383314fa571",
+    "counts": {
+      "distinct_analysis_intervals_from_unique_segments": 27,
+      "distinct_movie_roi_pairs_from_unique_segments": 220,
+      "finite_segments": 442,
+      "segments_with_clock_and_ratio_match": 277,
+      "segments_with_clock_match": 325,
+      "segments_with_multiple_source_traces": 0,
+      "segments_with_unique_source_trace": 277,
+      "skipped_ratio_sheets": 0,
+      "workbooks_examined": 75,
+      "workbooks_with_unique_source_trace": 10
+    },
+    "full_audit_sha256": "38913ce7958c2f344f7228d9826edd04189d7daf20a698c94fac2ee4d7996b5e",
+    "matlab_package": {
+      "bytes": 4781530,
+      "download_url": "https://zenodo.org/api/records/6540721/files/Scripts_and_analysis_tools.zip/content",
+      "file": "Scripts_and_analysis_tools.zip",
+      "publisher_checksum": "md5:b07d0d93eb15c7ac6cdbf812dfefe080",
+      "release": "https://doi.org/10.5281/zenodo.6540721",
+      "sha256": "7c02cee415bdc165ec2f254648a6953d45c840c98f27238e87a149d2491340b9"
+    },
+    "max_matched_ratio_residual": 4.999998193255806e-10,
+    "scope": "Publication analysis intervals matched to ratio traces. Segment files lack donor assignments and per-acquisition stimulus switch records.",
+    "thresholds": {
+      "absolute_ratio": 1e-08,
+      "seconds": 0.0005
+    },
+    "uniquely_mapped_segments_by_workbook": {
+      "raw_data/NIS_output_files/AJ_M_Exp2_4.16.21.xlsx": 3,
+      "raw_data/NIS_output_files/Exp1_5.18.21_DiRP_B6F1_DiRN_B6F2_HFD.xlsx": 42,
+      "raw_data/NIS_output_files/Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx": 48,
+      "raw_data/NIS_output_files/Exp1_PWKF_HFD_5.26.21_DiRPF1DiRNF2.xlsx": 50,
+      "raw_data/NIS_output_files/Exp1_PWK_DiRF3_DiRNF4_5.27.21.xlsx": 19,
+      "raw_data/NIS_output_files/Exp1_PWK_M_HFD_5.25.21.xlsx": 41,
+      "raw_data/NIS_output_files/Exp2_5.18.21_DiRP_B6F2_DiRN_B6F3_HFD.xlsx": 24,
+      "raw_data/NIS_output_files/Exp2_AJF_HFD_4.23.21_DiRPAJF3_DIRNAJF4.xlsx": 7,
+      "raw_data/NIS_output_files/Exp2_PWK_DiRF4_DiRNF3_5.27.21.xlsx": 21,
+      "raw_data/NIS_output_files/Exp3_5.18.21_DiRP_B6F3_DiRN_B6F1_HFD.xlsx": 22
+    }
+  },
+  "archive_verification": {
+    "files": [
+      {
+        "bundle_bytes": 123589936,
+        "bundle_member": "raw_data.zip",
+        "bundle_sha256": "a6a08d1577fa41701946590a6f94f327a3a478986b1427b93b5a31b7025afcaa",
+        "bytes": 123435557,
+        "file": "raw_data.zip",
+        "sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+        "upstream_checksum": "sha256:35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+        "zip_members_crc_verified": 94
+      }
+    ],
+    "recovery_url": "https://datadryad.org/api/v2/versions/227048/download",
+    "source": "S13",
+    "status": "acquired",
+    "verified_bytes": 123435557,
+    "verified_files": 1,
+    "verified_utc": "2026-11-29T17:30:48+00:00"
+  },
+  "author_processing_evidence": {
+    "example_xls": {
+      "files": [
+        "Exp1_4.23.21_examples.xls",
+        "Exp2_4.16.21_examples.xls"
+      ],
+      "format": "Derived region summary tables with condition labels in Notes. They lack native acquisition clocks and animal identity columns."
+    },
+    "manual_inputs": {
+      "group_assignment": {
+        "description": "The operator enters group names and the inclusive ROI number ranges.",
+        "lines": [
+          143,
+          163
+        ],
+        "member": "R_scripts/decay_correction_8.R"
+      },
+      "required_inputs": {
+        "description": "Loads the grouped trace export and the separate transitions CSV.",
+        "lines": [
+          51,
+          59
+        ],
+        "member": "R_scripts/for_finding_baselines3_founderpaper.R"
+      },
+      "transition_times": {
+        "description": "The operator enters individual transition times and saves a transitions CSV.",
+        "lines": [
+          208,
+          229
+        ],
+        "member": "R_scripts/decay_correction_8.R"
+      }
+    },
+    "optional_dryad_v9_movie_index": {
+      "bytes": 16930,
+      "metadata_url": "https://datadryad.org/api/v2/files/2613574",
+      "sha256": "a921af1e23219fe7a34a3d02bc1cf2eacf08c0c0b40c6a24447b6317b1fc59bf",
+      "tested_download_http_statuses": {
+        "api_download": 401,
+        "legacy_file_stream": 403,
+        "published_file_stream": 403
+      }
+    },
+    "r_package": {
+      "bytes": 133152,
+      "download_url": "https://zenodo.org/api/records/7776210/files/R_scripts.zip/content",
+      "file": "R_scripts.zip",
+      "publisher_checksum": "md5:f0938ce3d3a932802e1969bad52ffe4e",
+      "release": "https://doi.org/10.5281/zenodo.7776210",
+      "sha256": "2feae2c3b50815cf778119dd624b5e00202f53446ab116b5eb5bed0b51b9d3bb"
+    }
+  },
+  "release": "https://doi.org/10.5061/dryad.j0zpc86jc",
+  "remaining": [
+    "authoritative animal-to-ROI grouping within and across workbooks",
+    "recorded acquisition-stage times and handling of genuine gaps before freezing the scoring protocol"
+  ],
+  "source_id": "S13",
+  "status": "source_audit_pending",
+  "v7_v9_official_file_metadata": {
+    "7": {
+      "bytes": 123435557,
+      "official_file": "https://datadryad.org/api/v2/files/2192543",
+      "sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76"
+    },
+    "9": {
+      "bytes": 123435557,
+      "official_file": "https://datadryad.org/api/v2/files/2613569",
+      "sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76"
+    }
+  },
+  "workbook_audit": {
+    "audit_script_sha256": "75890d8f4ec0cee751a019469199508f20cd927616d2ac8aac72613210a6b571",
+    "checked_utc": "2026-11-29T18:00:51+00:00",
+    "clock_exceptions": [
+      {
+        "bound_rows": 662,
+        "conflicting_bound_duplicates": 0,
+        "conflicting_free_duplicates": 0,
+        "free_rows": 661,
+        "identical_bound_duplicates": 0,
+        "identical_free_duplicates": 0,
+        "only_bound_frame_keys": [
+          [
+            "AJ_F_4.23.21_HFD_002.nd2",
+            8253.492,
+            661.0
+          ]
+        ],
+        "only_free_frame_keys": [],
+        "roi_count": 73,
+        "shared_frame_keys": 661,
+        "workbook": "raw_data/NIS_output_files/Exp2_AJF_HFD_4.23.21_DiRPAJF3_DIRNAJF4.xlsx"
+      },
+      {
+        "bound_rows": 1478,
+        "conflicting_bound_duplicates": 0,
+        "conflicting_free_duplicates": 0,
+        "free_rows": 739,
+        "identical_bound_duplicates": 739,
+        "identical_free_duplicates": 0,
+        "only_bound_frame_keys": [],
+        "only_free_frame_keys": [],
+        "roi_count": 38,
+        "shared_frame_keys": 739,
+        "workbook": "raw_data/NIS_output_files/Exp2_NZOF2_NZOF3_11.10.21.xlsx"
+      }
+    ],
+    "counts": {
+      "indexed_dates": 36,
+      "indexed_workbooks": 75,
+      "movie_labels_shared_across_workbooks": 0,
+      "pairs_with_animal_columns": 0,
+      "pairs_with_identical_time_and_roi_axes": 76,
+      "pairs_with_verified_free_channel_alias": 1,
+      "raw_dual_channel_pairs": 78,
+      "reported_sizes_matched": 0,
+      "sheet_pair_errors": 0,
+      "valid_raw_frame_roi_pairs_on_matching_axes": 3479480,
+      "workbooks": 75
+    },
+    "full_audit_sha256": "192c6c49585bd90fb29229372bcff6893c67fb08e69729bfe13ae11857d59e77",
+    "publisher_indexed_dates": {
+      "2021-04-13": 1,
+      "2021-04-16": 1,
+      "2021-04-19": 1,
+      "2021-04-23": 2,
+      "2021-04-27": 2,
+      "2021-04-30": 3,
+      "2021-05-11": 1,
+      "2021-05-14": 1,
+      "2021-05-18": 3,
+      "2021-05-21": 2,
+      "2021-05-25": 2,
+      "2021-05-26": 2,
+      "2021-05-27": 2,
+      "2021-06-08": 3,
+      "2021-06-09": 4,
+      "2021-06-11": 2,
+      "2021-06-15": 2,
+      "2021-06-17": 2,
+      "2021-07-07": 2,
+      "2021-07-09": 2,
+      "2021-07-16": 2,
+      "2021-07-20": 2,
+      "2021-07-27": 4,
+      "2021-07-29": 3,
+      "2021-09-30": 2,
+      "2021-10-06": 2,
+      "2021-10-27": 2,
+      "2021-11-04": 2,
+      "2021-11-05": 3,
+      "2021-11-10": 2,
+      "2021-11-11": 2,
+      "2022-01-06": 2,
+      "2022-01-11": 2,
+      "2022-01-12": 2,
+      "2022-02-18": 1,
+      "2022-11-13": 2
+    },
+    "raw_clock_steps_over_1_5_median": 7,
+    "reader": "3.1.5",
+    "verified_free_channel_alias": {
+      "cached_ratios_checked": 50248,
+      "clock": {
+        "movies": [
+          {
+            "frames": 1142,
+            "gaps_over_1_5_median": 0,
+            "median_step_seconds": 9.090000000000146,
+            "movie": "Exp2_PWKM7_PWKM6_7.7.21_004.nd2",
+            "nonincreasing_steps": 0,
+            "repeated_frame_ids": 0
+          }
+        ],
+        "rows_without_clock_or_identity": 0
+      },
+      "max_absolute_ratio_residual": 5.000000413701855e-10,
+      "sheets": {
+        "bound": "Fura_bound",
+        "free": "Fura_ratio"
+      },
+      "verified_488_roi_columns": 44,
+      "workbook": "raw_data/NIS_output_files/Exp2_7.7.21_PWKM6DirN_PWKM7DiRP.xlsx"
+    }
+  }
+}

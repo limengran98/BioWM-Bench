@@ -1,0 +1,8 @@
+task,control,rows,model_wins_original,added_wins,added_wins_1pct,added_wins_5pct,old_wins_lost,sources,source_medians_favor_added,median_effect,sign_p,holm_7
+A1,direct_ridge,104,67,47,41,29,17,13,4,-0.031561293244687455,0.266845703125,1.0
+A2,mean_drift,24,0,18,18,18,0,6,4,1.8290492121504967,0.6875,1.0
+A3,151_frame_ridge,3,0,0,0,0,0,1,0,-0.0399619890008466,1.0,1.0
+A4,direct_ridge,80,60,31,26,15,15,10,2,-0.03819942492804779,0.109375,0.65625
+B,affine_control,23,11,23,21,20,11,6,6,1.8316113056260783,0.03125,0.21875
+C,affine_corrected,2,0,2,2,2,0,1,1,2.1480707984177467,1.0,1.0
+D,affine_coverage,2,1,2,2,2,1,1,1,1.587559990015293,1.0,1.0
