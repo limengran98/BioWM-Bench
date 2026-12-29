@@ -1,0 +1,36 @@
+source_id,study,archive_status,planned_bytes,verified_bytes,partial_bytes,verified_files,planned_files,acquisition_scope,formal_acceptance,tasks_with_replayed_methods
+S01,Stimulus-response signaling dynamics characterize macrophage polarization states,acquired,185761152,185761152,0,101,101,版本 1。下载清单实际列出 100 个 XLSX。主包计轨迹和 QC，预计算特征单列。,accepted,"A1,A4"
+S02,The MAPK/ERK channel capacity exceeds 6 bit/hour,acquired,723609060,723609060,0,1,1,Source Data v1.1。,accepted,"A1,A4"
+S03,NF-κB memory coordinates transcriptional responses to dynamic inflammatory stimuli,acquired,14362879,14362879,0,1,1,主包是顺序刺激核心轨迹。其余数值附件含补充实验和派生表，单列为可选包。,pending,
+S04,Optogenetic actuator–ERK biosensor circuits identify MAPK network nodes that shape ERK dynamics,acquired,135132607,135132607,0,1,1,使用版本 2 的 Data.zip。独立 CODEX 附件单列，脚本和其他附件留在记录中。,accepted,"A1,A4"
+S05,Dynamical and combinatorial coding by MAPK p38 and NFκB in the inflammatory response of macrophages,acquired,1871169430,1871169430,0,1,1,作者数值 MAT。,accepted,"A1,A4"
+S06,Single-cell imaging of ERK and Akt activation dynamics and heterogeneity induced by G-protein-coupled receptors,acquired,94717280,94717280,0,6,6,六个图源 ZIP 含数据和脚本。完整逐细胞轨迹覆盖需独立验收。,accepted,"A1,A4"
+S07,"Spatiotemporal NF-κB dynamics encodes the position, amplitude, and duration of local immune inputs",acquired,44984439,44984439,0,1,1,原发布包将数值和代码打在一起。,accepted,"A1,A4"
+S08,Quantifying cancer- and drug-induced changes in Shannon information capacity of RTK signaling,acquired,4531386188,4531386188,0,1,1,作者公共 Source Data ZIP。,accepted,A1
+S09,Deciphering the history of ERK activity from fixed-cell immunofluorescence measurements,acquired,5376715494,5376715494,0,2,2,两个数值 ZIP。分析代码另计，原显微图像按申请持有。,accepted,"A1,A3"
+S10,Six distinct NFκB signaling codons convey discrete information to distinguish stimuli and enable appropriate macrophage responses,acquired,85551133,85551133,0,1,1,"作者公开的 BMDM 轨迹子集。nfkb.mat 包含 27 个实验编号、11,545 条实测轨迹，每条 255 帧。论文整套 12,203 条及重复映射仍待补齐。",pending,
+S11,Frequency modulation of ERK activation dynamics rewires cell fate,acquired,7229951,7229951,0,3,3,三个图源 ZIP 的字节数。覆盖完整逐细胞轨迹或历史配对的程度待核。,pending,
+S12,Entrainment and multi-stability of the p53 oscillator in human cells,unavailable,0,0,0,0,0,,pending,
+S13,Novel regulators of islet function identified from genetic variation in mouse islet Ca2+ oscillations,acquired,123435557,123435557,0,1,1,Dryad v9。基准主包计 ROI 定量 ZIP。四个原始显微电影 TAR 与电影索引单列。,pending,
+S14,Gap junction coupling shapes the encoding of light in the developing retina,acquired,11227960,11227960,0,1,1,Mendeley v2 的神经元记录 MAT。,pending,
+S15,CDK2 activity crosstalk on the ERK kinase translocation reporter can be resolved computationally,acquired,59153272,59153272,0,3,3,公开 QC 样例。三份源测量 MAT 入主包，五份作者校正结果独立列为可选参照。论文的全量轨迹仍未知。,pending,
+M01,"Distributed and dynamic intracellular organization of extracellular information in yeast（Granados et al., PNAS）",acquired,117023876,117023876,0,7,7,爱丁堡仓储页面内的原始 bitstream sizeBytes，七份数值 JSON。,accepted,"A1,A4"
+M02,"Subpopulations of sensorless bacteria drive fitness in fluctuating environments（Julou et al., PLOS Biology）",acquired,111493706,111493706,0,2,2,处理后的实验包和条件表。IDR 原图像按另一口径。,accepted,"A1,A4"
+M03,"Modeling single-cell phenotypes links yeast stress acclimation to transcriptional repression and pre-stress cellular states（Bergen et al., eLife）",acquired,771109,771109,0,2,2,出版社 API 指向的两份 v2 XLSX。,accepted,A1
+M04,"Transcription factor localization dynamics and DNA binding drive distinct promoter interpretations（Sweeney & McClean, Cell Reports）",acquired,9565513867,9565513867,0,79,79,论文主记录的 79 个 MAT。配套协议数据与脚本单列在排除口径，避免把同研究入口相加。,accepted,A2
+M05,"Optogenetic Control Reveals Differential Promoter Interpretation of Transcription Factor Nuclear Translocation Dynamics（Chen, Osimiri et al., Cell Systems）",acquired,7039114265,7039114265,0,14,14,作者发布的 14 个图源和验证 ZIP。包内含不同模态及衍生分析，保留逐文件容量。,accepted,"A1,A4"
+M06,"Yeast cell responses and survival during periodic osmotic stress are controlled by glucose availability（Duveau et al., eLife）",acquired,1755233,1755233,0,1,1,基准主包计 Source Data ZIP，分析代码另计。,pending,
+M07,"Deep model predictive control of gene expression in thousands of single cells（Lugagne et al., Nature Communications）",acquired,357636847,357636847,0,1,1,主包按 V2 首批开环预测口径。闭环处理包和复图附件作为额外归档，权重单列。,accepted,"A1,A4"
+M08,Single-cell phenotypic characteristics of tolerance under recurring antibiotic exposure in Escherichia coli（Kollerová et al.）,incomplete,32971716,0,0,0,12,Dryad v3 文件清单，含单细胞和独立 bulk 表。,pending,
+M09,"候补：Diverse Cell Stimulation Kinetics Identify Predictive Signal Transduction Models（Jashnsaz et al., iScience）",unavailable,0,0,0,0,0,,pending,
+O01,sci-fate：A549 对地塞米松的真实时间响应,acquired,314961920,314961920,0,1,1,父 GEO 归档含 A549 及技术验证附件。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。,accepted,A2
+O02,scNT-seq：KCl 激活神经元与 RNA 追踪实验,acquired,172615680,172615680,0,1,1,父 GEO 归档含神经元与 mESC 等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。,accepted,A2
+O03,RAF1–TCF7 时间分辨 Perturb-seq,acquired,1015881808,1015881808,0,2,2,主包计 GEO 单细胞处理归档和 feature reference。归档已包含 untargeted/合并矩阵与 guide 表。作者 Zenodo 的补充工作区仅记录备选入口。,accepted,"A2,B"
+O04,sci-Plex glia：Ascl1 持续诱导、脉冲撤除与化合物筛选,acquired,1732874240,1732874240,0,1,1,GEO 同一归档含 Timecourse、Pulse 和筛选等子实验。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。,accepted,"A2,B"
+O05,Live-seq：同一细胞前后配对转录组,acquired,11080955,11080955,0,2,2,GEO 处理计数表和配对相关元数据。SRA 原测序单列在本统计范围外。,pending,
+O06,TRAPS-seq：分泌时间记录与 RNA/表面蛋白联合读出,acquired,89958400,89958400,0,1,1,GEO 归档带两组实验的多模态文库。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。,accepted,A2
+O07,PerturbSci-Kinetics：遗传扰动下全量/新生 RNA 联合数据,acquired,540948480,540948480,0,1,1,GEO 归档带全量、新生 RNA 及 sgRNA 等处理表。 文件名带 RAW.tar，文件体量口径是 GEO 处理附件。,accepted,B
+O08,ComboSciPlex：新生成的单药与组合药物终点数据,acquired,361604778,361604778,0,3,3,三份独立处理附件。,accepted,B
+O09,Tahoe-100M：大规模跨肿瘤细胞背景的药物扰动图谱,acquired,339946739020,339946739020,0,3395,3395,Pinned complete public single-cell Parquet and seven shared metadata files.,accepted,"B,C,D"
+O10,Parse 10M / Human Cytokine Dictionary：供体×细胞因子响应,acquired,44367603521,44367603521,0,1,1,Published 2026-02-03 full cell-level H5AD archive.,accepted,B
+O11,Perturb-CITE-seq：患者肿瘤模型的 RNA/蛋白与免疫条件,acquired,1483642793,1483642793,0,2,2,使用 scPerturb v1.3 的 RNA 与蛋白 H5AD 作预算。v1.0 的两份文件哈希相同，合并计数。Broad 原发布清单未拿到字节数，受控原始测序未计。,pending,

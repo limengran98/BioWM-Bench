@@ -1,0 +1,280 @@
+{
+  "folds": {
+    "plate1": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "a2c32df1ec6cc927aecaa035eaf58fe816f3bb5767d6d0a06b1a1af95be95167",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.923791019652452,
+          "budget_1": 8.212374385781537,
+          "budget_auc": 8.568082702716994
+        },
+        "matched_vehicle": {
+          "budget_0": 1.1301925255352196,
+          "budget_1": 1.8443628640202037,
+          "budget_auc": 1.4872776947777115
+        }
+      },
+      "support_plate": "plate13"
+    },
+    "plate10": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "62454446437604f9b9c833246bbf4387e58d719667dccd5812e07b983cf63f82",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.331536665933928,
+          "budget_1": 8.873278676907384,
+          "budget_auc": 8.602407671420657
+        },
+        "matched_vehicle": {
+          "budget_0": 1.1513811952505857,
+          "budget_1": 1.7484644246253256,
+          "budget_auc": 1.4499228099379557
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate11": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "3a978a1e5b72376982aea8db84e9e0eefcd38c53a1f55edcc411a550031bc8e9",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.63784105049631,
+          "budget_1": 8.647202679664957,
+          "budget_auc": 8.642521865080633
+        },
+        "matched_vehicle": {
+          "budget_0": 1.2292654677511907,
+          "budget_1": 1.8765483295284437,
+          "budget_auc": 1.5529068986398173
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate12": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "8b9a31d06ae8ab0c5f9aafb1e846454dff910f24ac67d17555f236dc93519721",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 7.678813850181458,
+          "budget_1": 8.753504944744547,
+          "budget_auc": 8.216159397463002
+        },
+        "matched_vehicle": {
+          "budget_0": 1.0813205528223824,
+          "budget_1": 1.7543671882845024,
+          "budget_auc": 1.4178438705534424
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate13": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "92eb7514cd8c32f7374a8506fc163c1e522a1509af25a427fd0bb2dc5263b685",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 7.830722881314815,
+          "budget_1": 8.786902632981654,
+          "budget_auc": 8.308812757148235
+        },
+        "matched_vehicle": {
+          "budget_0": 1.235394240948385,
+          "budget_1": 2.472993380222939,
+          "budget_auc": 1.8541938105856621
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate14": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "5e07325a37630169957720806693135efdc140a2555691c666e265f5d6058c0a",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.875391846831022,
+          "budget_1": 9.781384999601396,
+          "budget_auc": 9.328388423216209
+        },
+        "matched_vehicle": {
+          "budget_0": 1.3745106002305438,
+          "budget_1": 1.906457150817042,
+          "budget_auc": 1.640483875523793
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate2": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "3f0bb9d53ecd7278eebedea584a8e257f2e6b8dd1d717405faf7623954c72215",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.325716501593076,
+          "budget_1": 7.8295924161445924,
+          "budget_auc": 8.077654458868835
+        },
+        "matched_vehicle": {
+          "budget_0": 1.1732889999719749,
+          "budget_1": 2.1190495799618208,
+          "budget_auc": 1.6461692899668978
+        }
+      },
+      "support_plate": "plate13"
+    },
+    "plate3": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "40920333c8942dc6c44efbf7f974d9be2fc329b797271ef482ff297c7f980be4",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 9.073022927863663,
+          "budget_1": 9.118336467427115,
+          "budget_auc": 9.095679697645389
+        },
+        "matched_vehicle": {
+          "budget_0": 1.822088362228981,
+          "budget_1": 2.403364558886098,
+          "budget_auc": 2.1127264605575395
+        }
+      },
+      "support_plate": "plate13"
+    },
+    "plate4": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "245c534e3d630ab68c7e7ce2f50f1b54a802b7d38cdfab5fe01b8754bdad9b1f",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 7.928400536399742,
+          "budget_1": 8.788512715991168,
+          "budget_auc": 8.358456626195455
+        },
+        "matched_vehicle": {
+          "budget_0": 1.2045475592786696,
+          "budget_1": 1.8370438376541485,
+          "budget_auc": 1.520795698466409
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate5": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "587c6297f8a05e5dc7eaa7e47409396512c1695d9eaa06fb1b1e5bfe1d348ee8",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.21477486141806,
+          "budget_1": 8.492736330869194,
+          "budget_auc": 8.353755596143628
+        },
+        "matched_vehicle": {
+          "budget_0": 1.1799753339110859,
+          "budget_1": 1.7995802715667955,
+          "budget_auc": 1.4897778027389408
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate6": {
+      "conditions": 1,
+      "frozen_run_spec_sha256": "eb3248b7d39f695a4fae60fd3b7c9a9fed980409a3e578833911fb24aa0be075",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 7.51079743420096,
+          "budget_1": 8.199665744514084,
+          "budget_auc": 7.855231589357522
+        },
+        "matched_vehicle": {
+          "budget_0": 1.0871950118611902,
+          "budget_1": 1.6612577401401716,
+          "budget_auc": 1.374226376000681
+        }
+      },
+      "support_plate": "plate3"
+    },
+    "plate7": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "74b49af19c53f134f4bc6df6ea4055381e45503d4c5d2b9f764b14ff39b820ce",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 9.445862278157554,
+          "budget_1": 9.112501810044705,
+          "budget_auc": 9.27918204410113
+        },
+        "matched_vehicle": {
+          "budget_0": 1.483782917886053,
+          "budget_1": 2.025607732446727,
+          "budget_auc": 1.7546953251663902
+        }
+      },
+      "support_plate": "plate13"
+    },
+    "plate8": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "09672eedb58b6117cd249d14891b9783327c2377fb7a5ac1b2c645c4dc3bb3fd",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.643954375612735,
+          "budget_1": 8.391128076373539,
+          "budget_auc": 8.517541225993137
+        },
+        "matched_vehicle": {
+          "budget_0": 1.2565859958072978,
+          "budget_1": 2.1824233466768383,
+          "budget_auc": 1.719504671242068
+        }
+      },
+      "support_plate": "plate13"
+    },
+    "plate9": {
+      "conditions": 2,
+      "frozen_run_spec_sha256": "df66c56716957f70f5a7ca5a60e6d21c744a0b2ff0f832d20602a1663d684936",
+      "groups": 16,
+      "scores": {
+        "matched_training_mean": {
+          "budget_0": 8.568891453859825,
+          "budget_1": 9.077912819525526,
+          "budget_auc": 8.823402136692675
+        },
+        "matched_vehicle": {
+          "budget_0": 1.2106289395945165,
+          "budget_1": 2.1887804187975792,
+          "budget_auc": 1.699704679196048
+        }
+      },
+      "support_plate": "plate3"
+    }
+  },
+  "frozen_membership_sha256": "e2dc8ae49c2af088681c3520ceb9bf41201b0a608af21bae03451b8e785e3f8c",
+  "plates_where_vehicle_has_lower_auc": 14,
+  "query_groups": 224,
+  "query_plates": 14,
+  "source": "O09",
+  "status": "h100_plate_replays_verified",
+  "summary": {
+    "matched_training_mean": {
+      "median_plate_budget_auc": 8.542811964355066,
+      "plate_macro_budget_0": 8.427822691679685,
+      "plate_macro_budget_1": 8.718931050040814,
+      "plate_macro_budget_auc": 8.57337687086025,
+      "plates_improved_after_support": 4
+    },
+    "matched_vehicle": {
+      "median_plate_budget_auc": 1.5966953870818053,
+      "plate_macro_budget_0": 1.2585826930770054,
+      "plate_macro_budget_1": 1.9871643445449025,
+      "plate_macro_budget_auc": 1.622873518810954,
+      "plates_improved_after_support": 0
+    }
+  },
+  "task": "B",
+  "variant": "known_condition_plate_pilot_v1"
+}

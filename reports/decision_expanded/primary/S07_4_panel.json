@@ -1,0 +1,30 @@
+{
+  "signature": {
+    "source": "S07",
+    "fold": 4,
+    "lane": "primary",
+    "models": [
+      "B03",
+      "B04",
+      "B05"
+    ],
+    "protocol": "3c9795e5246d787704a6fc89b01a0b2ed07ab877839fd01867895216f203ce25",
+    "engine": "a452fba9734b9ff5046d72cbaea10969ee0abaad5d13633eb143a1997931a219",
+    "helper": "70155e820d77c5455661125f299bcda920b6b3279a4c5780cc82367726486f2b",
+    "baseline": "1944810cf27b6f51a9dd6a84a1ccd0ece8ff2eb3d54d6fd2f0a39c53887ab613",
+    "device": "NVIDIA H100 80GB HBM3",
+    "torch": "2.3.1+cu121",
+    "cuda": "12.1"
+  },
+  "weights": {
+    "B03": "7e81031d4d3ade5deedf53b58baeefb0dce809639cfa8e672224f54fb16cbf40",
+    "B04": "771c00a35eb92c6e788c0f8a578fa46335d3957d4424cdd7ca33a800af1e3b69",
+    "B05": "6787794751f41bc979b18ceff061484562cbfd58c92c56536f26f3cfceb491e5"
+  },
+  "seed": 20261925,
+  "scores": "4e25fb88af29846b57ded423bd5bf62970dd569dd0889ed3c3d0df467b524701",
+  "cde_refinement": [],
+  "cells": 43633,
+  "rows": 348,
+  "seconds": 0.621
+}

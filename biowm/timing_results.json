@@ -1,0 +1,578 @@
+[
+  {
+    "result_id": "H001",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B01",
+    "method": "ARX",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.03981677511970773,
+        "model_sample_sd": 0.013882710357372475,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": -0.3169248466431472,
+        "paired_advantage_sample_sd": 0.08463560013935968
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.03981677511970773,
+        "model_sample_sd": 0.013882710357372475,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.6576864746547633,
+        "paired_advantage_sample_sd": 0.048775075083106474
+      }
+    }
+  },
+  {
+    "result_id": "H002",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B02",
+    "method": "受控线性高斯状态空间模型",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.38117632309217986,
+        "model_sample_sd": 0.09900610534294278,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.024434701329324942,
+        "paired_advantage_sample_sd": 0.11411201834577689
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.38117632309217986,
+        "model_sample_sd": 0.09900610534294278,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.3163269266822912,
+        "paired_advantage_sample_sd": 0.10590890488319187
+      }
+    }
+  },
+  {
+    "result_id": "H003",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B03",
+    "method": "GRU",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.5286724375445869,
+        "model_sample_sd": 0.09827045940396228,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.17193081578173203,
+        "paired_advantage_sample_sd": 0.1369893314948939
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.5286724375445869,
+        "model_sample_sd": 0.09827045940396228,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.16883081222988408,
+        "paired_advantage_sample_sd": 0.0817022223674295
+      }
+    }
+  },
+  {
+    "result_id": "H004",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B04",
+    "method": "TCN",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.4744608196238494,
+        "model_sample_sd": 0.11034252507618929,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.11771919786099451,
+        "paired_advantage_sample_sd": 0.0819478890791874
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.4744608196238494,
+        "model_sample_sd": 0.11034252507618929,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.2230424301506216,
+        "paired_advantage_sample_sd": 0.11776893567522935
+      }
+    }
+  },
+  {
+    "result_id": "H005",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B05",
+    "method": "Transformer",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.3715599854977755,
+        "model_sample_sd": 0.07001173876522876,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.014818363734920592,
+        "paired_advantage_sample_sd": 0.021258372107945112
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.3715599854977755,
+        "model_sample_sd": 0.07001173876522876,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.3259432642766955,
+        "paired_advantage_sample_sd": 0.07569869169625267
+      }
+    }
+  },
+  {
+    "result_id": "H006",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B06",
+    "method": "Latent ODE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.5372423512068495,
+        "model_sample_sd": 0.04738497455216689,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.18050072944399462,
+        "paired_advantage_sample_sd": 0.109950540510026
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.5372423512068495,
+        "model_sample_sd": 0.04738497455216689,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.1602608985676215,
+        "paired_advantage_sample_sd": 0.0452994302579677
+      }
+    }
+  },
+  {
+    "result_id": "H007",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B07",
+    "method": "Neural CDE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.4068239234286235,
+        "model_sample_sd": 0.07130940696630315,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.050082301665768617,
+        "paired_advantage_sample_sd": 0.041920392673837986
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.4068239234286235,
+        "model_sample_sd": 0.07130940696630315,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.2906793263458475,
+        "paired_advantage_sample_sd": 0.08735223968864754
+      }
+    }
+  },
+  {
+    "result_id": "H008",
+    "task": "H",
+    "source_id": "S02",
+    "source_name": "Zenodo 7808385",
+    "method_id": "B08",
+    "method": "Latent SDE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one image per field",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 5,
+        "control": "fixed",
+        "model_mean": 0.5180403916863024,
+        "model_sample_sd": 0.06271892832177917,
+        "control_mean": 0.3567416217628549,
+        "control_sample_sd": 0.08042913570257525,
+        "paired_advantage_mean": 0.1612987699234475,
+        "paired_advantage_sample_sd": 0.09554759939212977
+      },
+      "schedule": {
+        "test_groups": 5,
+        "control": "schedule",
+        "model_mean": 0.5180403916863024,
+        "model_sample_sd": 0.06271892832177917,
+        "control_mean": 0.697503249774471,
+        "control_sample_sd": 0.03994440732355845,
+        "paired_advantage_mean": -0.17946285808816861,
+        "paired_advantage_sample_sd": 0.04130405582225702
+      }
+    }
+  },
+  {
+    "result_id": "H009",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B01",
+    "method": "ARX",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.43646028422255495,
+        "model_sample_sd": 0.08303766510405666,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.4739860458224983,
+        "paired_advantage_sample_sd": 0.08372409280434354
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.43646028422255495,
+        "model_sample_sd": 0.08303766510405666,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.47477516827828736,
+        "paired_advantage_sample_sd": 0.0839948957563776
+      }
+    }
+  },
+  {
+    "result_id": "H010",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B02",
+    "method": "受控线性高斯状态空间模型",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.5990262758790139,
+        "model_sample_sd": 0.10251388041003426,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.31142005416603935,
+        "paired_advantage_sample_sd": 0.10944955206324566
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.5990262758790139,
+        "model_sample_sd": 0.10251388041003426,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.31220917662182845,
+        "paired_advantage_sample_sd": 0.10316671995047684
+      }
+    }
+  },
+  {
+    "result_id": "H011",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B03",
+    "method": "GRU",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.6423480638427548,
+        "model_sample_sd": 0.1409752478507681,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.26809826620229854,
+        "paired_advantage_sample_sd": 0.13658267902898935
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.6423480638427548,
+        "model_sample_sd": 0.1409752478507681,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.26888738865808764,
+        "paired_advantage_sample_sd": 0.13942356146817797
+      }
+    }
+  },
+  {
+    "result_id": "H012",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B04",
+    "method": "TCN",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.7968867498288091,
+        "model_sample_sd": 0.04532955839192502,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.11355958021624413,
+        "paired_advantage_sample_sd": 0.05177814710368583
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.7968867498288091,
+        "model_sample_sd": 0.04532955839192502,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.11434870267203323,
+        "paired_advantage_sample_sd": 0.04578979549578787
+      }
+    }
+  },
+  {
+    "result_id": "H013",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B05",
+    "method": "Transformer",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.6819977958154796,
+        "model_sample_sd": 0.16870439209064256,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.2284485342295737,
+        "paired_advantage_sample_sd": 0.17708034765887187
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.6819977958154796,
+        "model_sample_sd": 0.16870439209064256,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.2292376566853628,
+        "paired_advantage_sample_sd": 0.16998990879613143
+      }
+    }
+  },
+  {
+    "result_id": "H014",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B06",
+    "method": "Latent ODE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.8012004219512217,
+        "model_sample_sd": 0.054151418873603384,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.10924590809383157,
+        "paired_advantage_sample_sd": 0.0459951640200884
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.8012004219512217,
+        "model_sample_sd": 0.054151418873603384,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.11003503054962067,
+        "paired_advantage_sample_sd": 0.05249102886876138
+      }
+    }
+  },
+  {
+    "result_id": "H015",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B07",
+    "method": "Neural CDE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.6673355728342459,
+        "model_sample_sd": 0.07009707769809734,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.2431107572108073,
+        "paired_advantage_sample_sd": 0.06763498563914482
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.6673355728342459,
+        "model_sample_sd": 0.07009707769809734,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.2438998796665964,
+        "paired_advantage_sample_sd": 0.07045489342145159
+      }
+    }
+  },
+  {
+    "result_id": "H016",
+    "task": "H",
+    "source_id": "M03",
+    "source_name": "eLife 82017",
+    "method_id": "B08",
+    "method": "Latent SDE",
+    "setting": "Measurement timing",
+    "regime": "timing",
+    "budget": "one frame per colony and channel",
+    "metric": "peak capture fraction",
+    "higher_is_better": true,
+    "primary_series": "fixed",
+    "series": {
+      "fixed": {
+        "test_groups": 3,
+        "control": "fixed",
+        "model_mean": 0.6831071665420448,
+        "model_sample_sd": 0.10089609319320433,
+        "control_mean": 0.9104463300450533,
+        "control_sample_sd": 0.008518839782463433,
+        "paired_advantage_mean": -0.22733916350300845,
+        "paired_advantage_sample_sd": 0.10513172938953898
+      },
+      "schedule": {
+        "test_groups": 3,
+        "control": "schedule",
+        "model_mean": 0.6831071665420448,
+        "model_sample_sd": 0.10089609319320433,
+        "control_mean": 0.9112354525008424,
+        "control_sample_sd": 0.001729473665297615,
+        "paired_advantage_mean": -0.22812828595879756,
+        "paired_advantage_sample_sd": 0.10238473220617905
+      }
+    }
+  }
+]

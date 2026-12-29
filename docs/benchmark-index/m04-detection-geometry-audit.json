@@ -1,0 +1,192 @@
+{
+  "a2_qc": {
+    "a2_spec_sha256": "9a906ff4636e923feae84068a733989a61455b338aae54b14e928c18dc53f7d5",
+    "clock_audit_sha256": "e74550f4bdd86b0f2479554c7795aac22166e9cdf5150a92378194837dd4cd81",
+    "first_frame": 1,
+    "first_frame_flagged_wells": {
+      "20210720_2/H08/1": {
+        "key": "20210720_2/H08/1/1",
+        "minute": -7.886874542994301,
+        "qc_excluded": 31,
+        "rows": 31,
+        "valid": 0
+      },
+      "20210722_3/H10/1": {
+        "key": "20210722_3/H10/1/1",
+        "minute": -7.658104692993561,
+        "qc_excluded": 20,
+        "rows": 20,
+        "valid": 0
+      }
+    },
+    "first_frame_flags_could_change_well_eligibility": [],
+    "frozen_query_counts": {
+      "1": 143,
+      "2": 218
+    },
+    "frozen_training_case_counts": {
+      "1": 654,
+      "2": 435
+    },
+    "frozen_wells": 200,
+    "minimum_population": 32,
+    "other_flagged_frames_by_frame_number": {
+      "13": 1,
+      "17": 2,
+      "21": 3,
+      "25": 6,
+      "37": 6,
+      "49": 1
+    },
+    "query_count_bounds_without_flags": {
+      "lower": {
+        "1": 146,
+        "2": 222
+      },
+      "upper": {
+        "1": 146,
+        "2": 222
+      }
+    },
+    "training_case_count_bounds_without_flags": {
+      "lower": {
+        "1": 663,
+        "2": 437
+      },
+      "upper": {
+        "1": 663,
+        "2": 437
+      }
+    }
+  },
+  "benchmark_window_frames": 12,
+  "provenance": {
+    "cell_finder_archive_sha256": "1f6f3f9c1dba3220f9489aaf9a53adf3337c61a04573c503257f248aff29eaf7",
+    "cell_finder_commit": "2b406d1c7bf65bf03ace055503748e6383ea8dac",
+    "coordinate_tracking": "track_cells.m assigns a separate track_ID. The published image-export entry calls detection and measurement, then exports without that tracking call.",
+    "detection_id": "find_cells.m assigns a random permutation across individual detections at line 268.",
+    "frame_qc": "The published aggregation script marks drop_frame using well-level counts after a quadratic detrend over the recorded sequence.",
+    "light_sweep_archive_sha256": "6a580e944af8f764e948483bab28426432fcaf8ce5ccf1af9ab89c19ec677c7e"
+  },
+  "samples": [
+    {
+      "both_centers_finite": 236071,
+      "both_centers_identical": 236071,
+      "detections": 236071,
+      "fields": 32,
+      "file": "20210721_1_yMM1607_pMM0846_pMM0847.mat",
+      "file_sha256": "05c793d6a2a9ad02e56b58b00f2125ed3edb15bc525462813c35eae5e7b950f3",
+      "finite_cell_centers": 236071,
+      "nonempty_adjacent_field_frame_pairs": 2046,
+      "radii_pixels": {
+        "10": {
+          "ambiguous_next": 147,
+          "ambiguous_previous": 148,
+          "candidate_windows_ending_this_frame": 156,
+          "chains_reaching_benchmark_window": 51,
+          "longest_chain_frames": 20,
+          "opportunities": 230352,
+          "unique_links": 49573
+        },
+        "20": {
+          "ambiguous_next": 13893,
+          "ambiguous_previous": 14073,
+          "candidate_windows_ending_this_frame": 1378,
+          "chains_reaching_benchmark_window": 339,
+          "longest_chain_frames": 22,
+          "opportunities": 230352,
+          "unique_links": 89483
+        },
+        "5": {
+          "ambiguous_next": 0,
+          "ambiguous_previous": 0,
+          "candidate_windows_ending_this_frame": 0,
+          "chains_reaching_benchmark_window": 0,
+          "longest_chain_frames": 9,
+          "opportunities": 230352,
+          "unique_links": 15649
+        }
+      }
+    },
+    {
+      "both_centers_finite": 197631,
+      "both_centers_identical": 197631,
+      "detections": 197631,
+      "fields": 32,
+      "file": "20210810_1_yMM1604_pMM0845_pMM1079.mat",
+      "file_sha256": "cf4ff5db9ed088d685166e158924f65fbcadc73b6efda9327525a0d1409df7f5",
+      "finite_cell_centers": 197631,
+      "nonempty_adjacent_field_frame_pairs": 2048,
+      "radii_pixels": {
+        "10": {
+          "ambiguous_next": 168,
+          "ambiguous_previous": 162,
+          "candidate_windows_ending_this_frame": 4767,
+          "chains_reaching_benchmark_window": 755,
+          "longest_chain_frames": 44,
+          "opportunities": 192954,
+          "unique_links": 67366
+        },
+        "20": {
+          "ambiguous_next": 12370,
+          "ambiguous_previous": 12519,
+          "candidate_windows_ending_this_frame": 9047,
+          "chains_reaching_benchmark_window": 1121,
+          "longest_chain_frames": 62,
+          "opportunities": 192954,
+          "unique_links": 103172
+        },
+        "5": {
+          "ambiguous_next": 0,
+          "ambiguous_previous": 0,
+          "candidate_windows_ending_this_frame": 14,
+          "chains_reaching_benchmark_window": 4,
+          "longest_chain_frames": 18,
+          "opportunities": 192954,
+          "unique_links": 27106
+        }
+      }
+    },
+    {
+      "both_centers_finite": 166940,
+      "both_centers_identical": 166940,
+      "detections": 166940,
+      "fields": 32,
+      "file": "20210827_2_yMM1624_pMM0845_pMM1079.mat",
+      "file_sha256": "839b993a0d634da865acdbac4eaa55c5ce7e58aae3ff0a1711111cd553f382d0",
+      "finite_cell_centers": 166940,
+      "nonempty_adjacent_field_frame_pairs": 2048,
+      "radii_pixels": {
+        "10": {
+          "ambiguous_next": 101,
+          "ambiguous_previous": 116,
+          "candidate_windows_ending_this_frame": 4884,
+          "chains_reaching_benchmark_window": 548,
+          "longest_chain_frames": 56,
+          "opportunities": 162706,
+          "unique_links": 54166
+        },
+        "20": {
+          "ambiguous_next": 7221,
+          "ambiguous_previous": 7260,
+          "candidate_windows_ending_this_frame": 8736,
+          "chains_reaching_benchmark_window": 837,
+          "longest_chain_frames": 65,
+          "opportunities": 162706,
+          "unique_links": 87246
+        },
+        "5": {
+          "ambiguous_next": 0,
+          "ambiguous_previous": 0,
+          "candidate_windows_ending_this_frame": 93,
+          "chains_reaching_benchmark_window": 29,
+          "longest_chain_frames": 19,
+          "opportunities": 162706,
+          "unique_links": 22782
+        }
+      }
+    }
+  ],
+  "scope": "Geometry uses adjacent frames without gap filling or intensity. Identity still needs independent evidence. A2 QC bounds case eligibility under flag removal. The audit does not refit methods or rescore targets.",
+  "source": "M04"
+}

@@ -1,0 +1,104 @@
+{
+  "article": "https://link.springer.com/article/10.15252/msb.20156458",
+  "biostudies": "https://www.ebi.ac.uk/biostudies/studies/S-EPMC4670727",
+  "decision": "Figure 1G and Figure 2 are analyses of the same underlying dataset and must remain in the same provenance group. The 422 published Figure 1 workbook columns and 307 reported Figure 2 cells lack a released membership crosswalk. The workbook and PDFs supply no independent acquisition groups or original per-frame donor and FRET measurements.",
+  "figure_1_source_workbook": {
+    "adjacent_equal_value_pairs": 62,
+    "archive_sha256": "75b49684b19ca949301cb58d451c410d34e57e7b4fd0db105e4addbd534ffedc",
+    "archive_url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156458/MediaObjects/44320_2015_BFMSB156458_MOESM8_ESM.zip",
+    "local_cell_ids_reused_across_sheets": 111,
+    "member": "SourceData Fig 1/SourceData_Figure_1E_to_H/SourceData_Figure_1E_to_H.xlsx",
+    "numeric_observations": 83060,
+    "sheets": {
+      "EGF 1ngml,_sustain": {
+        "adjacent_equal_value_pairs": 24,
+        "local_cell_labels": 100,
+        "max_simultaneous_cell_repeats": 12,
+        "minutes_first_last": [
+          -78,
+          240
+        ],
+        "pairs_at_or_after_minute_zero": 12,
+        "pairs_before_minute_zero": 12,
+        "repeated_frame_transition_count": 6,
+        "time_points": 160
+      },
+      "EGF_25ngml_sustain": {
+        "adjacent_equal_value_pairs": 19,
+        "local_cell_labels": 111,
+        "max_simultaneous_cell_repeats": 6,
+        "minutes_first_last": [
+          -78,
+          380
+        ],
+        "pairs_at_or_after_minute_zero": 9,
+        "pairs_before_minute_zero": 10,
+        "repeated_frame_transition_count": 6,
+        "time_points": 230
+      },
+      "NGF 2ngml_ sustain": {
+        "adjacent_equal_value_pairs": 9,
+        "local_cell_labels": 100,
+        "max_simultaneous_cell_repeats": 8,
+        "minutes_first_last": [
+          -78,
+          240
+        ],
+        "pairs_at_or_after_minute_zero": 0,
+        "pairs_before_minute_zero": 9,
+        "repeated_frame_transition_count": 2,
+        "time_points": 160
+      },
+      "NGF_50ngml_sustain": {
+        "adjacent_equal_value_pairs": 10,
+        "local_cell_labels": 111,
+        "max_simultaneous_cell_repeats": 8,
+        "minutes_first_last": [
+          -78,
+          380
+        ],
+        "pairs_at_or_after_minute_zero": 10,
+        "pairs_before_minute_zero": 0,
+        "repeated_frame_transition_count": 3,
+        "time_points": 230
+      }
+    },
+    "tracks_complete": 422,
+    "tracks_distinct": 422,
+    "workbook_sha256": "cc78e31dad880c99d4b0ed1c480f6df6ef845bf01390ce357f76a908d927914e"
+  },
+  "figure_2": {
+    "normalization_correction_confirmed_for_expanded_view_2_pdf_page": 6,
+    "reported_cell_count": 307,
+    "reported_cell_count_appendix_pdf_page": 7,
+    "same_figure_1g_and_2_dataset_author_response_pdf_page": 11
+  },
+  "pdfs": {
+    "appendix": {
+      "bytes": 2300086,
+      "embedded_files": 0,
+      "pages": 17,
+      "sha256": "33e3d8baa6f78c9541f25ed0062a4e9ca86c2f1920d36ca8879669f35dbd82d3",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156458/MediaObjects/44320_2015_BFMSB156458_MOESM1_ESM.pdf"
+    },
+    "expanded-view figures": {
+      "bytes": 1579745,
+      "embedded_files": 0,
+      "pages": 6,
+      "sha256": "92d8a3bf68d66d0f2426e03225d8f6667164fa3aa8891c7e5e1b99536f2d524f",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156458/MediaObjects/44320_2015_BFMSB156458_MOESM2_ESM.pdf"
+    },
+    "review history": {
+      "bytes": 292774,
+      "embedded_files": 0,
+      "pages": 12,
+      "sha256": "5a2e6c78dfa0bebcba4fbb042812005720bb085034c75c55afc80d5c29ab2fbf",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156458/MediaObjects/44320_2015_BFMSB156458_MOESM7_ESM.pdf"
+    }
+  },
+  "source": "S11",
+  "supported_scope": [
+    "Adjacent exact equality at the published numeric precision.",
+    "No interpretation of repeated values as imputation without original frames."
+  ]
+}

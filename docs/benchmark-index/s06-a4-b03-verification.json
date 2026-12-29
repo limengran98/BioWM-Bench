@@ -1,0 +1,80 @@
+{
+  "a1_fitting_device": "cuda",
+  "folds": {
+    "1": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 63124,
+      "scores": {
+        "B03": {
+          "frozen": 0.5766116662656545,
+          "update_gain": 0.2902274368063291,
+          "updated": 0.2863842294593254
+        },
+        "persistence": {
+          "frozen": 0.35122726895466183,
+          "update_gain": 0.05962318799941424,
+          "updated": 0.2916040809552476
+        }
+      }
+    },
+    "2": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 81124,
+      "scores": {
+        "B03": {
+          "frozen": 0.44144659328418273,
+          "update_gain": 0.22935443573461875,
+          "updated": 0.21209215754956398
+        },
+        "persistence": {
+          "frozen": 0.3380823744714222,
+          "update_gain": 0.08062735548582772,
+          "updated": 0.2574550189855945
+        }
+      }
+    },
+    "3": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 102280,
+      "scores": {
+        "B03": {
+          "frozen": 0.5850521098406625,
+          "update_gain": 0.3302707198218696,
+          "updated": 0.25478139001879285
+        },
+        "persistence": {
+          "frozen": 0.40052805463704755,
+          "update_gain": 0.10732327267024117,
+          "updated": 0.2932047819668064
+        }
+      }
+    },
+    "4": {
+      "a1_revealed_max_abs_difference": 0.0,
+      "scored_windows": 52352,
+      "scores": {
+        "B03": {
+          "frozen": 0.3938157148074938,
+          "update_gain": 0.14488602578087661,
+          "updated": 0.24892968902661716
+        },
+        "persistence": {
+          "frozen": 0.3949806719053575,
+          "update_gain": 0.10768612805170369,
+          "updated": 0.2872945438536538
+        }
+      }
+    }
+  },
+  "mean_revealed_persistence_minus_model": 0.03184273992675072,
+  "method": "B03",
+  "reference_receipt_sha256": "ec47a2a423b7ec77cb50c7e9286d6e450d55ba3cc26b7d015318afde18fa560c",
+  "revealed_difference_sample_sd": 0.018050067754475933,
+  "run_spec_sha256": "b268186761a2c7e596f4f56186f1beced99bafdcc36a6ba47de17ce453f575d7",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "source": "S06",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "figure3_origin_frame_reveal",
+  "wins_after_reveal": 4
+}

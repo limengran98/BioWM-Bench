@@ -1,0 +1,100 @@
+{
+  "B05_folds_below_persistence": 7,
+  "baseline_protocol_sha256": "d7a3ad48e267d38949ab131254c2ee3c41241c437407e7fd744e87c4e987a1ca",
+  "fold_statistics": {
+    "B05": {
+      "mean": 0.06418382090874346,
+      "sample_sd": 0.010253788789728723,
+      "sample_variance": 0.00010514018454436643
+    },
+    "persistence": {
+      "mean": 0.08006562162446185,
+      "sample_sd": 0.010776865462340317,
+      "sample_variance": 0.00011614082919338359
+    }
+  },
+  "folds": {
+    "1": {
+      "B05": 0.055814546203214,
+      "acquisition": "2022-04-13",
+      "checkpoint_sha256": "ee32de3960a2a76f97940e1c5236078673f45f45eb5636a6e0f2d947a8c8e7f8",
+      "persistence": 0.07571157839266118,
+      "replay_checkpoint_sha256": "ee32de3960a2a76f97940e1c5236078673f45f45eb5636a6e0f2d947a8c8e7f8",
+      "scored_windows": 152064
+    },
+    "2": {
+      "B05": 0.06286973225973651,
+      "acquisition": "2022-04-15",
+      "checkpoint_sha256": "4d35598fada0aaee519cf503b9b9f9cecd8247e71eb5ee87ed30b5a2c18e1278",
+      "persistence": 0.07281883935490285,
+      "replay_checkpoint_sha256": "4d35598fada0aaee519cf503b9b9f9cecd8247e71eb5ee87ed30b5a2c18e1278",
+      "scored_windows": 285177
+    },
+    "3": {
+      "B05": 0.08200483773300545,
+      "acquisition": "2022-04-19",
+      "checkpoint_sha256": "e8d5924041717d61cc9ab411334f25a65d8fad37b5c3aaebc9eca224de9fff83",
+      "persistence": 0.09279114188462118,
+      "replay_checkpoint_sha256": "e8d5924041717d61cc9ab411334f25a65d8fad37b5c3aaebc9eca224de9fff83",
+      "scored_windows": 211191
+    },
+    "4": {
+      "B05": 0.06552580576108724,
+      "acquisition": "2022-04-21",
+      "checkpoint_sha256": "d8d1839a6f143116dc6fdf109290c52407f8eddd94058eeec284cc07c4fa428a",
+      "persistence": 0.08786139868318335,
+      "replay_checkpoint_sha256": "d8d1839a6f143116dc6fdf109290c52407f8eddd94058eeec284cc07c4fa428a",
+      "scored_windows": 303985
+    },
+    "5": {
+      "B05": 0.04951566259545515,
+      "acquisition": "2022-04-22",
+      "checkpoint_sha256": "debe5f80eaee9d84b7ca30a458d9737debeb7a1a26cc307196c3f54aa75805ca",
+      "persistence": 0.06314628303674352,
+      "replay_checkpoint_sha256": "debe5f80eaee9d84b7ca30a458d9737debeb7a1a26cc307196c3f54aa75805ca",
+      "scored_windows": 232848
+    },
+    "6": {
+      "B05": 0.0644259842817354,
+      "acquisition": "2022-04-23",
+      "checkpoint_sha256": "f3c26fff07a465fa22acc11c468f754e57ecef8cc8bb45e074ffd55e0012706e",
+      "persistence": 0.07756876874189302,
+      "replay_checkpoint_sha256": "f3c26fff07a465fa22acc11c468f754e57ecef8cc8bb45e074ffd55e0012706e",
+      "scored_windows": 240758
+    },
+    "7": {
+      "B05": 0.06913017752697044,
+      "acquisition": "2022-04-24",
+      "checkpoint_sha256": "57f57eefc30a22a93ad2bedc66dd7083954067632f32d2a078605f3585203d38",
+      "persistence": 0.09056134127722779,
+      "replay_checkpoint_sha256": "57f57eefc30a22a93ad2bedc66dd7083954067632f32d2a078605f3585203d38",
+      "scored_windows": 194721
+    }
+  },
+  "method": "B05",
+  "paired_improvement": {
+    "mean": 0.015881800715718385,
+    "sample_sd": 0.0052009599951381,
+    "sample_variance": 2.7049984871026904e-05
+  },
+  "primary": "a1-b05-h100-v1",
+  "protocol_sha256": "5a7654d344312e0f31b9de9068212b3b417b9d4659e5da9b71f93ec36fc892f3",
+  "replay": "a1-b05-h100-v1-replay",
+  "replay_matched_folds": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "runtime_lock_sha256": "7d673b2d24911833d4f7fd829fb52360d92300952ea064e6eb373e85810e7693",
+  "source": "M07",
+  "source_file_sha256": {
+    "datasets.zip": "03a788ddeaa08d3b9ef1511208c8c37263cc5bd55af7e9b41f4f3068ab5ab529"
+  },
+  "status": "h100_independent_replay_verified",
+  "task": "A1"
+}

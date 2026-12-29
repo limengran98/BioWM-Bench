@@ -1,0 +1,94 @@
+{
+  "bioproject": "PRJNA826085",
+  "checked_utc": "2026-11-29T15:36:53+00:00",
+  "conclusion": "The four tracing RNA runs share one GEO library, one SRA experiment and one BioSample. The other three runs are the tracing HTO, surface protein and cytokine libraries. Public run metadata does not assign cells to independent tracing acquisitions.",
+  "geo_soft_sha256": "69c9c38a2781b2b31b8941c57a01b5bd5412cd0e4684a0ac0b5cb3540e09a831",
+  "geoseries": "GSE200690",
+  "libraries": {
+    "GSM6042322": {
+      "biosample": "SAMN27548472",
+      "runs": [
+        "SRR18735453",
+        "SRR18735454",
+        "SRR18735455",
+        "SRR18735456"
+      ],
+      "sra_experiment": "SRX14835575",
+      "title": "CD19+ cells-depleted primary lymphocytes, mRNA-derived cDNA"
+    },
+    "GSM6042323": {
+      "biosample": "SAMN27548471",
+      "runs": [
+        "SRR18735452"
+      ],
+      "sra_experiment": "SRX14835576",
+      "title": "CD19+ cells-depleted primary lymphocytes, HTO-derived cDNA"
+    },
+    "GSM6042324": {
+      "biosample": "SAMN27548470",
+      "runs": [
+        "SRR18735451"
+      ],
+      "sra_experiment": "SRX14835577",
+      "title": "CD19+ cells-depleted primary lymphocytes, surface protein marker-derived cDNA"
+    },
+    "GSM6042325": {
+      "biosample": "SAMN27548469",
+      "runs": [
+        "SRR18735446"
+      ],
+      "sra_experiment": "SRX14835579",
+      "title": "CD19+ cells-depleted primary lymphocytes, cytokine-derived cDNA"
+    },
+    "GSM6042326": {
+      "biosample": "SAMN27548468",
+      "runs": [
+        "SRR18735447",
+        "SRR18735448",
+        "SRR18735449",
+        "SRR18735450"
+      ],
+      "sra_experiment": "SRX14835578",
+      "title": "Primary T cells, mRNA-derived cDNA"
+    },
+    "GSM6042327": {
+      "biosample": "SAMN27548467",
+      "runs": [
+        "SRR18735445"
+      ],
+      "sra_experiment": "SRX14835580",
+      "title": "Primary T cells, HTO-derived cDNA"
+    },
+    "GSM6042328": {
+      "biosample": "SAMN27548466",
+      "runs": [
+        "SRR18735444"
+      ],
+      "sra_experiment": "SRX14835581",
+      "title": "Primary T cells, surface protein marker-derived cDNA"
+    },
+    "GSM6042329": {
+      "biosample": "SAMN27548465",
+      "runs": [
+        "SRR18735443"
+      ],
+      "sra_experiment": "SRX14835582",
+      "title": "Primary T cells, cytokine-derived cDNA"
+    }
+  },
+  "populated_run_subject_id": 0,
+  "runinfo_sha256": "9caa4acb2693474083e099a74eddf910a5817a5058bd28c53d8c8a37eab060a0",
+  "runinfo_url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA826085",
+  "source": "O06",
+  "status": "independent_tracing_acquisition_mapping_missing",
+  "task": "A3",
+  "total_library_accessions": 8,
+  "total_runs": 14,
+  "tracing_library_accessions": [
+    "GSM6042326",
+    "GSM6042327",
+    "GSM6042328",
+    "GSM6042329"
+  ],
+  "tracing_runs": 7
+}

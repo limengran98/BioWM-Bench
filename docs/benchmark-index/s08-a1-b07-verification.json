@@ -1,0 +1,24 @@
+{
+  "fold_macro_nmae": 0.02922001675705922,
+  "folds": {
+    "1": {
+      "checkpoint_tensors_match": true,
+      "metrics_sha256": "8af588fb558e35922517952ea9b0a308e998f03d2c20b619eb17b4f5e59924a9",
+      "normalized_mae": 0.04388837692417797,
+      "scored_windows": 5659204
+    },
+    "2": {
+      "checkpoint_tensors_match": true,
+      "metrics_sha256": "9259821a049a7ca958e9c19102ef93f71416523a07e2da3b554f05f584f51a8a",
+      "normalized_mae": 0.01455165658994047,
+      "scored_windows": 7181684
+    }
+  },
+  "method": "B07",
+  "run_spec_sha256": "fbf8da3b19d4cb995fa93ae6a50cb2a81dbf2d2de3ae52bea2bd5fe9a0ebb1c2",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "runtime_lock_sha256": "4a99a3d3d6eaba79731251d2a8a154e00f51342421dc92212217136f7a32fa54",
+  "source": "S08",
+  "status": "h100_primary_replay_verified",
+  "task": "A1"
+}

@@ -1,0 +1,69 @@
+{
+  "baseline_protocol_sha256": "e5dbc437f38f46966a1f6bc2e4fed81049e063f5224c07bfaddcf54e67e99d2e",
+  "conversion": "s09-same-cell-a3-v1",
+  "folds": {
+    "1": {
+      "held_out": "replicate-1",
+      "maximum_heldout_pairs_per_readout": 27508,
+      "minimum_heldout_pairs_per_readout": 26644,
+      "minimum_train_pairs_per_readout": 79245,
+      "readouts": 19,
+      "training": [
+        "replicate-2",
+        "replicate-3"
+      ]
+    },
+    "2": {
+      "held_out": "replicate-2",
+      "maximum_heldout_pairs_per_readout": 40560,
+      "minimum_heldout_pairs_per_readout": 38243,
+      "minimum_train_pairs_per_readout": 67646,
+      "readouts": 19,
+      "training": [
+        "replicate-1",
+        "replicate-3"
+      ]
+    },
+    "3": {
+      "held_out": "replicate-3",
+      "maximum_heldout_pairs_per_readout": 41868,
+      "minimum_heldout_pairs_per_readout": 40680,
+      "minimum_train_pairs_per_readout": 64887,
+      "readouts": 19,
+      "training": [
+        "replicate-1",
+        "replicate-2"
+      ]
+    }
+  },
+  "h100_independent_replay": [
+    "B03",
+    "B05"
+  ],
+  "h100_rescore_max_readout_delta": {
+    "B03": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+    },
+    "B05": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+    }
+  },
+  "method_receipt_sha256": {
+    "B03": "6f12ec21668a2fc94f719a20b18078974fec9dcb85da60b9e6d33936c07fc896",
+    "B05": "4e56df2d82fefb566f1272b4ca2249030ce2badfd60b4f0daf763de57845d3cd"
+  },
+  "paired_cells": 116781,
+  "prefix_frames": 151,
+  "readouts": 19,
+  "scope": "Three cancer-cohort replicate MAT members and author-selected protein readouts",
+  "source": "S09",
+  "source_audit_sha256": "0b8dda26681cac13a186e3529b9d9f58cec9f36f510a0c03cbc25b80eb4c951b",
+  "status": "h100_paired_adapter_verified",
+  "task": "A3",
+  "variant": "fret_to_paired_protein",
+  "wells": 288
+}

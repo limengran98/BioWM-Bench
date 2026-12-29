@@ -1,0 +1,273 @@
+{
+  "author_history": {
+    "commit": "6633d4d468f56031ea197474e09921088d878512",
+    "reachable_commits": 101,
+    "tracked_data_paths": [
+      "data/InfoContent_Updated_VX-ASPC-9_4.csv",
+      "data/Mus_musculus.GRCm38.100_data.annot.txt",
+      "data/g2m.genes.mouse.rds",
+      "data/gene.blacklist.csv",
+      "data/log.foreach.txt",
+      "data/meta.final.csv",
+      "data/mouseGeneTable87_mCherry_EGFP.txt",
+      "data/s.genes.mouse.rds"
+    ],
+    "tracked_paths": 71
+  },
+  "count_matrix_genes": 30452,
+  "distinct_published_pair_columns": 24,
+  "fixed_inputs": {
+    "author_metadata_sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+    "auxiliary_metadata_sha256": "e3db710f40a193ff064af13e7e306a1ec369cd662ffdbfd3d31b6326686385eb",
+    "count_matrix_sha256": "0e8a07d36a4b06bc8ced881bf97114adc2b55681b5ccf00d29e4f80e05107b22",
+    "figure_membership_sha256": "94f411f3da9b9abdccb7d80b73e6effeb2b98c932d1558471cacb946e51fae8b"
+  },
+  "formal_fold_assignment": null,
+  "ordered_aspc_candidates_absent_from_figure": [
+    "141_168"
+  ],
+  "pairs": [
+    {
+      "auxiliary_extraction_ids": [
+        null,
+        null
+      ],
+      "cell_type": "Raw264.7_G9",
+      "geo_accessions": [
+        "GSM6073107",
+        "GSM6073133"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "31_44",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        null,
+        null
+      ],
+      "cell_type": "Raw264.7_G9",
+      "geo_accessions": [
+        "GSM6073121",
+        "GSM6073063"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "19_27",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "NA",
+        "NA"
+      ],
+      "cell_type": "Raw264.7_G9",
+      "geo_accessions": [
+        "GSM6072388",
+        "GSM6072386"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": "20190307",
+      "pair_label": "2_3",
+      "sequencing_run": "NXT0481",
+      "technical_batch": "7"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "7",
+        "NA"
+      ],
+      "cell_type": "Raw264.7_G9",
+      "geo_accessions": [
+        "GSM6072413",
+        "GSM6072505"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": "20190312",
+      "pair_label": "7_12",
+      "sequencing_run": "NXT0481",
+      "technical_batch": "7"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "115",
+        "143"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073061",
+        "GSM6073056"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "115_143",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "118",
+        "142"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073065",
+        "GSM6073093"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "118_142",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "134",
+        "163"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073050",
+        "GSM6073023"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "134_163",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "130",
+        "155"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073080",
+        "GSM6073058"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "130_155",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "128",
+        "153"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073074",
+        "GSM6073134"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "128_153",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "173",
+        "190"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073032",
+        "GSM6073092"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "173_190",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "137",
+        "165"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073048",
+        "GSM6073037"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "137_165",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    },
+    {
+      "auxiliary_extraction_ids": [
+        "139",
+        "167"
+      ],
+      "cell_type": "ASPC",
+      "geo_accessions": [
+        "GSM6073111",
+        "GSM6073130"
+      ],
+      "independent_acquisition_id": null,
+      "metadata_date": null,
+      "pair_label": "139_167",
+      "sequencing_run": "NXT0735",
+      "technical_batch": "9_4"
+    }
+  ],
+  "pairs_with_reported_date": {
+    "20190307": [
+      "2_3"
+    ],
+    "20190312": [
+      "7_12"
+    ]
+  },
+  "sequencing_runs": {
+    "NXT0481": [
+      "2_3",
+      "7_12"
+    ],
+    "NXT0735": [
+      "31_44",
+      "19_27",
+      "115_143",
+      "118_142",
+      "134_163",
+      "130_155",
+      "128_153",
+      "173_190",
+      "137_165",
+      "139_167"
+    ]
+  },
+  "source_id": "O05",
+  "status": "pair_membership_fixed_acquisition_split_pending",
+  "task": "A3",
+  "technical_batches_by_design": {
+    "ASPC/9_4": [
+      "115_143",
+      "118_142",
+      "134_163",
+      "130_155",
+      "128_153",
+      "173_190",
+      "137_165",
+      "139_167"
+    ],
+    "Raw264.7_G9/7": [
+      "2_3",
+      "7_12"
+    ],
+    "Raw264.7_G9/9_4": [
+      "31_44",
+      "19_27"
+    ]
+  },
+  "validated_acquisition_ids": 0
+}

@@ -1,0 +1,39 @@
+{
+  "bioproject": "PRJNA591913",
+  "distinct_sra_accessions": {
+    "BioSample": 1012,
+    "Experiment": 1012,
+    "Run": 1012,
+    "Sample": 1012,
+    "Submission": 1
+  },
+  "ena_first_public_dates": {
+    "2022-05-03": 1012
+  },
+  "geoseries": "GSE141064",
+  "inputs": {
+    "GSE141064_family.soft.gz": {
+      "sha256": "1a693a9f950bf6f99c859361a8da461f75b5f628b22790df7cf10242f6665c83",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141064/soft/GSE141064_family.soft.gz"
+    },
+    "PRJNA591913.ena.tsv": {
+      "sha256": "8a59f1b15d89e7887c480095faf897b67f91ddcef284cb919d896d2d884c73c1",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA591913&result=read_run&fields=run_accession%2Cexperiment_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Ccollection_date%2Cfirst_public%2Clast_updated"
+    },
+    "SRP233365.RunInfo.csv": {
+      "sha256": "cb46ffd65c9af6c1e612b01bd466988b184e73edd6dc6c26b6daf6d44543013f",
+      "url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=SRP233365"
+    }
+  },
+  "joined_geo_libraries": 1012,
+  "ncbi_distinct_load_timestamps": 257,
+  "ncbi_distinct_release_timestamps": 13,
+  "populated_ena_collection_dates": 0,
+  "populated_ncbi_library_names": 0,
+  "populated_ncbi_subject_ids": 0,
+  "scope": "The archival identifiers link libraries and sequencing records. Independent biological acquisition groups and final Figure 4 pair membership still require sample-level provenance.",
+  "source": "O05",
+  "sra_study": "SRP233365",
+  "status": "independent_acquisition_mapping_missing",
+  "task": "A3"
+}

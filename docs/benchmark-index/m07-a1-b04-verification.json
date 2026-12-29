@@ -1,0 +1,93 @@
+{
+  "B04_folds_below_persistence": 5,
+  "baseline_protocol_sha256": "d7a3ad48e267d38949ab131254c2ee3c41241c437407e7fd744e87c4e987a1ca",
+  "fold_statistics": {
+    "B04": {
+      "mean": 0.07436903831395908,
+      "sample_variance": 0.0001181749059494683
+    },
+    "persistence": {
+      "mean": 0.08006562162446185,
+      "sample_variance": 0.00011614082919338359
+    }
+  },
+  "folds": {
+    "1": {
+      "B04": 0.06091797965118852,
+      "acquisition_date": "2022-04-13",
+      "checkpoint_sha256": "7d97fccf8deb8c9a62dcf43a7e39696df2ff39c8ca8a2791a8ebd99d7d123625",
+      "persistence": 0.07571157839266118,
+      "scored_windows": 152064
+    },
+    "2": {
+      "B04": 0.08294854551478079,
+      "acquisition_date": "2022-04-15",
+      "checkpoint_sha256": "82ce788351a4a7b559f4ce3ed627f18441083e6bb67b294b313e1c4b18ae7db2",
+      "persistence": 0.07281883935490285,
+      "scored_windows": 285177
+    },
+    "3": {
+      "B04": 0.0917101502966718,
+      "acquisition_date": "2022-04-19",
+      "checkpoint_sha256": "55b824c7e1d613dbcd8335ef763f8bad42f42544a2a2fb69de9ed3c0cf81dc1c",
+      "persistence": 0.09279114188462118,
+      "scored_windows": 211191
+    },
+    "4": {
+      "B04": 0.07873590742607003,
+      "acquisition_date": "2022-04-21",
+      "checkpoint_sha256": "4ba1733b9f0e12ec703c2cbe87e48cc3e088f67afc62ba43532f1a5c98b622b0",
+      "persistence": 0.08786139868318335,
+      "scored_windows": 303985
+    },
+    "5": {
+      "B04": 0.06492120960239679,
+      "acquisition_date": "2022-04-22",
+      "checkpoint_sha256": "b0893fce6acaab4fc5e8edf1cd2ad29b2e2dd185ee2746bd32caf8deb1b052e1",
+      "persistence": 0.06314628303674352,
+      "scored_windows": 232848
+    },
+    "6": {
+      "B04": 0.06766063575242427,
+      "acquisition_date": "2022-04-23",
+      "checkpoint_sha256": "e0ae7e38e0a715b3036db30f5797a63f2f4ea886f7bf649ec3f320cbbc6763f7",
+      "persistence": 0.07756876874189302,
+      "scored_windows": 240758
+    },
+    "7": {
+      "B04": 0.07368883995418134,
+      "acquisition_date": "2022-04-24",
+      "checkpoint_sha256": "01639bdda2263ea94087fa8398e392619309efbff2e1a55ac1ff851e68da1846",
+      "persistence": 0.09056134127722779,
+      "scored_windows": 194721
+    }
+  },
+  "matched_ordered_folds": 7,
+  "method": "B04",
+  "primary": "a1-b04-h100-v1",
+  "protocol_sha256": "797a12143450c9abe2a783bcb0a3f1961f22d956c41ad56da89ddc00436b771c",
+  "replay": "a1-b04-h100-v1-replay",
+  "runtime": {
+    "cuda": {
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "cudnn": 8902,
+      "device_name": "NVIDIA H100 80GB HBM3",
+      "version": "12.1"
+    },
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.3.1+cu121"
+    },
+    "python": "3.10.20",
+    "torch_threads": 1
+  },
+  "source": "M07",
+  "source_file_sha256": {
+    "datasets.zip": "03a788ddeaa08d3b9ef1511208c8c37263cc5bd55af7e9b41f4f3068ab5ab529"
+  },
+  "status": "h100_replay_verified",
+  "task": "A1"
+}

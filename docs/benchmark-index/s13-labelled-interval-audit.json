@@ -1,0 +1,212 @@
+{
+  "adjacent_distinct_label_intervals_sharing_boundary_sample": 4,
+  "audit_script_sha256": "94dadd5c5e8e5f6ca5321f6ae8273282bbaa32464c1e5b4c19874c2be5aaa759",
+  "author_analysis_package": "https://doi.org/10.5281/zenodo.6540721",
+  "author_analysis_sha256": "7c02cee415bdc165ec2f254648a6953d45c840c98f27238e87a149d2491340b9",
+  "checked_utc": "2026-12-05T09:01:06.986596+00:00",
+  "decision": "The three author example exports recover labels for these analysis intervals. The boundaries identify samples used in the summaries. The published workbook and example exports lack fluid-switch event times and per-ROI animal assignments.",
+  "distinct_labelled_movie_intervals": 7,
+  "distinct_movies": 3,
+  "existing_segment_audit_sha256": "38913ce7958c2f344f7228d9826edd04189d7daf20a698c94fac2ee4d7996b5e",
+  "labelled_rows_also_supported_by_pointdata": 10,
+  "labelled_rows_independently_reproduced_from_two_channels": 13,
+  "largest_native_channel_mean_error": 1.1102230246251565e-15,
+  "mean_search_absolute_tolerance": 1e-09,
+  "minimum_frames_per_searched_interval": 10,
+  "raw_archive_sha256": "35d9e5179eec87933d2c8a68f7d12b17d4047574b41c8614aa09328ee1930f76",
+  "release": "https://doi.org/10.5061/dryad.j0zpc86jc",
+  "repeat_byte_identical": true,
+  "rows": [
+    {
+      "absolute_native_mean_error": 4.440892098500626e-16,
+      "first_sample_seconds": 17.827,
+      "independent_author_segment_files": [
+        "pointData_1303.mat"
+      ],
+      "label": "8.0",
+      "last_sample_seconds": 3604.149,
+      "movie": "AJ_F_4.23.21_HFD_001.nd2",
+      "roi": 1,
+      "sample_count": 298,
+      "summary": "Exp1_4.23.21_examples.xls",
+      "summary_row": 2,
+      "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 6.661338147750939e-16,
+      "first_sample_seconds": 17.827,
+      "independent_author_segment_files": [
+        "pointData_1304.mat"
+      ],
+      "label": "8.0",
+      "last_sample_seconds": 3604.149,
+      "movie": "AJ_F_4.23.21_HFD_001.nd2",
+      "roi": 23,
+      "sample_count": 298,
+      "summary": "Exp1_4.23.21_examples.xls",
+      "summary_row": 3,
+      "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 2.220446049250313e-16,
+      "first_sample_seconds": 3604.149,
+      "independent_author_segment_files": [
+        "pointData_1307.mat",
+        "pointData_1539.mat"
+      ],
+      "label": "8AA",
+      "last_sample_seconds": 6007.504,
+      "movie": "AJ_F_4.23.21_HFD_001.nd2",
+      "roi": 11,
+      "sample_count": 199,
+      "summary": "Exp1_4.23.21_examples.xls",
+      "summary_row": 4,
+      "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 8.881784197001252e-16,
+      "first_sample_seconds": 6007.504,
+      "independent_author_segment_files": [
+        "pointData_1308.mat"
+      ],
+      "label": "8AAGIP",
+      "last_sample_seconds": 8406.85,
+      "movie": "AJ_F_4.23.21_HFD_001.nd2",
+      "roi": 11,
+      "sample_count": 198,
+      "summary": "Exp1_4.23.21_examples.xls",
+      "summary_row": 5,
+      "workbook": "Exp1_AJF_HFD_4.23.21_DiRPAJF4_DIRNAJF5.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 1.1102230246251565e-15,
+      "first_sample_seconds": 13.227,
+      "independent_author_segment_files": [
+        "pointData_1310.mat"
+      ],
+      "label": "8.0",
+      "last_sample_seconds": 2405.136,
+      "movie": "AJ_M_4.16.21_HFD_003.nd2",
+      "roi": 1,
+      "sample_count": 208,
+      "summary": "Exp2_4.16.21_examples.xls",
+      "summary_row": 2,
+      "workbook": "AJ_M_Exp2_4.16.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 1.1102230246251565e-15,
+      "first_sample_seconds": 13.227,
+      "independent_author_segment_files": [
+        "pointData_1311.mat"
+      ],
+      "label": "8.0",
+      "last_sample_seconds": 2405.136,
+      "movie": "AJ_M_4.16.21_HFD_003.nd2",
+      "roi": 2,
+      "sample_count": 208,
+      "summary": "Exp2_4.16.21_examples.xls",
+      "summary_row": 3,
+      "workbook": "AJ_M_Exp2_4.16.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 8.881784197001252e-16,
+      "first_sample_seconds": 13.227,
+      "independent_author_segment_files": [],
+      "label": "8.0",
+      "last_sample_seconds": 2405.136,
+      "movie": "AJ_M_4.16.21_HFD_003.nd2",
+      "roi": 3,
+      "sample_count": 208,
+      "summary": "Exp2_4.16.21_examples.xls",
+      "summary_row": 4,
+      "workbook": "AJ_M_Exp2_4.16.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 2.220446049250313e-16,
+      "first_sample_seconds": 2405.136,
+      "independent_author_segment_files": [],
+      "label": "8AA",
+      "last_sample_seconds": 4807.593,
+      "movie": "AJ_M_4.16.21_HFD_003.nd2",
+      "roi": 3,
+      "sample_count": 208,
+      "summary": "Exp2_4.16.21_examples.xls",
+      "summary_row": 5,
+      "workbook": "AJ_M_Exp2_4.16.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 8.881784197001252e-16,
+      "first_sample_seconds": 4807.593,
+      "independent_author_segment_files": [
+        "pointData_1312.mat"
+      ],
+      "label": "8AAGIP",
+      "last_sample_seconds": 7605.615,
+      "movie": "AJ_M_4.16.21_HFD_003.nd2",
+      "roi": 3,
+      "sample_count": 240,
+      "summary": "Exp2_4.16.21_examples.xls",
+      "summary_row": 6,
+      "workbook": "AJ_M_Exp2_4.16.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 4.440892098500626e-16,
+      "first_sample_seconds": 4802.697,
+      "independent_author_segment_files": [
+        "pointData_2111.mat"
+      ],
+      "label": "8AA_GIP",
+      "last_sample_seconds": 7206.097,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2",
+      "roi": 9,
+      "sample_count": 275,
+      "summary": "Oscillation Analysis V5/outp.mat",
+      "summary_row": 6,
+      "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 0.0,
+      "first_sample_seconds": 4802.697,
+      "independent_author_segment_files": [
+        "pointData_2112.mat"
+      ],
+      "label": "8AA_GIP",
+      "last_sample_seconds": 7206.097,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2",
+      "roi": 10,
+      "sample_count": 275,
+      "summary": "Oscillation Analysis V5/outp.mat",
+      "summary_row": 7,
+      "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 4.440892098500626e-16,
+      "first_sample_seconds": 4802.697,
+      "independent_author_segment_files": [
+        "pointData_2117.mat"
+      ],
+      "label": "8AA_GIP",
+      "last_sample_seconds": 7206.097,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2",
+      "roi": 25,
+      "sample_count": 275,
+      "summary": "Oscillation Analysis V5/outp.mat",
+      "summary_row": 22,
+      "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+    },
+    {
+      "absolute_native_mean_error": 2.220446049250313e-16,
+      "first_sample_seconds": 4802.697,
+      "independent_author_segment_files": [],
+      "label": "8AA_GIP",
+      "last_sample_seconds": 7206.097,
+      "movie": "PWK_M_HFD_5.25.21_DiRPM1DiRNM2_001.nd2",
+      "roi": 50,
+      "sample_count": 275,
+      "summary": "Oscillation Analysis V5/outp.mat",
+      "summary_row": 47,
+      "workbook": "Exp1_PWK_M_HFD_5.25.21.xlsx"
+    }
+  ],
+  "source": "S13"
+}

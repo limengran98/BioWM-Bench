@@ -1,0 +1,128 @@
+{
+  "baseline_protocol_sha256": "e5dbc437f38f46966a1f6bc2e4fed81049e063f5224c07bfaddcf54e67e99d2e",
+  "comparisons": {
+    "B03": {
+      "mean_paired_improvement": 0.028184898355218424,
+      "sample_sd": 0.01573767344937421,
+      "wins": 3
+    },
+    "B05": {
+      "mean_paired_improvement": 0.025882937037635518,
+      "sample_sd": 0.02665331042753298,
+      "wins": 2
+    },
+    "last_frame_ridge": {
+      "mean_paired_improvement": 0.0535550325894029,
+      "sample_sd": 0.00961263914371993,
+      "wins": 3
+    },
+    "prefix_ridge": {
+      "mean_paired_improvement": 0.05655554320461409,
+      "sample_sd": 0.007274010672441206,
+      "wins": 3
+    },
+    "training_median": {
+      "mean_paired_improvement": -0.044401358328207685,
+      "sample_sd": 0.031771969030663864,
+      "wins": 0
+    }
+  },
+  "device": "NVIDIA H100 80GB HBM3",
+  "fold_macro_nmae": {
+    "B03": {
+      "mean": 1.294705649604679,
+      "sample_sd": 0.0556088672891271
+    },
+    "B05": {
+      "mean": 1.292403688287096,
+      "sample_sd": 0.051399717229603716
+    },
+    "B07": {
+      "mean": 1.2665207512494605,
+      "sample_sd": 0.040367942858435334
+    },
+    "last_frame_ridge": {
+      "mean": 1.3200757838388633,
+      "sample_sd": 0.0393092207482175
+    },
+    "prefix_ridge": {
+      "mean": 1.3230762944540746,
+      "sample_sd": 0.03715004479725028
+    },
+    "training_median": {
+      "mean": 1.2221193929212528,
+      "sample_sd": 0.05142549063817665
+    }
+  },
+  "folds": {
+    "1": {
+      "checkpoint_sha256": "1f60ff828d0b21e58b2a0ccdf196a0328ff5d2f5b3c7a028027ecc2eedad7275",
+      "held_out": "replicate-1",
+      "max_rescore_readout_delta": 0.0,
+      "metrics_sha256": "2ca20df9e1bade8788ccb8d56e8326fb363e21393c9630ce51f807c9f4de158d",
+      "nmae": {
+        "B03": 1.2975771578964437,
+        "B05": 1.2600144379409917,
+        "B07": 1.2647459183802676,
+        "last_frame_ridge": 1.3291973678582132,
+        "prefix_ridge": 1.3286614662485592,
+        "training_median": 1.2570019565030262
+      },
+      "optimizer_updates": 2772,
+      "readouts": 19,
+      "scored_cell_readout_pairs": 516855,
+      "training_seconds": 1842
+    },
+    "2": {
+      "checkpoint_sha256": "b9810fc1c35123ccc6ccd35bff4004fe5a067efddf4c3c6ec947302cd2cf57bb",
+      "held_out": "replicate-2",
+      "max_rescore_readout_delta": 0.0,
+      "metrics_sha256": "83f938c6d4a6c6f05b2cb6974f0b82c43728ea130e2b5907f509684efb3e1e42",
+      "nmae": {
+        "B03": 1.348823130749619,
+        "B05": 1.3516695716005398,
+        "B07": 1.30774683755351,
+        "last_frame_ridge": 1.3540222945725064,
+        "prefix_ridge": 1.357117527534197,
+        "training_median": 1.2462952488965537
+      },
+      "optimizer_updates": 2328,
+      "readouts": 19,
+      "scored_cell_readout_pairs": 745623,
+      "training_seconds": 1537
+    },
+    "3": {
+      "checkpoint_sha256": "df44c3d99ac2396539d76ee3c7bd475fd849b4d0d63a684c279f3f71cc4f75fd",
+      "held_out": "replicate-3",
+      "max_rescore_readout_delta": 0.0,
+      "metrics_sha256": "017778183093e1d98e424a535a654a91c4e8bb4ee7f47ca23b34e491d90d2d5d",
+      "nmae": {
+        "B03": 1.2377166601679739,
+        "B05": 1.2655270553197564,
+        "B07": 1.2270694978146037,
+        "last_frame_ridge": 1.2770076890858704,
+        "prefix_ridge": 1.2834498895794675,
+        "training_median": 1.1630609733641784
+      },
+      "optimizer_updates": 2352,
+      "readouts": 19,
+      "scored_cell_readout_pairs": 781834,
+      "training_seconds": 1578
+    }
+  },
+  "method": "B07",
+  "optimizer_updates": 7452,
+  "run_spec_sha256": "c4a9753caab3d9ff1de21fa30e3572b9472739fab91537a8ab569d5ec33094d9",
+  "solver": {
+    "clock_covariates": "elapsed time and step width divided by observed prefix duration",
+    "max_reporter_variation": 2.0,
+    "name": "knot_aligned_rk4",
+    "reporter": "asinh of the training-normalized signal with prefix variation capped",
+    "substeps_per_observation_interval": 1
+  },
+  "source": "S09",
+  "status": "primary_h100_checkpoint_rescored_independent_replay_pending",
+  "task": "A3",
+  "training_seconds": 4957,
+  "variant": "fret_to_paired_protein"
+}

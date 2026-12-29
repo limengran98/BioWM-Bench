@@ -1,0 +1,151 @@
+{
+  "source": "M06",
+  "zenodo_release": "https://zenodo.org/records/10471016",
+  "paper": "https://doi.org/10.7554/eLife.88750.3",
+  "data_archive_sha256": "8044009c9ab5e96c6bdd9331931595610fe4f213dfeede438a7b359e0ae4c364",
+  "analysis_script_sha256": "88b6c950e0dd1f6cfca7289116975eefe88f798099cec8238fd7c63b8eddf1eb",
+  "analysis_script_cell_count_and_interval_lines": [
+    [
+      4813,
+      4827
+    ],
+    [
+      5785,
+      5796
+    ]
+  ],
+  "grouping_key": [
+    "Experiment",
+    "Condition",
+    "Frame"
+  ],
+  "absolute_tolerance": 1e-06,
+  "interval_formula_in_table_units": "mean \u00b1 1.96 * sample_sd / sqrt(N.Cells)",
+  "panels": {
+    "6.Supplement.1a": {
+      "publisher_archive": "elife-88750-fig6-figsupp1-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.6.Supplement.1a.txt": "ad0941ab2c9dab73697f3438fba45e75b210636a580e4a1a45f74b95e8d6f7a0",
+        "Summary.Data.Figure.6.Supplement.1a.txt": "29a4a4f93f5cdd1c60894dbfd83a00e92df02faa2632715dd205e7ccba237790"
+      },
+      "field_rows": 595,
+      "summary_rows": 354,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 595,
+      "summary_rows_with_matching_key": 354,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 1,
+      "summary_rows_with_unavailable_pooled_moments": 0
+    },
+    "6.Supplement.1b": {
+      "publisher_archive": "elife-88750-fig6-figsupp1-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.6.Supplement.1b.txt": "20e30f24069383fbe3e474bf94e085aca6750e0b1282980980f2cf4c90cbd2ca",
+        "Summary.Data.Figure.6.Supplement.1b.txt": "30e47194ddb0555c778765773f1369918051091beb40db7bb5d9bd26d4883e8a"
+      },
+      "field_rows": 1190,
+      "summary_rows": 152,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 1190,
+      "summary_rows_with_matching_key": 152,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 152,
+      "summary_rows_with_unavailable_pooled_moments": 0
+    },
+    "6c": {
+      "publisher_archive": "elife-88750-fig6-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.6c.txt": "d23b5ec868cc79023bf43e50696443b93c26b1bcaf4c2696178e649646ebe5eb",
+        "Summary.Data.Figure.6c.txt": "31d370f565b7f6d073609efa0f94616dec227e35deae8b4e035610dda415c1f8"
+      },
+      "field_rows": 357,
+      "summary_rows": 235,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 357,
+      "summary_rows_with_matching_key": 235,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 4,
+      "summary_rows_with_unavailable_pooled_moments": 0,
+      "intervals": {
+        "comparable_rows": 235,
+        "matching_formula": 235,
+        "mismatching_formula": 0,
+        "rows_with_nonfinite_bounds": 0,
+        "rows_with_unavailable_formula": 0,
+        "rows_with_mean_outside_interval": 0,
+        "mismatches_matching_another_rows_formula": 0,
+        "nonfinite_bound_tokens": {}
+      }
+    },
+    "6d": {
+      "publisher_archive": "elife-88750-fig6-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.6d.txt": "2d1d502d68c39f865a8fb5c43432b358dbaeff888608a888f51f20a3b9bc0f3e",
+        "Summary.Data.Figure.6d.txt": "de9d335dec3bb4a314763e01f533aad2b5ac063329ca702b630d1dd0ffa20784"
+      },
+      "field_rows": 357,
+      "summary_rows": 235,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 357,
+      "summary_rows_with_matching_key": 235,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 1,
+      "summary_rows_with_unavailable_pooled_moments": 0,
+      "intervals": {
+        "comparable_rows": 235,
+        "matching_formula": 235,
+        "mismatching_formula": 0,
+        "rows_with_nonfinite_bounds": 0,
+        "rows_with_unavailable_formula": 0,
+        "rows_with_mean_outside_interval": 0,
+        "mismatches_matching_another_rows_formula": 0,
+        "nonfinite_bound_tokens": {}
+      }
+    },
+    "7b": {
+      "publisher_archive": "elife-88750-fig7-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.7b.txt": "8ab238e6d0b1b51779e8fc30d064a274ec735fb34d8658c187a8e610fe4e40ed",
+        "Summary.Data.Figure.7b.txt": "b9794212784390543de9b11ce7c50c42b6d6d4a6e4feb5bf0732ef67489780fc"
+      },
+      "field_rows": 2856,
+      "summary_rows": 595,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 2856,
+      "summary_rows_with_matching_key": 595,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 0,
+      "summary_rows_with_unavailable_pooled_moments": 23,
+      "intervals": {
+        "comparable_rows": 507,
+        "matching_formula": 119,
+        "mismatching_formula": 388,
+        "rows_with_nonfinite_bounds": 88,
+        "rows_with_unavailable_formula": 0,
+        "rows_with_mean_outside_interval": 17,
+        "mismatches_matching_another_rows_formula": 0,
+        "nonfinite_bound_tokens": {
+          "#NOM?": 88,
+          "Inf": 88
+        }
+      }
+    },
+    "7c": {
+      "publisher_archive": "elife-88750-fig7-data1-v1.zip",
+      "identical_table_sha256": {
+        "Data.Figure.7c.txt": "b8c1e31ac6ad82f8b419ef426f00d92714b66c2b3056ea98b9078b5b49652728",
+        "Summary.Data.Figure.7c.txt": "d3ef462531fca944e7535d00ad56480ea13d53b5e29131132c42650729c3d49f"
+      },
+      "field_rows": 2380,
+      "summary_rows": 595,
+      "field_rows_with_matching_mother_and_daughter_count_sum": 2380,
+      "summary_rows_with_matching_key": 595,
+      "summary_rows_with_matching_pooled_count_mean_and_sample_sd": 544,
+      "summary_rows_with_unavailable_pooled_moments": 51,
+      "intervals": {
+        "comparable_rows": 565,
+        "matching_formula": 565,
+        "mismatching_formula": 0,
+        "rows_with_nonfinite_bounds": 30,
+        "rows_with_unavailable_formula": 30,
+        "rows_with_mean_outside_interval": 0,
+        "mismatches_matching_another_rows_formula": 0,
+        "nonfinite_bound_tokens": {
+          "#VALEUR!": 44,
+          "NA": 16
+        }
+      }
+    }
+  },
+  "benchmark_gate": "Per-cell trajectories or distributions, recording times and independent grouping remain necessary."
+}

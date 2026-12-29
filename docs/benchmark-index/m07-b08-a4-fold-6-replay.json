@@ -1,0 +1,42 @@
+{
+  "a1_metrics_sha256": "0ec5d0e64f21c0cf14f762c9d4585d654b3b23ed1b4b511c7f72d04341047f4a",
+  "a1_protocol_sha256": "9a577f4e0bb8c4853d8788514d3fa6e5b0cdd9a5d3fedeeaa53c1c2da21e4474",
+  "a1_scores_and_checkpoints": {
+    "B08": 0.06302522036275766,
+    "acquisition": "2022-04-23",
+    "checkpoint_sha256": "5b65276564034e3f38eb47deffb0f8d77a5427a394febd7a6b8986b98daf4f2e",
+    "persistence": 0.07756876874189302,
+    "replay_checkpoint_sha256": "5b65276564034e3f38eb47deffb0f8d77a5427a394febd7a6b8986b98daf4f2e",
+    "scored_windows": 240758
+  },
+  "a4_candidate_receipt_sha256": {
+    "primary": "f63410c88bb644997e708b7935d197d8ac7cd12bbc94a4a2bd83378de3a8065c",
+    "replay": "6ba192ed8bb8da933bf88402f82f6c1cd77012a00babff07f94ca56945f1dbee"
+  },
+  "a4_reference_sha256": "f263bc358507e503244cb433c59a9bd3148006aeafdb9c4128af48fb3b3b238e",
+  "acquisition": "2022-04-23",
+  "fold": 6,
+  "method": "B08",
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "runtime_lock_sha256": "45d7d8d178a5170cc67258f13d453ab6696e74a1bc3ecc9cc9904020c88a8654",
+  "scored_cells": 4151,
+  "scored_windows": 240758,
+  "scores": {
+    "B08": {
+      "frozen": 0.44307891470401906,
+      "update_gain": 0.3800536943412614,
+      "updated": 0.06302522036275766
+    },
+    "persistence": {
+      "frozen": 0.10089626059013615,
+      "update_gain": 0.023327491848243134,
+      "updated": 0.07756876874189302
+    }
+  },
+  "source": "M07",
+  "status": "h100_independent_fold_replay_verified",
+  "task": "A4",
+  "training_windows": 1379986,
+  "variant": "fluorescence_origin_frame_reveal",
+  "windows_without_truth": 0
+}

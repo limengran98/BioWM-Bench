@@ -1,0 +1,491 @@
+{
+  "source": "S11",
+  "article": "https://doi.org/10.15252/msb.20156458",
+  "public_pdf": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/dad01ecf-b399-4844-b206-11c9e296d04d/content",
+  "pdf_sha256": "7884c8dedba8faf3665049c1db3e33bd02a2c51a671a6bd69fd56b9e71e6562f",
+  "figure_1_archive_sha256": "75b49684b19ca949301cb58d451c410d34e57e7b4fd0db105e4addbd534ffedc",
+  "figure_1_workbook_sha256": "cc78e31dad880c99d4b0ed1c480f6df6ef845bf01390ce357f76a908d927914e",
+  "figure_2_page_in_eth_pdf": 5,
+  "figure_2a_paths_matched": 307,
+  "source_table_candidates": 422,
+  "reference_grid_minutes": [
+    0,
+    62,
+    2
+  ],
+  "plotted_grid_points_per_curve": {
+    "28": 2,
+    "31": 7,
+    "32": 298
+  },
+  "minimum_match_cosine_similarity": 0.9999827499125857,
+  "maximum_runner_up_cosine_similarity": 0.9874029439170001,
+  "minimum_similarity_margin": 0.012596317292120851,
+  "same_affine_scale_maximum_residual_points": 0.04421919462131996,
+  "shifted_clock_matches_by_minutes": {
+    "-4": 0,
+    "-2": 0,
+    "2": 0,
+    "4": 0
+  },
+  "figure_2c_segments_compared": 20,
+  "figure_2c_max_absolute_fraction_difference": 0.011359194521913751,
+  "figure_2c_comparison_fraction_tolerance": 0.001,
+  "figure_2c_comparisons": {
+    "EGF 1ngml,_sustain": {
+      "plotted_figure_2c_fractions": {
+        "1": 0.06666211821912643,
+        "2": 0.19998599930991523,
+        "3": 0.3333685127322773,
+        "4": 0.3337757409261137,
+        "5": 0.06620762881256737
+      },
+      "reconstructed_figure_2a_fractions": {
+        "1": 0.06666666666666667,
+        "2": 0.2,
+        "3": 0.3333333333333333,
+        "4": 0.3333333333333333,
+        "5": 0.06666666666666667
+      },
+      "segments_differing_above_tolerance": []
+    },
+    "EGF_25ngml_sustain": {
+      "plotted_figure_2c_fractions": {
+        "1": 0.16391278500178919,
+        "2": 0.3180563644639996,
+        "3": 0.29998482667406734,
+        "4": 0.18193777230701005,
+        "5": 0.036108251553133824
+      },
+      "reconstructed_figure_2a_fractions": {
+        "1": 0.16216216216216217,
+        "2": 0.32432432432432434,
+        "3": 0.2972972972972973,
+        "4": 0.18018018018018017,
+        "5": 0.036036036036036036
+      },
+      "segments_differing_above_tolerance": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "NGF 2ngml_ sustain": {
+      "plotted_figure_2c_fractions": {
+        "1": 0.03610826438410489,
+        "2": 0.3032569715594205,
+        "3": 0.14304684757162736,
+        "4": 0.3749955581582774,
+        "5": 0.14259235832656988
+      },
+      "reconstructed_figure_2a_fractions": {
+        "1": 0.03636363636363636,
+        "2": 0.3090909090909091,
+        "3": 0.14545454545454545,
+        "4": 0.36363636363636365,
+        "5": 0.14545454545454545
+      },
+      "segments_differing_above_tolerance": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "NGF_50ngml_sustain": {
+      "plotted_figure_2c_fractions": {
+        "1": 0.08147335586946951,
+        "2": 0.18010963890656742,
+        "3": 0.23426601382230566,
+        "4": 0.39628100451042536,
+        "5": 0.10786998689123205
+      },
+      "reconstructed_figure_2a_fractions": {
+        "1": 0.08108108108108109,
+        "2": 0.17117117117117117,
+        "3": 0.23423423423423423,
+        "4": 0.40540540540540543,
+        "5": 0.10810810810810811
+      },
+      "segments_differing_above_tolerance": [
+        2,
+        4
+      ]
+    }
+  },
+  "conditions": {
+    "EGF 1ngml,_sustain": {
+      "worksheet_trajectories": 100,
+      "figure_2a_trajectories": 30,
+      "worksheet_cell_numbers_by_figure_2_cluster": {
+        "1": [
+          5,
+          17
+        ],
+        "2": [
+          4,
+          12,
+          18,
+          19,
+          20,
+          28
+        ],
+        "3": [
+          1,
+          7,
+          9,
+          11,
+          14,
+          16,
+          21,
+          22,
+          23,
+          26
+        ],
+        "4": [
+          2,
+          3,
+          6,
+          8,
+          13,
+          15,
+          24,
+          25,
+          29,
+          30
+        ],
+        "5": [
+          10,
+          27
+        ]
+      }
+    },
+    "EGF_25ngml_sustain": {
+      "worksheet_trajectories": 111,
+      "figure_2a_trajectories": 111,
+      "worksheet_cell_numbers_by_figure_2_cluster": {
+        "1": [
+          38,
+          40,
+          44,
+          45,
+          48,
+          50,
+          51,
+          59,
+          60,
+          62,
+          63,
+          66,
+          70,
+          71,
+          74,
+          77,
+          93,
+          96
+        ],
+        "2": [
+          2,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          15,
+          17,
+          20,
+          23,
+          24,
+          25,
+          26,
+          29,
+          30,
+          34,
+          35,
+          36,
+          41,
+          47,
+          55,
+          57,
+          67,
+          68,
+          69,
+          80,
+          94,
+          95,
+          98,
+          103,
+          104,
+          105,
+          107,
+          109,
+          111
+        ],
+        "3": [
+          4,
+          5,
+          11,
+          13,
+          14,
+          18,
+          19,
+          21,
+          22,
+          27,
+          28,
+          32,
+          33,
+          37,
+          42,
+          46,
+          58,
+          61,
+          64,
+          65,
+          75,
+          81,
+          82,
+          83,
+          84,
+          85,
+          88,
+          92,
+          99,
+          100,
+          101,
+          106,
+          108
+        ],
+        "4": [
+          1,
+          3,
+          16,
+          31,
+          39,
+          43,
+          52,
+          53,
+          54,
+          72,
+          73,
+          76,
+          78,
+          86,
+          87,
+          89,
+          90,
+          91,
+          97,
+          110
+        ],
+        "5": [
+          49,
+          56,
+          79,
+          102
+        ]
+      }
+    },
+    "NGF 2ngml_ sustain": {
+      "worksheet_trajectories": 100,
+      "figure_2a_trajectories": 55,
+      "worksheet_cell_numbers_by_figure_2_cluster": {
+        "1": [
+          28,
+          37
+        ],
+        "2": [
+          6,
+          8,
+          13,
+          33,
+          35,
+          36,
+          38,
+          39,
+          41,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "3": [
+          5,
+          9,
+          14,
+          16,
+          17,
+          19,
+          26,
+          54
+        ],
+        "4": [
+          2,
+          3,
+          7,
+          11,
+          15,
+          18,
+          21,
+          22,
+          23,
+          25,
+          27,
+          29,
+          30,
+          31,
+          34,
+          40,
+          43,
+          44,
+          48,
+          55
+        ],
+        "5": [
+          1,
+          4,
+          10,
+          12,
+          20,
+          24,
+          32,
+          42
+        ]
+      }
+    },
+    "NGF_50ngml_sustain": {
+      "worksheet_trajectories": 111,
+      "figure_2a_trajectories": 111,
+      "worksheet_cell_numbers_by_figure_2_cluster": {
+        "1": [
+          2,
+          3,
+          8,
+          40,
+          52,
+          74,
+          77,
+          78,
+          87
+        ],
+        "2": [
+          5,
+          7,
+          11,
+          15,
+          17,
+          28,
+          30,
+          34,
+          39,
+          48,
+          54,
+          61,
+          64,
+          89,
+          93,
+          98,
+          101,
+          103,
+          105
+        ],
+        "3": [
+          4,
+          20,
+          21,
+          35,
+          36,
+          44,
+          45,
+          53,
+          66,
+          76,
+          80,
+          81,
+          88,
+          90,
+          91,
+          92,
+          94,
+          95,
+          96,
+          99,
+          100,
+          102,
+          104,
+          106,
+          107,
+          110
+        ],
+        "4": [
+          1,
+          6,
+          9,
+          10,
+          12,
+          13,
+          14,
+          16,
+          18,
+          19,
+          22,
+          24,
+          25,
+          26,
+          27,
+          29,
+          32,
+          37,
+          41,
+          42,
+          43,
+          46,
+          47,
+          51,
+          55,
+          56,
+          59,
+          60,
+          62,
+          67,
+          68,
+          69,
+          71,
+          72,
+          75,
+          79,
+          82,
+          83,
+          84,
+          85,
+          86,
+          97,
+          108,
+          109,
+          111
+        ],
+        "5": [
+          23,
+          31,
+          33,
+          38,
+          49,
+          50,
+          57,
+          58,
+          63,
+          65,
+          70,
+          73
+        ]
+      }
+    }
+  },
+  "scope": "The recovered labels identify spreadsheet cells and plotted clusters. The independent acquisition groups and original image channels needed for prefix-visible segmentation remain unavailable."
+}

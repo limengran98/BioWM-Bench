@@ -1,0 +1,526 @@
+{
+  "version": "2.0-draft.1",
+  "status": "draft_before_data_audit",
+  "planned_counts": {
+    "candidate_sources": 35,
+    "main_methods": 15,
+    "source_method_pairs": 525,
+    "roles": {
+      "longitudinal": 17,
+      "population": 4,
+      "paired": 3,
+      "auxiliary": 1,
+      "endpoint": 4,
+      "reserve": 3,
+      "scope": 3
+    },
+    "method_tiers": {
+      "core": 12,
+      "extension": 3
+    },
+    "core_families": {
+      "classical": 2,
+      "sequence": 3,
+      "continuous": 3,
+      "omics": 4
+    },
+    "internal_projects": 3
+  },
+  "count_fields": [
+    "independent_origin_id",
+    "independent_experiments",
+    "conditions",
+    "action_programs",
+    "cells",
+    "paired_cells",
+    "samples",
+    "prediction_windows",
+    "task_instances"
+  ],
+  "resource_fields": [
+    "parameter_count",
+    "search_budget",
+    "training_seconds",
+    "cpu_hours",
+    "gpu_hours",
+    "peak_memory_bytes",
+    "prediction_latency_seconds",
+    "update_seconds",
+    "recompute_seconds",
+    "historical_data_used",
+    "storage_bytes",
+    "decision_seconds",
+    "model_calls",
+    "budget_spent",
+    "cells_per_query"
+  ],
+  "report_fields": [
+    "source_id",
+    "source_version",
+    "protocol_version",
+    "task",
+    "subtask",
+    "system",
+    "split",
+    "fold",
+    "seed",
+    "track",
+    "method_id",
+    "method_revision",
+    "implementation_scope",
+    "metric",
+    "organism",
+    "independent_unit_id",
+    "condition",
+    "background",
+    "horizon",
+    "budget",
+    "feedback_round",
+    "value",
+    "status",
+    "reason"
+  ],
+  "tracks": {
+    "controlled": "冻结训练数据、先验访问及搜索预算。",
+    "open_pretrained": "单列外部训练来源、版本与可能的测试暴露。"
+  },
+  "split_axes": {
+    "within_condition_new_cells": "专用于声明的同条件插值，保留其依赖结构。",
+    "independent_acquisition": "整组隔离实验、孔、动物、供体或谱系。",
+    "held_out_program": "按程序 ID 隔离并在划分后构窗。",
+    "held_out_time": "隔离重叠窗口，分别报告插值和外推。",
+    "held_out_stimulus": "整组留出未见刺激。",
+    "held_out_background": "支持、验证和查询使用独立实验单元。",
+    "held_out_background_stimulus": "以背景与动作组合为留出轴。",
+    "held_out_combination": "分别报告所有成分已见、部分已见和全部未见。"
+  },
+  "tasks": {
+    "A1": {
+      "name": "同细胞连续预测",
+      "target_types": [
+        "trajectory"
+      ],
+      "input": "当前时点前缀、掩码、历史动作、已定未来动作及允许背景。",
+      "output": "按真实未来时点的点预测、可选样本轨迹或事件预测。",
+      "metric": "normalized_mae",
+      "secondary": [
+        "normalized_rmse",
+        "peak_time_error",
+        "peak_amplitude_error",
+        "duration_error",
+        "recovery_time_error",
+        "response_strata",
+        "event_occurrence",
+        "survival_and_censoring",
+        "crps",
+        "nll",
+        "brier",
+        "interval_coverage",
+        "interval_width",
+        "dtw_secondary"
+      ]
+    },
+    "A2": {
+      "name": "真实时钟群体预测",
+      "target_types": [
+        "population"
+      ],
+      "input": "允许的已观测群体快照、真实采样时刻、已定动作及背景。",
+      "output": "未来群体样本或分布。时间留出采用同一实测特征空间与训练内拟合，转录组任务采用一致的基因空间。",
+      "metric": "energy_distance",
+      "secondary": [
+        "matched_control_effect_error",
+        "perturbation_retrieval",
+        "effect_direction",
+        "composition_error",
+        "within_cell_type_change"
+      ]
+    },
+    "A3": {
+      "name": "同细胞配对或历史到终点",
+      "target_types": [
+        "paired"
+      ],
+      "input": "核实配对的细胞观测或合法前缀。",
+      "output": "同细胞后续读出。",
+      "metric": "normalized_mae",
+      "secondary": [
+        "normalized_rmse",
+        "matched_control_effect_error",
+        "effect_direction",
+        "valid_pair_count",
+        "pair_qc_failures",
+        "crps",
+        "nll",
+        "interval_coverage",
+        "interval_width"
+      ]
+    },
+    "A4": {
+      "name": "同实验观测更新",
+      "target_types": [
+        "trajectory",
+        "population",
+        "paired"
+      ],
+      "input": "按规定时点揭示的额外观测。各方法共享更新时点、观测和未来窗口。",
+      "output": "从同一个评分起点对共同尚未揭示的标签作预测。",
+      "metric": "update_gain",
+      "secondary": [
+        "target_base_metric",
+        "crps",
+        "nll",
+        "interval_coverage",
+        "interval_width"
+      ]
+    },
+    "B": {
+      "name": "背景适配",
+      "target_types": [
+        "trajectory",
+        "population",
+        "paired",
+        "endpoint"
+      ],
+      "input": "源背景训练数据、固定的零样本或有限目标支持实验、独立验证。",
+      "output": "按背景、刺激及两者新组合分别报告查询预测。",
+      "metric": "budget_auc",
+      "secondary": [
+        "zero_shot",
+        "query_error_curve",
+        "gain_vs_frozen",
+        "target_base_metric"
+      ]
+    },
+    "C": {
+      "name": "跨实验反馈",
+      "target_types": [
+        "trajectory",
+        "population",
+        "paired",
+        "endpoint"
+      ],
+      "input": "初训数据、固定揭示顺序、独立固定查询集、旧任务集。",
+      "output": "按实验轮次记录新查询与旧任务成绩。预序列评价作为独立模式。",
+      "metric": "budget_auc",
+      "secondary": [
+        "query_error_curve",
+        "gain_vs_frozen",
+        "old_task_error_change",
+        "feedback_fit_error",
+        "target_base_metric"
+      ]
+    },
+    "D": {
+      "name": "有限已测候选离线回放",
+      "target_types": [
+        "trajectory",
+        "population",
+        "paired",
+        "endpoint"
+      ],
+      "input": "固定候选清单与预算、合法筛选元数据、预先记录的成本及隐藏结果。",
+      "output": "发现型汇总已确认回放结果。学习型在独立查询集评分。",
+      "modes": {
+        "discovery": {
+          "metric": "confirmed_hits",
+          "secondary": [
+            "best_confirmed_utility",
+            "discovery_curve",
+            "simple_regret",
+            "budget_to_target"
+          ]
+        },
+        "learning": {
+          "metric": "independent_query_gain",
+          "secondary": [
+            "query_error_curve",
+            "gain_per_query",
+            "gain_per_cost",
+            "gain_per_compute"
+          ]
+        }
+      }
+    },
+    "QC": {
+      "name": "测量校正扩展",
+      "target_types": [
+        "measurement"
+      ],
+      "input": "观测模型、允许的校准数据与真实测量。",
+      "output": "测量质量与校正误差。",
+      "metric": null,
+      "secondary": []
+    }
+  },
+  "target_base_metrics": {
+    "trajectory": "normalized_mae",
+    "paired": "normalized_mae",
+    "population": "energy_distance",
+    "endpoint": "energy_distance"
+  },
+  "metric_rules": {
+    "normalized_mae": "按冻结的训练通道尺度归一化，通道、时间点、独立单位的权重在任务卡冻结。",
+    "normalized_rmse": "先标准化误差再平方和开方，保留分预测距离报告。",
+    "energy_distance": "共同特征空间上的经验能量 V 统计量，使用 2·组间平均欧氏距离减两项组内平均距离。大样本的取样上限及种子在任务卡冻结。",
+    "matched_control_effect_error": "对同背景、时间、模态的匹配对照取效应，并在同一处理空间评分。",
+    "budget_auc": "固定预算范围查询误差的梯形面积除以预算跨度，保留零预算和值域。",
+    "update_gain": "相同起点和目标上的冻结误差减更新误差。",
+    "independent_query_gain": "固定独立查询集的初始误差减终轮误差。",
+    "confirmed_hits": "按任务卡预注册命中阈值累积真实已揭示结果。可复现效用需独立重复。",
+    "uncertainty": "分别记录 CRPS、NLL、Brier、区间覆盖与宽度。联合轨迹覆盖需联合输出。",
+    "survival_and_censoring": "死亡、脱落、追踪失败分别记。事件时间只在预定义有效事件中计算。"
+  },
+  "aggregation": {
+    "levels": [
+      "independent_unit_or_condition",
+      "source",
+      "source_macro"
+    ],
+    "group_by": [
+      "task",
+      "subtask",
+      "system",
+      "split",
+      "track",
+      "metric",
+      "horizon",
+      "budget",
+      "feedback_round"
+    ],
+    "paired_comparison": [
+      "source",
+      "split",
+      "fold",
+      "seed",
+      "independent_unit_id"
+    ],
+    "intervals": "同层独立实验重采样。重复少时展示各重复。保留各来源有效样本计数。",
+    "missing_scores": [
+      "not_applicable",
+      "not_run",
+      "missing_truth"
+    ],
+    "overall_score": null
+  },
+  "diagnostics": [
+    "matched_current_short_long_history",
+    "matched_actions_visible_hidden",
+    "matched_extra_channel",
+    "action_permutation",
+    "history_shuffle",
+    "frozen_calibration_full_update",
+    "old_task_retention",
+    "fix_predictor_compare_selectors",
+    "fix_selector_compare_predictors",
+    "time_cutoff_and_overlap",
+    "pair_keys_and_population_semantics",
+    "budget_and_duplicate_queries",
+    "response_absence_missingness_death_censoring",
+    "empty_pool_and_near_zero_denominator"
+  ],
+  "phases": [
+    {
+      "weeks": [
+        1,
+        4
+      ],
+      "deliverable": "审计 35 项，冻结计数与任务卡，首批数据可重建。"
+    },
+    {
+      "weeks": [
+        5,
+        8
+      ],
+      "deliverable": "接入优先源、固定划分，核验合法历史/动作接口。"
+    },
+    {
+      "weeks": [
+        9,
+        14
+      ],
+      "deliverable": "推进 35 × 15 全矩阵，冻结可验收任务的划分与协议，逐格记录下载和适配状态。"
+    },
+    {
+      "weeks": [
+        15,
+        20
+      ],
+      "deliverable": "运行 B01–B15 在各来源上的适用组合，完成诊断与独立复跑，保留暂缓和不匹配的组合。"
+    },
+    {
+      "weeks": [
+        21,
+        24
+      ],
+      "deliverable": "打包发布数据卡、代码、结果和独立运行示例。"
+    }
+  ],
+  "metrics": {
+    "best_confirmed_utility": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "brier": {
+      "entrypoint": "biowm.metrics:brier",
+      "status": "primitive"
+    },
+    "budget_auc": {
+      "entrypoint": "biowm.metrics:budget_auc",
+      "status": "primitive"
+    },
+    "budget_to_target": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "composition_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "confirmed_hits": {
+      "entrypoint": "biowm.metrics:confirmed_hits",
+      "status": "primitive"
+    },
+    "crps": {
+      "entrypoint": "biowm.metrics:sample_crps",
+      "status": "primitive"
+    },
+    "discovery_curve": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "dtw_secondary": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "duration_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "effect_direction": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "energy_distance": {
+      "entrypoint": "biowm.metrics:energy_distance",
+      "status": "primitive"
+    },
+    "event_occurrence": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "feedback_fit_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "gain_per_compute": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "gain_per_cost": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "gain_per_query": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "gain_vs_frozen": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "independent_query_gain": {
+      "entrypoint": "biowm.metrics:error_gain",
+      "status": "primitive"
+    },
+    "interval_coverage": {
+      "entrypoint": "biowm.metrics:interval_stats",
+      "status": "primitive",
+      "result_index": 0
+    },
+    "interval_width": {
+      "entrypoint": "biowm.metrics:interval_stats",
+      "status": "primitive",
+      "result_index": 1
+    },
+    "matched_control_effect_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "nll": {
+      "entrypoint": "biowm.metrics:nll",
+      "status": "primitive"
+    },
+    "normalized_mae": {
+      "entrypoint": "biowm.metrics:normalized_error",
+      "status": "primitive"
+    },
+    "normalized_rmse": {
+      "entrypoint": "biowm.metrics:normalized_error",
+      "status": "primitive",
+      "options": {
+        "squared": true
+      }
+    },
+    "old_task_error_change": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "pair_qc_failures": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "peak_amplitude_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "peak_time_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "perturbation_retrieval": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "query_error_curve": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "recovery_time_error": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "response_strata": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "simple_regret": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "survival_and_censoring": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "target_base_metric": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "update_gain": {
+      "entrypoint": "biowm.metrics:error_gain",
+      "status": "primitive"
+    },
+    "valid_pair_count": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "within_cell_type_change": {
+      "entrypoint": null,
+      "status": "configured"
+    },
+    "zero_shot": {
+      "entrypoint": null,
+      "status": "configured"
+    }
+  }
+}

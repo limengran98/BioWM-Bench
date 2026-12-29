@@ -1,0 +1,731 @@
+{
+  "version": "2.0-draft.1",
+  "reference": "reference/BioWM_Bench_研究方案_V2.0.docx",
+  "methods": [
+    {
+      "id": "B01",
+      "name": "ARX",
+      "original_scope": "类别：核心 经典动态。原生范围：离散时间的线性自回归外源输入模型，以过去输出和外源输入预测未来输出；官方SysIdentPy支持ARX模型。",
+      "intended_use": "低维活细胞轨迹的动作条件多步预测，作为有明确动态结构的主要对照。",
+      "integration": "统一输入强度、时钟、历史窗口与递推预测接口；可用训练集选择阶数和正则化。多输出需明确并列输出或VARX形式。",
+      "comparison": "实际实验输入的可用性和滞后定义必须固定；测试期不能用真实未来输出反复重置。此方法属于主要统计动态对照，均值和持久化参照另列。",
+      "paper_url": "https://joss.theoj.org/papers/10.21105/joss.02384",
+      "implementation_url": "https://github.com/wilsonrljr/sysidentpy",
+      "slug": "arx",
+      "tier": "core",
+      "family": "classical",
+      "effort": "低",
+      "estimated_person_days": [
+        2,
+        4
+      ],
+      "dependency_hint": "sysidentpy",
+      "target_types": [
+        "trajectory"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "规则时钟、离散滞后及递推。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "76b75e4b6701ee7de83988209e36b4a0ee8681f1",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B02",
+      "name": "受控线性高斯状态空间模型",
+      "original_scope": "类别：核心 经典动态。原生范围：隐状态线性转移、外源输入和带噪观测；Kalman滤波进行在线状态推断，预测均值及协方差。Dynamax接口明确支持动力学输入矩阵。",
+      "intended_use": "同细胞连续轨迹预测、部分观测下的状态更新、预测不确定性。",
+      "integration": "训练转移、输入和观测参数，统一缺失观测处理；报告固定参数滤波与参数更新为不同协议。",
+      "comparison": "Kalman滤波是该模型的推断算法，不与SSM另算一个方法；预测时只能filter允许的前缀，不能对完整测试轨迹smooth后再回报预测。高斯噪声不等同任意生物不确定性。",
+      "paper_url": "https://doi.org/10.1115/1.3662552",
+      "implementation_url": "https://github.com/probml/dynamax",
+      "slug": "linear_gaussian_ssm",
+      "tier": "core",
+      "family": "classical",
+      "effort": "中",
+      "estimated_person_days": [
+        4,
+        7
+      ],
+      "dependency_hint": "dynamax",
+      "target_types": [
+        "trajectory"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "控制矩阵、缺失观测、前缀 Kalman filter 与协方差。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "ffc626bf89bf07c7ae7064922f6a373d013c4b17",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B03",
+      "name": "动作条件GRU",
+      "original_scope": "类别：核心 深度序列。原生范围：GRU是离散序列的门控循环单元；原始论文研究序列编码与解码，并非生物干预模型。",
+      "intended_use": "已观测历史和已知外源输入条件下的多步轨迹预测。",
+      "integration": "实现统一数值观测编码、动作通道、时间间隔及缺失掩码，增加回归/概率输出头；采用同一前缀和滚动预测协议。",
+      "comparison": "在方案中标作BioWM任务适配版；不把GRU、多个层数或不同隐藏维度重复计数。规则时钟与非规则时钟处理应明示。",
+      "paper_url": "https://aclanthology.org/D14-1179/",
+      "implementation_url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GRU.html",
+      "slug": "action_gru",
+      "tier": "core",
+      "family": "sequence",
+      "effort": "低",
+      "estimated_person_days": [
+        3,
+        5
+      ],
+      "dependency_hint": "torch",
+      "target_types": [
+        "trajectory",
+        "paired"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A3": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "动作、时间间隔、掩码与滚动回归头。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B04",
+      "name": "动作条件TCN",
+      "original_scope": "类别：核心 深度序列。原生范围：因果膨胀卷积和残差结构用于序列建模，作者提供通用序列基准代码。",
+      "intended_use": "规则采样或统一重采样后的活细胞动态；比较有限感受野和循环记忆。",
+      "integration": "输入观测与动作通道，设定感受野与预测头；统一对非规则采样的因果重采样规则。",
+      "comparison": "原代码不是现成的生物动作模型；插值和填补只能使用预测时允许的信息；不同感受野是同一方法配置。",
+      "paper_url": "https://arxiv.org/abs/1803.01271",
+      "implementation_url": "https://github.com/locuslab/TCN",
+      "slug": "action_tcn",
+      "tier": "core",
+      "family": "sequence",
+      "effort": "中",
+      "estimated_person_days": [
+        4,
+        7
+      ],
+      "dependency_hint": "torch",
+      "target_types": [
+        "trajectory"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "因果重采样、感受野、前缀长度对齐。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "2f8c2b817050206397458dfd1f5a25ce8a32fe65",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B05",
+      "name": "动作条件Transformer",
+      "original_scope": "类别：核心 深度序列。原生范围：注意力序列模型；原始Transformer研究序列转导，官方PyTorch提供带因果掩码的参考组件。",
+      "intended_use": "较长历史、不同动作安排下的未来轨迹预测。",
+      "integration": "采用数值序列编码、时间与动作标记、因果注意力和回归/分布输出；模型规模与搜索预算固定。",
+      "comparison": "需明确定义encoder/decoder与未来输入可见范围；不能让未来观测通过attention或预处理进入模型。仅知道预先安排的未来动作是合法的，不应混入闭环控制器未来生成的动作。",
+      "paper_url": "https://arxiv.org/abs/1706.03762",
+      "implementation_url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Transformer",
+      "slug": "action_transformer",
+      "tier": "core",
+      "family": "sequence",
+      "effort": "中",
+      "estimated_person_days": [
+        5,
+        8
+      ],
+      "dependency_hint": "torch",
+      "target_types": [
+        "trajectory",
+        "paired"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A3": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "因果注意力、未来已定动作、长度及算力配额。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B06",
+      "name": "Latent ODE",
+      "original_scope": "类别：核心 连续时间。原生范围：以隐变量连续ODE和观测编码器处理不规则采样时间序列；作者实现含ODE-RNN编码器。",
+      "intended_use": "不规则时间预测、不同预测间隔与多步误差累积。",
+      "integration": "原始版本先作时间序列参照；动作预测需要显式增加u(t)条件的漂移函数或统一动作条件解码，作为公开说明的适配版。",
+      "comparison": "原始latent ODE不自动支持任意外源干预程序；不能仅把时间标签输入当作已建模动作。ODE-RNN编码器和其Latent ODE整体不重复算两个方法。",
+      "paper_url": "https://proceedings.neurips.cc/paper/2019/file/42a6845a557bef704ad8ac9cb4461d43-Paper.pdf",
+      "implementation_url": "https://github.com/YuliaRubanova/latent_ode",
+      "slug": "latent_ode",
+      "tier": "core",
+      "family": "continuous",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "torch, torchdiffeq",
+      "target_types": [
+        "trajectory"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "动作条件漂移、ODE-RNN前缀及求解器统一。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "c0682d4f52b806fb88d965755892eadd9783f936",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B07",
+      "name": "Neural CDE",
+      "original_scope": "类别：核心 连续时间。原生范围：以观测序列构造连续驱动路径，处理部分观测和不规则多变量时间序列；原始示例主要为序列识别。",
+      "intended_use": "前缀状态推断、新观测进入后的状态更新，再预测未来响应。",
+      "integration": "需添加预测解码器；驱动路径区分真实历史观测与未来已知外源输入。可以用前缀CDE编码器加动作条件动力学解码。",
+      "comparison": "Controlled一词指数学驱动路径，不自动意味着原论文已完成生物干预控制。整段自然三次样条可能使用未来观测，必须按预测前缀拟合或使用因果插值。",
+      "paper_url": "https://proceedings.neurips.cc/paper/2020/hash/4a5876b450b45371f6cfe5047ac8cd45-Abstract.html",
+      "implementation_url": "https://github.com/patrick-kidger/NeuralCDE",
+      "slug": "neural_cde",
+      "tier": "core",
+      "family": "continuous",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "torch, torchcde",
+      "target_types": [
+        "trajectory",
+        "paired"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A3": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "前缀控制路径、插值与动作条件预测头。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "7e529f58441d719d2ce85f56bdee3208a90d5132",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B08",
+      "name": "Latent SDE",
+      "original_scope": "类别：核心 连续时间。原生范围：以随机微分方程表示连续时间隐状态，并通过变分推断学习；torchsde提供论文对应latent_sde示例。",
+      "intended_use": "连续动态的预测分布、轨迹随机性、观测更新及校准评价。",
+      "integration": "增加明确的动作条件漂移/扩散输入、观测模型和前缀推断；按预测采样条数控制推理预算。",
+      "comparison": "随机轨迹采样不自动代表模型认知不确定性或校准良好。训练后验可看完整训练episode，测试推断只能看允许前缀。",
+      "paper_url": "https://proceedings.mlr.press/v118/li20a.html",
+      "implementation_url": "https://github.com/google-research/torchsde",
+      "slug": "latent_sde",
+      "tier": "core",
+      "family": "continuous",
+      "effort": "很高",
+      "estimated_person_days": [
+        10,
+        16
+      ],
+      "dependency_hint": "torch, torchsde",
+      "target_types": [
+        "trajectory"
+      ],
+      "task_support": {
+        "A1": "adapted",
+        "A4": "adapted",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "随机积分、观测过程、前缀后验与采样开销。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "eb3a00e31cbd56176270066ed2f62c394cf6acb7",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": null,
+      "runtime_profile": "trajectory",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B09",
+      "name": "scNODE",
+      "original_scope": "类别：核心 生物组学。原生范围：VAE与神经ODE结合，针对不同时间点的无配对单细胞RNA群体，生成或预测未观察时点的表达分布。",
+      "intended_use": "真实时间群体组学的留出时点预测；作为连续动态在组学中的专用对照。",
+      "integration": "优先运行原生群体时间任务；基因扰动×时间联合条件需明确增加条件变量，单独标识适配版。",
+      "comparison": "生成的细胞路径不是已测真实同细胞轨迹；不得直接用轨迹级准确率评价未配对RNA。其原生能力不包含任意动作顺序或连续实验反馈。",
+      "paper_url": "https://academic.oup.com/bioinformatics/article/40/Supplement_2/ii146/7749071",
+      "implementation_url": "https://github.com/rsinghlab/scNODE",
+      "slug": "scnode",
+      "tier": "core",
+      "family": "omics",
+      "effort": "中",
+      "estimated_person_days": [
+        5,
+        8
+      ],
+      "dependency_hint": "官方 scNODE 环境",
+      "target_types": [
+        "population"
+      ],
+      "task_support": {
+        "A2": "native",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "无配对群体；联合扰动条件另做扩展。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "ba55e8ddecfb74874047517952ab799326b4126d",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": "population_dynamics",
+      "runtime_profile": "scnode",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B10",
+      "name": "MIOFlow",
+      "original_scope": "类别：核心 生物组学。原生范围：利用流形表示、最优传输与神经ODE，从静态群体时间快照重建细胞分布的演化。",
+      "intended_use": "群体时间快照的插值与外推，比较分布误差及表示保持。",
+      "integration": "优先原生群体时间任务。当前作者仓库README已有GAGA与PCA反投影基因空间解码；需锁定实际代码版本并固定训练集表征拟合。",
+      "comparison": "不应再笼统写该方法不能输出基因空间；原论文版本与当前解码流程须区分。其运输耦合不是实测配对；干预程序条件和反馈更新并非自动具备。",
+      "paper_url": "https://papers.neurips.cc/paper_files/paper/2022/hash/bfc03f077688d8885c0a9389d77616d0-Abstract-Conference.html",
+      "implementation_url": "https://github.com/KrishnaswamyLab/MIOFlow",
+      "slug": "mioflow",
+      "tier": "core",
+      "family": "omics",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "官方 MIOFlow 环境",
+      "target_types": [
+        "population"
+      ],
+      "task_support": {
+        "A2": "native",
+        "B": "adapted",
+        "C": "adapted"
+      },
+      "fit_scope": "训练集表征、时间外推和基因空间解码版本。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "4e79ada3ce96feeb3f51ba02c7d999e095eaf7e8",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": "population_dynamics",
+      "runtime_profile": "mioflow",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B11",
+      "name": "CPA",
+      "original_scope": "类别：核心 生物组学。原生范围：分解基础细胞状态、扰动和协变量的生成模型，用于剂量、组合、细胞背景及时间条件的表达预测。",
+      "intended_use": "组合药物、剂量及背景泛化；有真实时点时可作为时间条件终点预测参照。",
+      "integration": "先对接原生AnnData、扰动/剂量/协变量字段；固定输出空间、归一化与对照匹配，按官方版本重跑。",
+      "comparison": "将time作协变量不等于学习历史驱动的连续状态转移；任意未见药物需相应化学表示等输入。不要继承第三方基准旧分数；遗传扰动实现尤其要核对输入与评价真值变换。",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258562/",
+      "implementation_url": "https://github.com/theislab/CPA",
+      "slug": "cpa",
+      "tier": "core",
+      "family": "omics",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "官方 CPA 环境, anndata",
+      "target_types": [
+        "population",
+        "endpoint"
+      ],
+      "task_support": {
+        "A2": "adapted",
+        "B": "native",
+        "C": "adapted"
+      },
+      "fit_scope": "组合剂量与协变量；A2 用时间协变量对照。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "fbd7c0250edc23eff003a10c99655579c53afd63",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": "time_as_covariate",
+      "runtime_profile": "cpa",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B12",
+      "name": "GEARS",
+      "original_scope": "类别：核心 生物组学。原生范围：面向遗传扰动单细胞RNA，以图和基因关系预测未见单基因及多基因扰动的转录结果。",
+      "intended_use": "遗传扰动终点泛化与基因组合；有时间分层时在清楚限定的时点任务上对比。",
+      "integration": "需要基因符号、扰动目标、对照细胞和图资源的一致映射；采用统一的未见扰动拆分。",
+      "comparison": "不原生处理药物光照脉冲或连续动态；不能把跨时间作用与时间条件适配混为原生能力。图先验版本及训练数据重叠须记录。",
+      "paper_url": "https://www.nature.com/articles/s41587-023-01905-6",
+      "implementation_url": "https://github.com/snap-stanford/GEARS",
+      "slug": "gears",
+      "tier": "core",
+      "family": "omics",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "官方 GEARS 环境, PyG",
+      "target_types": [
+        "population",
+        "endpoint"
+      ],
+      "task_support": {
+        "B": "native",
+        "C": "adapted"
+      },
+      "fit_scope": "仅遗传扰动的匹配终点；基因图、对照和符号映射。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "f374e43e197b295016d80395d7a54ddb81cc6769",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "genetic",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": "fixed_time_stratum",
+      "runtime_profile": "gears",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B13",
+      "name": "State",
+      "original_scope": "类别：拓展 跨背景扰动。原生范围：SE细胞表征与ST群体扰动预测模型，作者官方工具页面已引用Cell 2026正式论文；支持遗传及小分子条件与跨背景预测。",
+      "intended_use": "大规模跨细胞背景、零样本或少样本扰动泛化，补充预训练模型对照。",
+      "integration": "明确使用哪个SE/ST权重和基因空间；区分受限训练数据与开放预训练成绩，建立预训练来源重叠登记。",
+      "comparison": "State Transition名称不意味着已支持密集历史滚动或任意动作序列。Tahoe/Parse等可能已用于权重训练，不能把重叠数据当作从未见过的独立外推证据。",
+      "paper_url": "https://arcinstitute.org/tools/state",
+      "implementation_url": "https://github.com/ArcInstitute/state",
+      "slug": "state",
+      "tier": "extension",
+      "family": "cross_context",
+      "effort": "很高",
+      "estimated_person_days": [
+        10,
+        16
+      ],
+      "dependency_hint": "官方 State SE/ST 环境与权重",
+      "target_types": [
+        "population",
+        "endpoint"
+      ],
+      "task_support": {
+        "A2": "adapted",
+        "B": "native",
+        "C": "adapted"
+      },
+      "fit_scope": "A2 控制轨道从头拟合，以真实采样时刻为连续协变量，使用无细胞配对的分布损失。开放预训练轨道执行权重暴露、资源预算及基因空间审计。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "9bbfe78a434a55205e4de834e1ea99f85f7a3add",
+      "environment_lock": null,
+      "weights": "models/pretrained/B13",
+      "external_training_overlap": "ST-HVG-Tahoe 对应 O09，ST-HVG-Parse 对应 O10。SE-600M 按其预训练资料逐来源审核。",
+      "intervention_scope": "any",
+      "tracks": [
+        "controlled",
+        "open_pretrained"
+      ],
+      "population_profile": "time_as_covariate",
+      "runtime_profile": "state",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B14",
+      "name": "TxPert 公开图版本",
+      "original_scope": "类别：拓展 跨背景遗传扰动。原生范围：利用多个基因关系知识图、基础状态与扰动表示预测未见遗传扰动、组合及跨细胞系响应。",
+      "intended_use": "跨背景和未见遗传扰动的强对照；优先明确公开可复现版本。",
+      "integration": "采用官方公开图和权重版本，重建统一数据划分及对照匹配；所有基因选择只用训练集或协议明确允许的无标签目标背景。",
+      "comparison": "论文最强配置部分使用未公开的PxMap/TxMap，公开版本不得冒称全量原论文配置。官方示例包含按测试细胞系选择HVG的流程，需按BioWM允许的信息范围审计。",
+      "paper_url": "https://www.nature.com/articles/s41587-026-03113-4",
+      "implementation_url": "https://github.com/valence-labs/TxPert",
+      "slug": "txpert_public_graph",
+      "tier": "extension",
+      "family": "cross_context",
+      "effort": "很高",
+      "estimated_person_days": [
+        9,
+        15
+      ],
+      "dependency_hint": "TxPert 官方公开图和依赖",
+      "target_types": [
+        "population",
+        "endpoint"
+      ],
+      "task_support": {
+        "B": "native",
+        "C": "adapted"
+      },
+      "fit_scope": "公开图版本与合法HVG拟合，遗传扰动和跨细胞系。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "08d82eea86746b044cf7531f4ec8c5f60e1cb73f",
+      "environment_lock": null,
+      "weights": "models/pretrained/B14/checkpoints.zip",
+      "external_training_overlap": "按作者的同细胞系与跨细胞系训练划分逐 checkpoint 审计。",
+      "intervention_scope": "genetic",
+      "tracks": [
+        "controlled",
+        "open_pretrained"
+      ],
+      "population_profile": "fixed_time_stratum",
+      "runtime_profile": "txpert",
+      "runtime_specification": "configs/method_runtimes.json"
+    },
+    {
+      "id": "B15",
+      "name": "scLAMBDA",
+      "original_scope": "类别：拓展 遗传扰动生成。原生范围：分离基础细胞状态与扰动状态的生成模型，借助基因嵌入预测单基因/多基因扰动；官方仓库有多细胞系训练入口。",
+      "intended_use": "未见遗传扰动、基因组合和跨背景适配；补充不同扰动表示机制。",
+      "integration": "准备官方要求的对数化表达、基因嵌入与条件标记，冻结嵌入版本；使用多细胞系模块时说明context输入。",
+      "comparison": "作者仓库当前引用2024预印本，方案不擅自标为Nature Methods论文。其可靠性分数不等于已校准概率，不支持直接用于任意连续动态。",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+      "implementation_url": "https://github.com/gefeiwang/scLAMBDA",
+      "slug": "sclambda",
+      "tier": "extension",
+      "family": "omics_generation",
+      "effort": "高",
+      "estimated_person_days": [
+        7,
+        12
+      ],
+      "dependency_hint": "官方 scLAMBDA 环境与基因嵌入",
+      "target_types": [
+        "population",
+        "endpoint"
+      ],
+      "task_support": {
+        "B": "native",
+        "C": "adapted"
+      },
+      "fit_scope": "对数表达、基因嵌入版本、多细胞系入口。",
+      "status": "configured",
+      "entrypoint": null,
+      "revision": "a5be849797eb26e098c7002b819a5261f51dbead",
+      "environment_lock": null,
+      "weights": null,
+      "external_training_overlap": null,
+      "intervention_scope": "genetic",
+      "tracks": [
+        "controlled"
+      ],
+      "population_profile": "fixed_time_stratum",
+      "runtime_profile": "sclambda",
+      "runtime_specification": "configs/method_runtimes.json"
+    }
+  ],
+  "internal_projects": [
+    {
+      "id": "I01",
+      "name": "BioWM-Dynamics",
+      "tasks": [
+        "A1",
+        "A4"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    },
+    {
+      "id": "I02",
+      "name": "VCell-Loop",
+      "tasks": [
+        "B",
+        "C"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    },
+    {
+      "id": "I03",
+      "name": "BioWM-Lab",
+      "tasks": [
+        "D"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    }
+  ],
+  "references": [
+    {
+      "id": "mean",
+      "name": "训练均值",
+      "tasks": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B",
+        "C"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    },
+    {
+      "id": "persistence",
+      "name": "持久化 / 最近群体快照",
+      "tasks": [
+        "A1",
+        "A2",
+        "A4"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    },
+    {
+      "id": "linear_trend",
+      "name": "简单趋势",
+      "tasks": [
+        "A1",
+        "A4"
+      ],
+      "entrypoint": null,
+      "status": "configured"
+    }
+  ],
+  "selection_strategies": [
+    "random",
+    "greedy",
+    "uncertainty_acquisition",
+    "information_sampling"
+  ],
+  "update_strategies": [
+    "frozen",
+    "simple_calibration",
+    "cumulative_refit",
+    "fine_tune",
+    "replay",
+    "posterior_update",
+    "retrieval_update"
+  ],
+  "fallback": {
+    "if_only_12": "可交换 B13 与 B07 的核心/拓展位置，保留全体登记；当前采用附录原始名单。"
+  },
+  "selector_entrypoints": {
+    "random": null,
+    "greedy": null,
+    "uncertainty_acquisition": null,
+    "information_sampling": null
+  }
+}

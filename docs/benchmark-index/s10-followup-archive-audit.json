@@ -1,0 +1,169 @@
+{
+  "acquisition_date_audit": {
+    "audit_script_sha256": "f14730d8efb750c9122b1ea7df2ef4d8e5a871a353807ad67ff4f593dcbbf1d9",
+    "checked_utc": "2026-11-29T16:41:45+00:00",
+    "date_field": "dataTbl.Name leading YYYY-MM-DD before the first underscore",
+    "date_groups": {
+      "2016-07-31": {
+        "complete_export_rows": 1517,
+        "recording_field_pairs": 33,
+        "recordings": 5,
+        "tracks": 1619
+      },
+      "2016-08-01": {
+        "complete_export_rows": 1424,
+        "recording_field_pairs": 35,
+        "recordings": 5,
+        "tracks": 1554
+      },
+      "2016-10-18": {
+        "complete_export_rows": 1674,
+        "recording_field_pairs": 18,
+        "recordings": 3,
+        "tracks": 1762
+      },
+      "2017-06-01": {
+        "complete_export_rows": 1753,
+        "recording_field_pairs": 21,
+        "recordings": 3,
+        "tracks": 1827
+      },
+      "2017-10-26": {
+        "complete_export_rows": 76,
+        "recording_field_pairs": 1,
+        "recordings": 1,
+        "tracks": 76
+      },
+      "2017-12-22": {
+        "complete_export_rows": 1731,
+        "recording_field_pairs": 21,
+        "recordings": 3,
+        "tracks": 1777
+      },
+      "2018-01-18": {
+        "complete_export_rows": 542,
+        "recording_field_pairs": 10,
+        "recordings": 1,
+        "tracks": 565
+      }
+    },
+    "frame_coordinates": {
+      "complete_export_rows_with_frame_out_below_array_width": 56,
+      "frame_in_max": 3,
+      "frame_in_min": 1,
+      "frame_out_max": 289,
+      "frame_out_min": 2
+    },
+    "original_known_acquisition_dates": [
+      "2015-06-29",
+      "2015-06-30",
+      "2015-07-01",
+      "2015-07-02",
+      "2015-07-13",
+      "2015-07-14",
+      "2015-07-23",
+      "2015-09-03"
+    ],
+    "original_undated_recording_ids": [
+      "274"
+    ],
+    "overlap_with_original_known_dates": [],
+    "parser_sha256": "fb712f6193db3a1d37e57510eff3fb588dd7fe53f5dd5b4e9dc57e623c52c1cb",
+    "published_provenance": {
+      "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12218168/",
+      "article_scope": "The published fitting cohort represents ten replicates. Verifying the seven date labels in this file as distinct biological replicates requires an archive-to-replicate mapping.",
+      "author_supplement": "https://escholarship.org/content/qt16j1b6cr/qt16j1b6cr_noSplash_1a5cc2912d164df3967fb8257020f068.pdf",
+      "data_scope": "The Dryad README documents experimental signals before model rescaling. Verification of tracking and selection at the forecast origin requires the precursor observations or the precise export procedure.",
+      "supplement_scope": "The authors report background normalization and baseline adjustment and exclude cells identified as mitotic or drifting out of view. Eligibility using information available at the prediction origin requires separate evidence for this file.",
+      "supplement_section": "1.4 Image analysis and processing"
+    },
+    "recording_id_to_date": {
+      "486": "2016-07-31",
+      "487": "2016-07-31",
+      "488": "2016-07-31",
+      "489": "2016-07-31",
+      "490": "2016-07-31",
+      "491": "2016-08-01",
+      "492": "2016-08-01",
+      "493": "2016-08-01",
+      "494": "2016-08-01",
+      "495": "2016-08-01",
+      "549": "2016-10-18",
+      "550": "2016-10-18",
+      "551": "2016-10-18",
+      "662": "2017-06-01",
+      "663": "2017-06-01",
+      "664": "2017-06-01",
+      "757": "2017-10-26",
+      "777": "2017-12-22",
+      "778": "2017-12-22",
+      "779": "2017-12-22",
+      "783": "2018-01-18"
+    }
+  },
+  "author_git_blob": "822ec0473034ca8e0b65ee63e6018ba5e6295d5d",
+  "checked_utc": "2026-11-29T15:54:49+00:00",
+  "columns": 80,
+  "dryad_file_id": 4082732,
+  "dryad_file_stream_status": 403,
+  "dryad_metadata_status": 200,
+  "dryad_record": "https://doi.org/10.5061/dryad.8cz8w9h3d",
+  "file_bytes": 34598012,
+  "fully_finite_rows": 8717,
+  "identity_fields": [
+    "ExptID",
+    "XYPos",
+    "CellID",
+    "FrameIn",
+    "FrameOut",
+    "Parent",
+    "Edge"
+  ],
+  "matlab_table_variables": [
+    "dataTbl"
+  ],
+  "original_subset_recordings": 27,
+  "original_subset_sha256": "403ff5cd78102d0d8b2b837f47c26930d6a48b3e4c71188a63b08fbe694a874d",
+  "public_author_archive": "https://github.com/Xiaolu-Guo/Virtual_single_cell_NFkB/blob/2daab0f42c126920889b6b72106f25c39e7b6f1f/lib/Exp_data_Ade.mat",
+  "reader_sha256": "517308ccdbec62201eb72ff49b0eb77e64502ae9d52c7b6602aabae1930133bd",
+  "reader_source": "https://github.com/popylar-org/prfmodel/blob/26ee836dda6171ee50c3e2308760c478679ace5f/src/prfmodel/examples/_matlab.py",
+  "recording_counts": {
+    "486": 264,
+    "487": 251,
+    "488": 385,
+    "489": 318,
+    "490": 401,
+    "491": 186,
+    "492": 258,
+    "493": 457,
+    "494": 316,
+    "495": 337,
+    "549": 605,
+    "550": 630,
+    "551": 527,
+    "662": 647,
+    "663": 755,
+    "664": 425,
+    "757": 76,
+    "777": 668,
+    "778": 548,
+    "779": 561,
+    "783": 565
+  },
+  "remaining": [
+    "authoritative correspondence between the dated recording groups of the follow-up archive and their biological replicate or experiment units",
+    "prefix-visible tracking and eligibility from the original measurements or a documented causal export, including how exported signal columns relate to track frame indices",
+    "cross-release linkage for any shared acquisitions or cells, including original subset recording 274 without a verified date"
+  ],
+  "scope": "The follow-up release has seven verified date labels. The original dated subset and the follow-up release remain separate provenance records.",
+  "sha256": "69bf49aafa8b77c6785cfd3d2350cbc3cf4ec895536d910fd66c76540287c75d",
+  "shared_recording_ids": 0,
+  "source_id": "S10",
+  "status": "candidate_provenance_audited",
+  "table_decode": "Resolved the only MCOS property block containing data, varnames, nrows and nvars.",
+  "trace_frames": 139,
+  "trace_rows": 9180,
+  "track_end_indices_below_five": 21,
+  "track_end_indices_beyond_signal_width": 7528,
+  "unique_experiment_field_cell_keys": 9180
+}

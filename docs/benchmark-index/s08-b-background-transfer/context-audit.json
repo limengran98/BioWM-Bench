@@ -1,0 +1,272 @@
+{
+  "checked_utc": "2026-12-04T20:15:03+00:00",
+  "source": "S08",
+  "release": "https://zenodo.org/records/15282876",
+  "archive_sha256_from_frozen_a1": "ee6282b775fbcba5d961e1ddf20dabeac508afb8ca60998153c74b53f9219535",
+  "archive_license": "CC-BY-4.0",
+  "archive_license_evidence_sha256": {
+    "Nalecz-Jawecki_et_al--Source_Data/README.txt": "c6319df00b5247a984fb2f21c52e8248100d4835d82c6c53e1cddf599c2224ae",
+    "Nalecz-Jawecki_et_al--Source_Data/LICENCE": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
+  },
+  "biological_acquisitions_by_cell_line": {
+    "STE1": 2,
+    "BEAS2B": 4
+  },
+  "technical_well_files": 48,
+  "recorded_schedule_count": 1,
+  "acquisitions": {
+    "2024-07-30-STE1": {
+      "date": "2024-07-30",
+      "cell_line": "STE1",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "ste1_03C": [
+          1,
+          2
+        ],
+        "ste1_0C": [
+          1,
+          2
+        ],
+        "ste1_1C": [
+          1,
+          2
+        ],
+        "ste1_3C": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {},
+      "metadata_sha256": "34a426a860eaa04f6f5e5e715df6dd557e3b88c1d5f75076958228d51119948a"
+    },
+    "2024-08-08-STE1": {
+      "date": "2024-08-08",
+      "cell_line": "STE1",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "ste1_C0": [
+          1,
+          2
+        ],
+        "ste1_C03": [
+          1,
+          2
+        ],
+        "ste1_C1": [
+          1,
+          2
+        ],
+        "ste1_C3": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {},
+      "metadata_sha256": "d6f2a97c37d1d5eb0687b32e71496a8cd8206c56c4a1b3c15bc3a791468b43c2"
+    },
+    "2024-10-22-BEAS2B": {
+      "date": "2024-10-22",
+      "cell_line": "BEAS2B",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "b2b_B2B": [
+          1,
+          2
+        ],
+        "b2b_CSA": [
+          1,
+          2
+        ],
+        "b2b_criz": [
+          1,
+          2
+        ],
+        "b2b_trem": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {},
+      "metadata_sha256": "a5dc70fc449d0f5fb038d11bcaa4e7d30ecab7ed70b22caf1307c3f3f12a14af"
+    },
+    "2024-11-27-BEAS2B": {
+      "date": "2024-11-27",
+      "cell_line": "BEAS2B",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "criz": [
+          1,
+          2
+        ],
+        "csa": [
+          1,
+          2
+        ],
+        "trm": [
+          1,
+          2
+        ],
+        "wt": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {},
+      "metadata_sha256": "d6fe3fdb4ebd5f6d59095b04ae465cd90dd86d5b8737fd8f217bd31d2d1e8a54"
+    },
+    "2024-12-23-BEAS2B": {
+      "date": "2024-12-23",
+      "cell_line": "BEAS2B",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "b2b_CSA": [
+          1,
+          2
+        ],
+        "b2b_T_C": [
+          1,
+          2
+        ],
+        "b2b_ctrl": [
+          1,
+          2
+        ],
+        "b2b_tram": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {
+        "receptor_upper_thr": 2
+      },
+      "metadata_sha256": "1f941b6e423a3d4db4acad7b7798dfc15766c1eae5ddaaa2045b0cab532ee444"
+    },
+    "2025-02-04-BEAS2B": {
+      "date": "2025-02-04",
+      "cell_line": "BEAS2B",
+      "seconds_per_timepoint": 60,
+      "technical_pairs": {
+        "b2b_c": [
+          1,
+          2
+        ],
+        "b2b_ctrl": [
+          1,
+          2
+        ],
+        "b2b_t": [
+          1,
+          2
+        ],
+        "b2b_tc": [
+          1,
+          2
+        ]
+      },
+      "recorded_schedule_sha256": "247563ff903e7aee8263b9beae3b67c131dbdcd996795eaf8de48d26c65f5a0b",
+      "well_metadata_fields": [
+        "exposition",
+        "inhibitors",
+        "path_images",
+        "path_perinucs",
+        "path_shuttletracker_config",
+        "path_tracks",
+        "repetition"
+      ],
+      "duplicate_non_design_yaml_keys": {},
+      "metadata_sha256": "6e766d2b48b4a5a05a1fcd2749d7fb1f91d4a44a48bf394a5a59c515627811fc"
+    }
+  },
+  "readiness": {
+    "B": "A one-way STE1-to-BEAS2B same-stimulus candidate can separate target support, validation and query by acquisition date. Three conditions occur on every BEAS2B date. Only the no-inhibitor-listed context occurs on every date of both lines. Two STE1 acquisitions do not support three disjoint target partitions in the reverse direction. A benchmark scoring split and support budget have not been frozen.",
+    "C": "Archive condition annotations are aligned to wells. The release contains one realized stimulus schedule. A source-specific feedback order, old-task holdout and independent fixed query are not yet frozen."
+  },
+  "condition_label_audit": {
+    "checked_utc": "2026-12-04T20:42:53+00:00",
+    "key": "Archive inhibitors field; missing or null is recorded as no inhibitor listed",
+    "technical_wells_per_condition_per_acquisition": 2,
+    "condition_count_by_acquisition": {
+      "2024-07-30-STE1": 4,
+      "2024-08-08-STE1": 4,
+      "2024-10-22-BEAS2B": 4,
+      "2024-11-27-BEAS2B": 4,
+      "2024-12-23-BEAS2B": 4,
+      "2025-02-04-BEAS2B": 4
+    },
+    "missing_inhibitors_key_wells_by_acquisition": {
+      "2024-07-30-STE1": 2,
+      "2024-08-08-STE1": 2,
+      "2024-10-22-BEAS2B": 2,
+      "2024-11-27-BEAS2B": 2,
+      "2024-12-23-BEAS2B": 2,
+      "2025-02-04-BEAS2B": 2
+    },
+    "condition_count_present_on_every_acquisition_within_cell_line": {
+      "STE1": 4,
+      "BEAS2B": 3
+    },
+    "condition_count_present_on_every_acquisition_across_cell_lines": 1,
+    "condition_count_present_in_both_cell_lines_on_any_acquisition": 2,
+    "coverage_distribution_by_cell_line": {
+      "STE1": {
+        "2": 4
+      },
+      "BEAS2B": {
+        "2": 2,
+        "4": 3
+      }
+    },
+    "condition_present_on_every_acquisition_across_cell_lines": "no inhibitor listed"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "coverage": {
+    "S05": {
+      "rounds": 280,
+      "positions": 1680,
+      "scored_cell_windows": 1667072
+    },
+    "S06": {
+      "rounds": 124,
+      "positions": 744,
+      "scored_cell_windows": 298880
+    },
+    "S07": {
+      "rounds": 78,
+      "positions": 1695,
+      "scored_cell_windows": 226501
+    }
+  },
+  "decisions": 482,
+  "policy_rows": 2892,
+  "summary_rows": 18,
+  "checked_static_rows": 1738,
+  "replay_scores_identical": true,
+  "modules": {
+    "decision_pilot.py": "70155e820d77c5455661125f299bcda920b6b3279a4c5780cc82367726486f2b",
+    "decision_static.py": "c31d8ace3d46afba67eed6db8fd42b41f1de84c4adb5444289da60ea14963b5c",
+    "decision_summary.py": "d2dbfd720b1d5934cbb76d12ab7abc9341ee411bd86750fce7f9f8795d62d6c2",
+    "verify_decision_pilot.py": "8e001cf42fecb33610ddccc82b35e0b8043b1b6b0cf197a8de6315632e39f61b"
+  },
+  "files": {
+    "acquisitions.csv": "4af9b0acb79bcf330ce6f617ef0b7872f178514cdfdbf1ebefa4c708f9e635a1",
+    "counts.csv": "97a65136599b19dc4c53a0938c041161084ad4c01dfd4b9508ba7e36e3f0ab49",
+    "episodes.csv": "0ffdb924560d76432c292e2911c7556547cb5e6064b8f04747558e8f80ae741d",
+    "folds.csv": "2f28bd4a29aa35440c81d7703ef881eda38fb3483ce51236c22fbfa681c5ee4a",
+    "primary/S05.csv": "e0bb0a5f1c34bdb9e1e7faad6339cd0a8743f1aaf92ce097833fb0359d58e7b6",
+    "primary/S05.json": "d54eca888190b7887c7c4e075fe53305c50c508e0f6ea5af65326fe8a85084a2",
+    "primary/S06.csv": "d0e7ae06c325ed8530c3eda5ee85ef3e108eb11dad61c7f22783305c05b735cc",
+    "primary/S06.json": "b2af29526ba1fb0e19f58c063e09429812beb49b9538776e47eb0551bfd5428f",
+    "primary/S07.csv": "46c82221ecf181f32d325c248befd61fb571bbf10bfd6e1a9c234b8e9828db1f",
+    "primary/S07.json": "8c860807d891e9dc24b18a165335c523a3cd0112541524b6dd1030b4a23c4029",
+    "protocol.md": "ade418ed045715a978237d370fa7c9fc070059aafe85c020dc21bb9a3c50a85f",
+    "replay/S05.csv": "e0bb0a5f1c34bdb9e1e7faad6339cd0a8743f1aaf92ce097833fb0359d58e7b6",
+    "replay/S05.json": "be0dbfb692e7c539ce2557eb5bf607ea48780399c0e24fb08f10dad8485b2c69",
+    "replay/S06.csv": "d0e7ae06c325ed8530c3eda5ee85ef3e108eb11dad61c7f22783305c05b735cc",
+    "replay/S06.json": "d2724ea82365ec4bf43158b02d66d496be383417a3ce13535f383f6a08d88637",
+    "replay/S07.csv": "46c82221ecf181f32d325c248befd61fb571bbf10bfd6e1a9c234b8e9828db1f",
+    "replay/S07.json": "e93c05ed4bfa594674831787d5b1c919a67b74c12692c7bbc8bd584faa421797",
+    "single_model.csv": "27afc2327427cf49f3836d8d458ab592c7e9e70f0d19e1e7d83ff9ec72669bfd",
+    "static-protocol.md": "c2ea72783a5943e0098669b7f8e52e6d9a424b99ed29f8e4a7a169cac377d7db",
+    "static_folds.csv": "1e5ec71293d18ff28824c3ac90481c249c80a01f4a26dc5d6702d620c7c48b3d",
+    "static_rounds.csv": "074271895b9d31364f9f69ae5309f50a3ecb543c9ca838379c9353756ff9fd32",
+    "static_summary.csv": "049620884da39a7f9a4ea146d82fc18921a99990d33e9b8cca1a7b255482444b",
+    "summary.csv": "9fd50a2b58fbf52c04c7396c6eec9276393d895b5027acd396a84cca2a956b0b"
+  }
+}

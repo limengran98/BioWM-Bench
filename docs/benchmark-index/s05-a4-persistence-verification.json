@@ -1,0 +1,794 @@
+{
+  "folds": {
+    "1": {
+      "acquisition": "release-replicate-1",
+      "acquisition_scores": {
+        "CpG_R1": {
+          "acquisition": "SL033 2019-09-24-04",
+          "hidden_no_previous_observation": 652,
+          "scored_cells": 7942,
+          "scored_windows": 192116,
+          "scores": {
+            "persistence": {
+              "frozen": 0.29479592871990584,
+              "update_gain": 0.031477957719087624,
+              "updated": 0.2633179710008182
+            }
+          },
+          "windows_without_truth": 4377
+        },
+        "LPS_R1": {
+          "acquisition": "SL039 191021-03",
+          "hidden_no_previous_observation": 538,
+          "scored_cells": 5416,
+          "scored_windows": 133625,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3255657614255801,
+              "update_gain": 0.04028744565204273,
+              "updated": 0.28527831577353735
+            }
+          },
+          "windows_without_truth": 3378
+        },
+        "P3C4_R1": {
+          "acquisition": "2020-10-20",
+          "hidden_no_previous_observation": 1687,
+          "scored_cells": 12825,
+          "scored_windows": 261145,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3279413196181209,
+              "update_gain": 0.04317105861803311,
+              "updated": 0.2847702610000878
+            }
+          },
+          "windows_without_truth": 10788
+        },
+        "TNF_R1": {
+          "acquisition": "SL034 2019-09-25-02",
+          "hidden_no_previous_observation": 624,
+          "scored_cells": 7684,
+          "scored_windows": 138001,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2540301297028562,
+              "update_gain": 0.02888022351692421,
+              "updated": 0.225149906185932
+            }
+          },
+          "windows_without_truth": 3524
+        }
+      },
+      "fold": 1,
+      "fold_update_gain": {
+        "persistence": 0.03595417137652196
+      },
+      "hidden_no_previous_observation": 3501,
+      "scored_cells": 33867,
+      "scored_windows": 724887,
+      "scores": {
+        "persistence": {
+          "frozen": 0.3005832848666158,
+          "update_gain": 0.03595417137652196,
+          "updated": 0.2646291134900938
+        }
+      },
+      "well_scores": {
+        "111": {
+          "hidden_no_previous_observation": 92,
+          "scored_cells": 864,
+          "scored_windows": 21096,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2677526496064922,
+              "update_gain": 0.022813138922552156,
+              "updated": 0.24493951068394004
+            }
+          },
+          "windows_without_truth": 549
+        },
+        "112": {
+          "hidden_no_previous_observation": 157,
+          "scored_cells": 1394,
+          "scored_windows": 30687,
+          "scores": {
+            "persistence": {
+              "frozen": 0.27078968479357446,
+              "update_gain": 0.022866337095759304,
+              "updated": 0.24792334769781516
+            }
+          },
+          "windows_without_truth": 1077
+        },
+        "113": {
+          "hidden_no_previous_observation": 98,
+          "scored_cells": 950,
+          "scored_windows": 22755,
+          "scores": {
+            "persistence": {
+              "frozen": 0.32552520015283626,
+              "update_gain": 0.07416002853932313,
+              "updated": 0.2513651716135131
+            }
+          },
+          "windows_without_truth": 611
+        },
+        "114": {
+          "hidden_no_previous_observation": 63,
+          "scored_cells": 711,
+          "scored_windows": 19083,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3166746433942337,
+              "update_gain": 0.03538552520983612,
+              "updated": 0.28128911818439756
+            }
+          },
+          "windows_without_truth": 356
+        },
+        "115": {
+          "hidden_no_previous_observation": 68,
+          "scored_cells": 709,
+          "scored_windows": 18255,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3569290136005267,
+              "update_gain": 0.04944985198237045,
+              "updated": 0.30747916161815625
+            }
+          },
+          "windows_without_truth": 415
+        },
+        "116": {
+          "hidden_no_previous_observation": 60,
+          "scored_cells": 788,
+          "scored_windows": 21749,
+          "scores": {
+            "persistence": {
+              "frozen": 0.4157233770058172,
+              "update_gain": 0.03704979216241516,
+              "updated": 0.378673584843402
+            }
+          },
+          "windows_without_truth": 370
+        },
+        "159": {
+          "hidden_no_previous_observation": 141,
+          "scored_cells": 1561,
+          "scored_windows": 36818,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2151350044795129,
+              "update_gain": 0.017478047790894985,
+              "updated": 0.1976569566886179
+            }
+          },
+          "windows_without_truth": 909
+        },
+        "160": {
+          "hidden_no_previous_observation": 46,
+          "scored_cells": 862,
+          "scored_windows": 22952,
+          "scores": {
+            "persistence": {
+              "frozen": 0.22964079316428682,
+              "update_gain": 0.012544450654252942,
+              "updated": 0.21709634251003387
+            }
+          },
+          "windows_without_truth": 371
+        },
+        "161": {
+          "hidden_no_previous_observation": 137,
+          "scored_cells": 1295,
+          "scored_windows": 29990,
+          "scores": {
+            "persistence": {
+              "frozen": 0.242791774460406,
+              "update_gain": 0.015234210009112209,
+              "updated": 0.2275575644512938
+            }
+          },
+          "windows_without_truth": 822
+        },
+        "162": {
+          "hidden_no_previous_observation": 97,
+          "scored_cells": 1321,
+          "scored_windows": 32624,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3253028323476705,
+              "update_gain": 0.040952207655705564,
+              "updated": 0.2843506246919649
+            }
+          },
+          "windows_without_truth": 677
+        },
+        "163": {
+          "hidden_no_previous_observation": 62,
+          "scored_cells": 1180,
+          "scored_windows": 30422,
+          "scores": {
+            "persistence": {
+              "frozen": 0.37084669119204583,
+              "update_gain": 0.04803110919024223,
+              "updated": 0.3228155820018036
+            }
+          },
+          "windows_without_truth": 548
+        },
+        "164": {
+          "hidden_no_previous_observation": 169,
+          "scored_cells": 1723,
+          "scored_windows": 39310,
+          "scores": {
+            "persistence": {
+              "frozen": 0.38505847667551313,
+              "update_gain": 0.05462772101431784,
+              "updated": 0.3304307556611953
+            }
+          },
+          "windows_without_truth": 1050
+        },
+        "165": {
+          "hidden_no_previous_observation": 39,
+          "scored_cells": 642,
+          "scored_windows": 12371,
+          "scores": {
+            "persistence": {
+              "frozen": 0.19896394932712322,
+              "update_gain": 0.008772028618359129,
+              "updated": 0.1901919207087641
+            }
+          },
+          "windows_without_truth": 230
+        },
+        "166": {
+          "hidden_no_previous_observation": 58,
+          "scored_cells": 905,
+          "scored_windows": 17402,
+          "scores": {
+            "persistence": {
+              "frozen": 0.18801376787881946,
+              "update_gain": 0.015674589122306765,
+              "updated": 0.1723391787565127
+            }
+          },
+          "windows_without_truth": 324
+        },
+        "167": {
+          "hidden_no_previous_observation": 127,
+          "scored_cells": 1482,
+          "scored_windows": 26352,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2296568507524012,
+              "update_gain": 0.02847648079482154,
+              "updated": 0.20118036995757965
+            }
+          },
+          "windows_without_truth": 697
+        },
+        "168": {
+          "hidden_no_previous_observation": 114,
+          "scored_cells": 1374,
+          "scored_windows": 24621,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2616319227781116,
+              "update_gain": 0.036609904711354974,
+              "updated": 0.22502201806675662
+            }
+          },
+          "windows_without_truth": 621
+        },
+        "169": {
+          "hidden_no_previous_observation": 151,
+          "scored_cells": 1684,
+          "scored_windows": 28355,
+          "scores": {
+            "persistence": {
+              "frozen": 0.31674253161460664,
+              "update_gain": 0.04142480082196193,
+              "updated": 0.2753177307926447
+            }
+          },
+          "windows_without_truth": 924
+        },
+        "170": {
+          "hidden_no_previous_observation": 135,
+          "scored_cells": 1597,
+          "scored_windows": 28900,
+          "scores": {
+            "persistence": {
+              "frozen": 0.32917175586607506,
+              "update_gain": 0.04232353703274089,
+              "updated": 0.28684821883333417
+            }
+          },
+          "windows_without_truth": 728
+        },
+        "189": {
+          "hidden_no_previous_observation": 396,
+          "scored_cells": 2935,
+          "scored_windows": 55863,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3091795408966522,
+              "update_gain": 0.026917567813038557,
+              "updated": 0.28226197308361367
+            }
+          },
+          "windows_without_truth": 2752
+        },
+        "190": {
+          "hidden_no_previous_observation": 260,
+          "scored_cells": 1994,
+          "scored_windows": 42182,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2807755153062855,
+              "update_gain": 0.014451455884212372,
+              "updated": 0.2663240594220731
+            }
+          },
+          "windows_without_truth": 1530
+        },
+        "191": {
+          "hidden_no_previous_observation": 196,
+          "scored_cells": 1585,
+          "scored_windows": 34323,
+          "scores": {
+            "persistence": {
+              "frozen": 0.27787102557150534,
+              "update_gain": 0.0360360691186426,
+              "updated": 0.24183495645286274
+            }
+          },
+          "windows_without_truth": 1245
+        },
+        "192": {
+          "hidden_no_previous_observation": 140,
+          "scored_cells": 1302,
+          "scored_windows": 31313,
+          "scores": {
+            "persistence": {
+              "frozen": 0.40571254082437874,
+              "update_gain": 0.09351136962086454,
+              "updated": 0.3122011712035142
+            }
+          },
+          "windows_without_truth": 799
+        },
+        "193": {
+          "hidden_no_previous_observation": 211,
+          "scored_cells": 1810,
+          "scored_windows": 40101,
+          "scores": {
+            "persistence": {
+              "frozen": 0.32575260780898124,
+              "update_gain": 0.04063147286828728,
+              "updated": 0.28512113494069397
+            }
+          },
+          "windows_without_truth": 1427
+        },
+        "194": {
+          "hidden_no_previous_observation": 484,
+          "scored_cells": 3199,
+          "scored_windows": 57363,
+          "scores": {
+            "persistence": {
+              "frozen": 0.36835668730092236,
+              "update_gain": 0.0474784164031532,
+              "updated": 0.32087827089776916
+            }
+          },
+          "windows_without_truth": 3035
+        }
+      },
+      "windows_without_truth": 22067
+    },
+    "2": {
+      "acquisition": "release-replicate-2",
+      "acquisition_scores": {
+        "CpG_R2": {
+          "acquisition": "SL043 191028-02",
+          "hidden_no_previous_observation": 1747,
+          "scored_cells": 13614,
+          "scored_windows": 276850,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2600505018215625,
+              "update_gain": 0.030571423880445453,
+              "updated": 0.22947907794111702
+            }
+          },
+          "windows_without_truth": 12209
+        },
+        "LPS_R2": {
+          "acquisition": "SL044 191029-04",
+          "hidden_no_previous_observation": 1401,
+          "scored_cells": 12364,
+          "scored_windows": 265218,
+          "scores": {
+            "persistence": {
+              "frozen": 0.28520998143459675,
+              "update_gain": 0.03554225849327705,
+              "updated": 0.2496677229413197
+            }
+          },
+          "windows_without_truth": 10526
+        },
+        "P3C4_R2": {
+          "acquisition": "SL042 191024-02",
+          "hidden_no_previous_observation": 907,
+          "scored_cells": 8313,
+          "scored_windows": 194469,
+          "scores": {
+            "persistence": {
+              "frozen": 0.23274447369469314,
+              "update_gain": 0.02881572492095913,
+              "updated": 0.20392874877373401
+            }
+          },
+          "windows_without_truth": 5697
+        },
+        "TNF_R2": {
+          "acquisition": "SL040 191022-02",
+          "hidden_no_previous_observation": 1256,
+          "scored_cells": 10443,
+          "scored_windows": 229140,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2487928009390544,
+              "update_gain": 0.027099872054442864,
+              "updated": 0.22169292888461153
+            }
+          },
+          "windows_without_truth": 8212
+        }
+      },
+      "fold": 2,
+      "fold_update_gain": {
+        "persistence": 0.03050731983728114
+      },
+      "hidden_no_previous_observation": 5311,
+      "scored_cells": 44734,
+      "scored_windows": 965677,
+      "scores": {
+        "persistence": {
+          "frozen": 0.2566994394724767,
+          "update_gain": 0.03050731983728114,
+          "updated": 0.22619211963519556
+        }
+      },
+      "well_scores": {
+        "117": {
+          "hidden_no_previous_observation": 340,
+          "scored_cells": 2476,
+          "scored_windows": 47751,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2091089821288776,
+              "update_gain": 0.015903027233933803,
+              "updated": 0.1932059548949438
+            }
+          },
+          "windows_without_truth": 2414
+        },
+        "118": {
+          "hidden_no_previous_observation": 275,
+          "scored_cells": 2239,
+          "scored_windows": 49242,
+          "scores": {
+            "persistence": {
+              "frozen": 0.20870991365706873,
+              "update_gain": 0.01597446920447787,
+              "updated": 0.19273544445259086
+            }
+          },
+          "windows_without_truth": 1743
+        },
+        "119": {
+          "hidden_no_previous_observation": 215,
+          "scored_cells": 1757,
+          "scored_windows": 37785,
+          "scores": {
+            "persistence": {
+              "frozen": 0.21938472366353493,
+              "update_gain": 0.02396427173056287,
+              "updated": 0.19542045193297206
+            }
+          },
+          "windows_without_truth": 1447
+        },
+        "120": {
+          "hidden_no_previous_observation": 139,
+          "scored_cells": 1270,
+          "scored_windows": 31340,
+          "scores": {
+            "persistence": {
+              "frozen": 0.24629513955573193,
+              "update_gain": 0.032060153011091164,
+              "updated": 0.21423498654464077
+            }
+          },
+          "windows_without_truth": 802
+        },
+        "121": {
+          "hidden_no_previous_observation": 112,
+          "scored_cells": 1202,
+          "scored_windows": 30475,
+          "scores": {
+            "persistence": {
+              "frozen": 0.27974955110988226,
+              "update_gain": 0.035609038841619395,
+              "updated": 0.24414051226826286
+            }
+          },
+          "windows_without_truth": 699
+        },
+        "122": {
+          "hidden_no_previous_observation": 175,
+          "scored_cells": 1499,
+          "scored_windows": 32547,
+          "scores": {
+            "persistence": {
+              "frozen": 0.329508495519231,
+              "update_gain": 0.03908827230497208,
+              "updated": 0.2904202232142589
+            }
+          },
+          "windows_without_truth": 1107
+        },
+        "129": {
+          "hidden_no_previous_observation": 338,
+          "scored_cells": 2516,
+          "scored_windows": 49244,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2020589011372402,
+              "update_gain": 0.016391138266043603,
+              "updated": 0.1856677628711966
+            }
+          },
+          "windows_without_truth": 2273
+        },
+        "130": {
+          "hidden_no_previous_observation": 167,
+          "scored_cells": 1427,
+          "scored_windows": 33016,
+          "scores": {
+            "persistence": {
+              "frozen": 0.17059461585456098,
+              "update_gain": 0.015709202856307725,
+              "updated": 0.15488541299825326
+            }
+          },
+          "windows_without_truth": 946
+        },
+        "131": {
+          "hidden_no_previous_observation": 121,
+          "scored_cells": 1294,
+          "scored_windows": 32162,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2131997686962403,
+              "update_gain": 0.028646910594399833,
+              "updated": 0.18455285810184047
+            }
+          },
+          "windows_without_truth": 772
+        },
+        "132": {
+          "hidden_no_previous_observation": 54,
+          "scored_cells": 845,
+          "scored_windows": 22493,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2540797167964413,
+              "update_gain": 0.037719022135357466,
+              "updated": 0.21636069466108385
+            }
+          },
+          "windows_without_truth": 414
+        },
+        "133": {
+          "hidden_no_previous_observation": 91,
+          "scored_cells": 946,
+          "scored_windows": 23555,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2987126035931131,
+              "update_gain": 0.038459591973979246,
+              "updated": 0.26025301161913383
+            }
+          },
+          "windows_without_truth": 607
+        },
+        "134": {
+          "hidden_no_previous_observation": 136,
+          "scored_cells": 1285,
+          "scored_windows": 33999,
+          "scores": {
+            "persistence": {
+              "frozen": 0.25782123609056296,
+              "update_gain": 0.03596848369966682,
+              "updated": 0.22185275239089614
+            }
+          },
+          "windows_without_truth": 685
+        },
+        "135": {
+          "hidden_no_previous_observation": 436,
+          "scored_cells": 3195,
+          "scored_windows": 60098,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2325264831004013,
+              "update_gain": 0.0215458808700138,
+              "updated": 0.2109806022303875
+            }
+          },
+          "windows_without_truth": 3158
+        },
+        "136": {
+          "hidden_no_previous_observation": 357,
+          "scored_cells": 2469,
+          "scored_windows": 46319,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2237023222330294,
+              "update_gain": 0.01862207389472767,
+              "updated": 0.20508024833830174
+            }
+          },
+          "windows_without_truth": 2453
+        },
+        "137": {
+          "hidden_no_previous_observation": 268,
+          "scored_cells": 1972,
+          "scored_windows": 40274,
+          "scores": {
+            "persistence": {
+              "frozen": 0.21007710132098836,
+              "update_gain": 0.01936792374820004,
+              "updated": 0.19070917757278832
+            }
+          },
+          "windows_without_truth": 1770
+        },
+        "138": {
+          "hidden_no_previous_observation": 209,
+          "scored_cells": 1853,
+          "scored_windows": 40035,
+          "scores": {
+            "persistence": {
+              "frozen": 0.2551867357550937,
+              "update_gain": 0.032455657959806816,
+              "updated": 0.2227310777952869
+            }
+          },
+          "windows_without_truth": 1531
+        },
+        "139": {
+          "hidden_no_previous_observation": 227,
+          "scored_cells": 2095,
+          "scored_windows": 47495,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3140850482287523,
+              "update_gain": 0.047252988920862105,
+              "updated": 0.26683205930789017
+            }
+          },
+          "windows_without_truth": 1608
+        },
+        "140": {
+          "hidden_no_previous_observation": 250,
+          "scored_cells": 2030,
+          "scored_windows": 42629,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3247253202911099,
+              "update_gain": 0.044184017889062455,
+              "updated": 0.28054130240204744
+            }
+          },
+          "windows_without_truth": 1689
+        },
+        "141": {
+          "hidden_no_previous_observation": 298,
+          "scored_cells": 2471,
+          "scored_windows": 46572,
+          "scores": {
+            "persistence": {
+              "frozen": 0.23331150914520613,
+              "update_gain": 0.017524017305886513,
+              "updated": 0.2157874918393196
+            }
+          },
+          "windows_without_truth": 2459
+        },
+        "142": {
+          "hidden_no_previous_observation": 198,
+          "scored_cells": 1762,
+          "scored_windows": 38255,
+          "scores": {
+            "persistence": {
+              "frozen": 0.22304367461586036,
+              "update_gain": 0.01917628060799831,
+              "updated": 0.20386739400786205
+            }
+          },
+          "windows_without_truth": 1433
+        },
+        "143": {
+          "hidden_no_previous_observation": 194,
+          "scored_cells": 1749,
+          "scored_windows": 40187,
+          "scores": {
+            "persistence": {
+              "frozen": 0.23290698742766702,
+              "update_gain": 0.019730562343121788,
+              "updated": 0.21317642508454523
+            }
+          },
+          "windows_without_truth": 1272
+        },
+        "144": {
+          "hidden_no_previous_observation": 215,
+          "scored_cells": 1969,
+          "scored_windows": 43261,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3218072755007564,
+              "update_gain": 0.04651899009625604,
+              "updated": 0.27528828540450034
+            }
+          },
+          "windows_without_truth": 1599
+        },
+        "145": {
+          "hidden_no_previous_observation": 270,
+          "scored_cells": 2348,
+          "scored_windows": 50669,
+          "scores": {
+            "persistence": {
+              "frozen": 0.36219691522758823,
+              "update_gain": 0.05661639906527971,
+              "updated": 0.3055805161623085
+            }
+          },
+          "windows_without_truth": 2071
+        },
+        "146": {
+          "hidden_no_previous_observation": 226,
+          "scored_cells": 2065,
+          "scored_windows": 46274,
+          "scores": {
+            "persistence": {
+              "frozen": 0.3379935266905022,
+              "update_gain": 0.053687301541119725,
+              "updated": 0.2843062251493825
+            }
+          },
+          "windows_without_truth": 1692
+        }
+      },
+      "windows_without_truth": 36644
+    }
+  },
+  "hidden_no_previous_observation": 8812,
+  "method": "persistence",
+  "run_spec_sha256": "6a18308ac8e4ca3efe4c95ba0ba4096bee681cfbb4d526735442c765ce4f3789",
+  "scored_cells": 78601,
+  "scored_windows": 1690564,
+  "source": "S05",
+  "status": "h100_observation_update_replays_verified",
+  "task": "A4",
+  "variant": "two_channels_origin_frame_reveal",
+  "windows_without_truth": 58711
+}

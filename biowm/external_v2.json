@@ -1,0 +1,552 @@
+{
+  "M01": {
+    "A1": {
+      "source_id": "M01",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "m01-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.5070641593889592
+        },
+        "2": {
+          "reference": 0.4191598754053281
+        },
+        "3": {
+          "reference": 0.49297444862217166
+        },
+        "4": {
+          "reference": 0.5529160829016355
+        },
+        "5": {
+          "reference": 0.4368432928441149
+        },
+        "6": {
+          "reference": 0.5282315997839814
+        }
+      }
+    },
+    "A4": {
+      "source_id": "M01",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "m01-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.5070641593889592,
+          "before": 0.5766091661122384
+        },
+        "2": {
+          "reference": 0.4191598754053281,
+          "before": 0.4825077384947708
+        },
+        "3": {
+          "reference": 0.49297444862217166,
+          "before": 0.5567732453606118
+        },
+        "4": {
+          "reference": 0.5529160829016355,
+          "before": 0.6261556386533711
+        },
+        "5": {
+          "reference": 0.4368432928441149,
+          "before": 0.4835730925280744
+        },
+        "6": {
+          "reference": 0.5282315997839814,
+          "before": 0.591509925718103
+        }
+      }
+    }
+  },
+  "M02": {
+    "A1": {
+      "source_id": "M02",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "m02-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.3584456868201115
+        },
+        "2": {
+          "reference": 0.3292425986449364
+        },
+        "3": {
+          "reference": 0.3779188829749105
+        },
+        "4": {
+          "reference": 0.3751793240150243
+        },
+        "5": {
+          "reference": 0.36506820113796506
+        },
+        "6": {
+          "reference": 0.3817076966207029
+        }
+      }
+    },
+    "A4": {
+      "source_id": "M02",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "m02-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.3584456868201115,
+          "before": 0.4790572643389113
+        },
+        "2": {
+          "reference": 0.3292425986449364,
+          "before": 0.44418607315226327
+        },
+        "3": {
+          "reference": 0.3779188829749105,
+          "before": 0.503741924989359
+        },
+        "4": {
+          "reference": 0.3751793240150243,
+          "before": 0.5066645506480444
+        },
+        "5": {
+          "reference": 0.36506820113796506,
+          "before": 0.49020241109887425
+        },
+        "6": {
+          "reference": 0.3817076966207029,
+          "before": 0.5015452140486328
+        }
+      }
+    }
+  },
+  "M03": {
+    "A1": {
+      "source_id": "M03",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "m03-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 6,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.5144424897674095
+        },
+        "2": {
+          "reference": 0.5463425753137994
+        },
+        "3": {
+          "reference": 0.4744356487167103
+        }
+      }
+    }
+  },
+  "M05": {
+    "A1": {
+      "source_id": "M05",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "m05-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.46055935738630355
+        },
+        "2": {
+          "reference": 0.59068473297118
+        }
+      }
+    },
+    "A4": {
+      "source_id": "M05",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "m05-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.46055935738630355,
+          "before": 0.5502289478512418
+        },
+        "2": {
+          "reference": 0.59068473297118,
+          "before": 0.7174421267155413
+        }
+      }
+    }
+  },
+  "M07": {
+    "A1": {
+      "source_id": "M07",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "m07-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.0757115783982712
+        },
+        "2": {
+          "reference": 0.07281883935920849
+        },
+        "3": {
+          "reference": 0.09279114187737363
+        },
+        "4": {
+          "reference": 0.08786139869367199
+        },
+        "5": {
+          "reference": 0.06314628304104612
+        },
+        "6": {
+          "reference": 0.07756876874594333
+        },
+        "7": {
+          "reference": 0.09056134125295019
+        }
+      }
+    },
+    "A4": {
+      "source_id": "M07",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "m07-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.0757115783982712,
+          "before": 0.09768131175801208
+        },
+        "2": {
+          "reference": 0.07281883935920849,
+          "before": 0.09161087245421634
+        },
+        "3": {
+          "reference": 0.09279114187737363,
+          "before": 0.11486753418306121
+        },
+        "4": {
+          "reference": 0.08786139869367199,
+          "before": 0.11424020974585988
+        },
+        "5": {
+          "reference": 0.06314628304104612,
+          "before": 0.08199864104169581
+        },
+        "6": {
+          "reference": 0.07756876874594333,
+          "before": 0.10089626058957138
+        },
+        "7": {
+          "reference": 0.09056134125295019,
+          "before": 0.11683562426363188
+        }
+      }
+    }
+  },
+  "S01": {
+    "A1": {
+      "source_id": "S01",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s01-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.2407570959902267
+        },
+        "2": {
+          "reference": 0.27424166102103537
+        }
+      }
+    },
+    "A4": {
+      "source_id": "S01",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "s01-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.2407570959902267,
+          "before": 0.27522751853851724
+        },
+        "2": {
+          "reference": 0.27424166102103537,
+          "before": 0.31265729924891444
+        }
+      }
+    }
+  },
+  "S02": {
+    "A1": {
+      "source_id": "S02",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s02-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 15,
+      "horizon_frames": 15,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.14065107258088788
+        },
+        "2": {
+          "reference": 0.11014082781142687
+        },
+        "3": {
+          "reference": 0.07884181523825051
+        },
+        "4": {
+          "reference": 0.13978527244278274
+        },
+        "5": {
+          "reference": 0.15659304609271218
+        }
+      }
+    },
+    "A4": {
+      "source_id": "S02",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "s02-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 15,
+      "horizon_frames": 15,
+      "reveal_frames": 5,
+      "folds": {
+        "1": {
+          "reference": 0.14065107258088788,
+          "before": 0.19312904872440903
+        },
+        "2": {
+          "reference": 0.11014082781142687,
+          "before": 0.13977067219341946
+        },
+        "3": {
+          "reference": 0.07884181523825051,
+          "before": 0.09954910331061217
+        },
+        "4": {
+          "reference": 0.13978527244278274,
+          "before": 0.18077620718554932
+        },
+        "5": {
+          "reference": 0.15659304609271218,
+          "before": 0.203225358702807
+        }
+      }
+    }
+  },
+  "S05": {
+    "A1": {
+      "source_id": "S05",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s05-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.264629113490094
+        },
+        "2": {
+          "reference": 0.22619211963519553
+        }
+      }
+    },
+    "A4": {
+      "source_id": "S05",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "s05-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.264629113490094,
+          "before": 0.3005832848666158
+        },
+        "2": {
+          "reference": 0.22619211963519553,
+          "before": 0.25669943947247675
+        }
+      }
+    }
+  },
+  "S06": {
+    "A1": {
+      "source_id": "S06",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s06-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.29160408090082046
+        },
+        "2": {
+          "reference": 0.257455018981382
+        },
+        "3": {
+          "reference": 0.2932047818913256
+        },
+        "4": {
+          "reference": 0.2872945439388132
+        }
+      }
+    },
+    "A4": {
+      "source_id": "S06",
+      "task": "A4",
+      "paper_task": "D",
+      "release_id": "s06-d-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 1,
+      "folds": {
+        "1": {
+          "reference": 0.29160408090082046,
+          "before": 0.3512272689228066
+        },
+        "2": {
+          "reference": 0.257455018981382,
+          "before": 0.3380823745346369
+        },
+        "3": {
+          "reference": 0.2932047818913256,
+          "before": 0.4005280545943886
+        },
+        "4": {
+          "reference": 0.2872945439388132,
+          "before": 0.39498067185372726
+        }
+      }
+    }
+  },
+  "S08": {
+    "A1": {
+      "source_id": "S08",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s08-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 0.028078299526907914
+        },
+        "2": {
+          "reference": 0.0135981919757119
+        }
+      }
+    }
+  },
+  "S09": {
+    "A1": {
+      "source_id": "S09",
+      "task": "A1",
+      "paper_task": "A",
+      "release_id": "s09-a-trajectory-v2",
+      "metric": "nmae",
+      "preparation": "trajectory",
+      "reference": "persistence",
+      "history_frames": 8,
+      "horizon_frames": 4,
+      "reveal_frames": 0,
+      "folds": {
+        "1": {
+          "reference": 9.969209765494737e-06
+        },
+        "2": {
+          "reference": 0.00078330906676524
+        },
+        "3": {
+          "reference": 0.00039719764352363684
+        }
+      }
+    }
+  }
+}

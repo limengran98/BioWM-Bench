@@ -1,0 +1,62 @@
+{
+  "a1_a4_input_sha256": {
+    "a1_checkpoint": "c1bbc0cf31d6d1d5763b335dae1556bf725bc4fb3bd066ba5493026fcf475c02",
+    "a1_fit": "fd43b67002358add0e51919dd2c6eefa85cfe81179a32e417840dcbf43f15e9b",
+    "a1_metrics": "c6b6c09db80ad705a0b05ddd4a8b9a10e9d1befb9ddb66ddf147ec5b231a58f2",
+    "a1_runtime": "6f6d25b50ced90c1f6d545066c96cc721a57899803a241de659cc8f61718bdc0",
+    "a1_split": "d0bdca7c754b7ca2d0e574107020ce2e60183919ac0014f27564fd86ffa12350",
+    "a4_receipt": "5e58aae272d5ce748f317d624cb33f577b89add20b8fe605367ee3f2399bdaae",
+    "a4_reference": "338100d1c261ab4a98fd532601bb4f0b67a0d07b835335d985b21f3112c504e8",
+    "a4_scorer": "22a1fc468475cd7e9162ea3a2a95ce5c7f8bbe86a0aec2a789fd51b8252dd70a"
+  },
+  "fold": 2,
+  "folds_in_frozen_protocol": [
+    1,
+    2
+  ],
+  "folds_independently_replayed": [
+    2
+  ],
+  "frozen_release_replicates": 1,
+  "matched_condition_recordings": 48,
+  "matches_revealed_A1_and_frozen_reference": true,
+  "method": "B07",
+  "native_lane_saved_utc": {
+    "primary": "2026-11-30T19:53:05+00:00",
+    "replay": "2026-11-30T22:48:20+00:00"
+  },
+  "native_metric_sha256": "2461ababae6a40447a63808b8e77031098f46dc7eb2610b79a58120fd25dbfc6",
+  "native_receipt_sha256": {
+    "primary": "16d9eda773d593ca62d513dfe771776d51ca5876de044da35aff107930ae3a8b",
+    "replay": "16d9eda773d593ca62d513dfe771776d51ca5876de044da35aff107930ae3a8b"
+  },
+  "observed_replay_wall_seconds": 10515,
+  "paired_nmae_improvement": {
+    "frozen": -0.08987892846761308,
+    "updated": 0.015055386640449753
+  },
+  "relative_nmae_reduction_after_reveal": 0.054898247714795415,
+  "runtime": "NVIDIA H100 80GB HBM3",
+  "scope": "Fold 2 from the frozen two-fold S01 A4 evaluation. Conditions are recordings within one published held-out replicate.",
+  "scored_cells": 31339,
+  "scored_windows": 689203,
+  "scores": {
+    "B07": {
+      "frozen": 0.4025362277165276,
+      "update_gain": 0.14334995333594197,
+      "updated": 0.2591862743805856
+    },
+    "persistence": {
+      "frozen": 0.3126572992489145,
+      "update_gain": 0.038415638227879134,
+      "updated": 0.27424166102103537
+    }
+  },
+  "source": "S01",
+  "status": "independent_fold_replay_verified",
+  "task": "A4",
+  "wins_per_condition": {
+    "frozen": 2,
+    "updated": 46
+  }
+}

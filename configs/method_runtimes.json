@@ -1,0 +1,527 @@
+{
+  "version": "2.0-draft.1",
+  "kind": "method-runtime-specifications",
+  "assets_layout": "configs/shared_storage.json",
+  "staged_source_root": "/tmp/biowm-share/runtime/source",
+  "profiles": {
+    "trajectory": {
+      "python": "3.8.10",
+      "package_origin": "PyPI 与当前主机 PyTorch",
+      "direct_requirements": [
+        "torch==2.3.1",
+        "numpy==1.24.4",
+        "scipy==1.10.1",
+        "torchdiffeq==0.2.5",
+        "torchcde==0.2.5",
+        "torchsde==0.2.6",
+        "trampoline==0.1.2"
+      ],
+      "runtime_dir": "/tmp/biowm-share/runtime/trajectory",
+      "setup": "既有 Python 和 PyTorch。四个求解器依赖位于 runtime_dir，执行时通过 PYTHONPATH 加入。",
+      "status": "synthetic_forward_checked"
+    },
+    "scnode": {
+      "python": "3.7.16",
+      "package_origin": "作者 environment.yml",
+      "direct_requirements": [
+        "torch==1.13.1",
+        "numpy==1.19.5",
+        "pandas==1.3.5",
+        "scipy==1.5.4",
+        "torchsde==0.2.5",
+        "torchdiffeq"
+      ],
+      "setup": "独立环境。将作者仓库根目录加入 PYTHONPATH，运行作者 optim 接口。",
+      "status": "native_constructor_checked",
+      "local_compatibility_check": {
+        "python": "3.10.20",
+        "python_executable": "BIOWM_BASE_PYTHON or python3 in the pinned environment",
+        "torch": "2.3.1+cu121",
+        "extra_pythonpath": [
+          "/tmp/biowm-share/runtime/trajectory"
+        ],
+        "scope": "原生构造入口可初始化，并核验训练与预测符号。作者 Python 3.7 环境待验证。"
+      }
+    },
+    "mioflow": {
+      "python": "3.10",
+      "package_origin": "作者 pyproject.toml",
+      "direct_requirements": [
+        "torch>=1.11",
+        "numpy>=1.24.4",
+        "scanpy>=1.9.8",
+        "torchdiffeq",
+        "torchsde",
+        "phate",
+        "POT"
+      ],
+      "setup": "在 Python 3.10 隔离环境安装固定源版本。",
+      "status": "native_api_checked",
+      "local_environment": {
+        "python_executable": "/tmp/biowm-share/runtime/mioflow/bin/python",
+        "extra_pythonpath": [
+          "/tmp/biowm-share/runtime/trajectory"
+        ],
+        "verified_packages": {
+          "torch": "2.3.1+cu121",
+          "scipy": "1.14.1",
+          "phate": "2.0.0",
+          "POT": "0.9.6.post1"
+        },
+        "scope": "原生模型 API、PHATE 构造和 POT 距离计算通过本机检查。"
+      }
+    },
+    "cpa": {
+      "python": "3.10",
+      "package_origin": "作者 pyproject.toml",
+      "direct_requirements": [
+        "torch>1.8.0,<=2.0.1",
+        "numpy>=1.22.4,<1.24",
+        "anndata>=0.9.0,<0.10.0",
+        "scvi-tools>=0.20.3,<1.0.0",
+        "lightning>=2.2.0,<2.3.0"
+      ],
+      "setup": "独立旧版 scvi 依赖环境，安装固定源版本。",
+      "status": "package_installed_dependencies_pending",
+      "local_build": {
+        "python_executable": "/tmp/biowm-share/runtime/cpa/bin/python",
+        "distribution": "cpa-tools==0.8.8",
+        "torch": "2.0.0+cpu",
+        "torchaudio": "2.0.1+cpu"
+      }
+    },
+    "gears": {
+      "python": "3.10",
+      "package_origin": "作者 requirements.txt",
+      "direct_requirements": [
+        "numpy==1.26.4",
+        "pandas==2.2.2",
+        "scanpy==1.10.2",
+        "scikit-learn==1.5.1",
+        "scipy==1.14.1",
+        "torch-geometric",
+        "dcor"
+      ],
+      "setup": "独立 PyTorch 与 PyG 环境，安装固定源版本并验证图算子版本。",
+      "status": "native_api_checked",
+      "local_environment": {
+        "python_executable": "/tmp/biowm-share/runtime/gears/bin/python",
+        "verified_packages": {
+          "torch": "2.3.1+cu121",
+          "torch-geometric": "2.5.3",
+          "scanpy": "1.10.2",
+          "scipy": "1.14.1"
+        },
+        "scope": "已在固定源码中验证 GEARS、PertData、SGConv 和距离相关模块的导入。"
+      }
+    },
+    "state": {
+      "python": "3.11",
+      "package_origin": "作者 pyproject.toml",
+      "direct_requirements": [
+        "torch>=2.7",
+        "anndata>=0.11.4",
+        "numpy>=2.2.6"
+      ],
+      "setup": "独立环境安装固定源版本，检查 state CLI 后再绑定已校验的模型文件。",
+      "status": "package_installed_dependencies_pending",
+      "local_build": {
+        "python_executable": "/tmp/biowm-share/runtime/state/bin/python",
+        "distribution": "arc-state==0.11.3",
+        "torch": "2.7.1+cpu"
+      }
+    },
+    "txpert": {
+      "python": "3.12",
+      "package_origin": "作者 pyproject.toml",
+      "direct_requirements": [
+        "torch==2.6.0",
+        "torchaudio==2.6.0",
+        "torchvision==0.21.0",
+        "hydra-core==1.3.2"
+      ],
+      "setup": "独立环境安装固定源版本，在作者目录调用 Hydra 入口。",
+      "status": "package_installed_dependencies_pending",
+      "local_build": {
+        "python_executable": "/tmp/biowm-share/runtime/txpert/bin/python",
+        "distribution": "gsp==0.1.0",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "sclambda": {
+      "python": "3.9",
+      "package_origin": "作者 environment.yml",
+      "direct_requirements": [
+        "torch==1.13.1",
+        "pandas==1.1.5",
+        "scanpy>=1.7.2",
+        "anndata>=0.7.6",
+        "scipy>=1.10.1",
+        "scikit-learn>=1.3.0",
+        "matplotlib<3.7"
+      ],
+      "setup": "独立环境。将作者仓库根目录加入 PYTHONPATH，待来源数据卡登记基因嵌入后验证。",
+      "status": "native_classes_imported",
+      "local_compatibility_check": {
+        "python": "3.10.20",
+        "python_executable": "BIOWM_BASE_PYTHON or python3 in the pinned environment",
+        "torch": "2.3.1+cu121",
+        "scope": "已导入 Model 和 Model_context，并核验训练、预测、生成符号。作者依赖约束内的运行环境待验证。"
+      }
+    }
+  },
+  "methods": {
+    "B01": {
+      "upstream": "https://github.com/wilsonrljr/sysidentpy",
+      "revision": "76b75e4b6701ee7de83988209e36b4a0ee8681f1",
+      "upstream_tree": "https://github.com/wilsonrljr/sysidentpy/tree/76b75e4b6701ee7de83988209e36b4a0ee8681f1",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "lags": 4
+      },
+      "time_grid": "fixed_step"
+    },
+    "B02": {
+      "upstream": "https://github.com/probml/dynamax",
+      "revision": "ffc626bf89bf07c7ae7064922f6a373d013c4b17",
+      "upstream_tree": "https://github.com/probml/dynamax/tree/ffc626bf89bf07c7ae7064922f6a373d013c4b17",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 16
+      },
+      "time_grid": "fixed_step"
+    },
+    "B03": {
+      "upstream": "https://github.com/pytorch/pytorch",
+      "revision": "63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "upstream_tree": "https://github.com/pytorch/pytorch/tree/63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 64,
+        "layers": 2
+      },
+      "time_grid": "elapsed_time"
+    },
+    "B04": {
+      "upstream": "https://github.com/locuslab/TCN",
+      "revision": "2f8c2b817050206397458dfd1f5a25ce8a32fe65",
+      "upstream_tree": "https://github.com/locuslab/TCN/tree/2f8c2b817050206397458dfd1f5a25ce8a32fe65",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 64,
+        "layers": 4
+      },
+      "time_grid": "fixed_step"
+    },
+    "B05": {
+      "upstream": "https://github.com/pytorch/pytorch",
+      "revision": "63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "upstream_tree": "https://github.com/pytorch/pytorch/tree/63d5e9221bedd1546b7d364b5ce4171547db12a9",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 64,
+        "layers": 3,
+        "heads": 4
+      },
+      "time_grid": "elapsed_time"
+    },
+    "B06": {
+      "upstream": "https://github.com/YuliaRubanova/latent_ode",
+      "revision": "c0682d4f52b806fb88d965755892eadd9783f936",
+      "upstream_tree": "https://github.com/YuliaRubanova/latent_ode/tree/c0682d4f52b806fb88d965755892eadd9783f936",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 32
+      },
+      "time_grid": "elapsed_time"
+    },
+    "B07": {
+      "upstream": "https://github.com/patrick-kidger/NeuralCDE",
+      "revision": "7e529f58441d719d2ce85f56bdee3208a90d5132",
+      "upstream_tree": "https://github.com/patrick-kidger/NeuralCDE/tree/7e529f58441d719d2ce85f56bdee3208a90d5132",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 32
+      },
+      "time_grid": "elapsed_time"
+    },
+    "B08": {
+      "upstream": "https://github.com/google-research/torchsde",
+      "revision": "eb3a00e31cbd56176270066ed2f62c394cf6acb7",
+      "upstream_tree": "https://github.com/google-research/torchsde/tree/eb3a00e31cbd56176270066ed2f62c394cf6acb7",
+      "published_assets": [],
+      "profile": "trajectory",
+      "boundary": "forecast_window_tensor",
+      "factory": "biowm.trajectory_models:initialize",
+      "settings": {
+        "hidden": 32,
+        "samples": 16
+      },
+      "time_grid": "elapsed_time"
+    },
+    "B09": {
+      "upstream": "https://github.com/rsinghlab/scNODE",
+      "revision": "ba55e8ddecfb74874047517952ab799326b4126d",
+      "upstream_tree": "https://github.com/rsinghlab/scNODE/tree/ba55e8ddecfb74874047517952ab799326b4126d",
+      "published_assets": [],
+      "profile": "scnode",
+      "boundary": "upstream",
+      "native_entry": "optim.running:constructscNODEModel",
+      "author_api": [
+        "optim.running:scNODETrainWithPreTrain",
+        "optim.running:scNODEPredict"
+      ],
+      "source_contract": "独立时间点与细胞表达矩阵。训练集拟合变换和采样均值，按时间留出。",
+      "o03_h100": {
+        "entrypoint": "biowm.o03_flows",
+        "arguments": ["--method", "B09"],
+        "project_relative_pythonpath": [
+          "persistent/biowm-share/runtime-source/B09/ba55e8ddecfb74874047517952ab799326b4126d",
+          "persistent/biowm-share/runtime-overlays/trajectory"
+        ],
+        "runtime_lock": "runs/O03/a2-untargeted-v1/B09-h100/runtime-lock.json"
+      }
+    },
+    "B10": {
+      "upstream": "https://github.com/KrishnaswamyLab/MIOFlow",
+      "revision": "4e79ada3ce96feeb3f51ba02c7d999e095eaf7e8",
+      "upstream_tree": "https://github.com/KrishnaswamyLab/MIOFlow/tree/4e79ada3ce96feeb3f51ba02c7d999e095eaf7e8",
+      "published_assets": [],
+      "profile": "mioflow",
+      "boundary": "upstream",
+      "native_entry": "mioflow:MIOFlow",
+      "author_api": [
+        "fit",
+        "decode_to_gene_space"
+      ],
+      "source_contract": "AnnData 和时间键。PCA、尺度变换及 GAGA 编码器均由训练划分拟合。",
+      "m04_h100": {
+        "entrypoint": "biowm.m04_mioflow",
+        "native_functions": [
+          "mioflow.gaga:fit_gaga",
+          "mioflow:train_mioflow"
+        ],
+        "project_relative_pythonpath": [
+          "persistent/biowm-share/runtime-source/B10/4e79ada3ce96feeb3f51ba02c7d999e095eaf7e8",
+          "persistent/biowm-share/runtime-overlays/mioflow",
+          "persistent/biowm-share/runtime-overlays/trajectory"
+        ],
+        "runtime_lock": "runs/M04/a2-well-clock-v1/B10-h100/runtime-lock.json",
+        "source_contract": "不同井的群体观测彼此独立。真值与输入各自抽样，ODE 使用每个井的实测时距。"
+      },
+      "o03_h100": {
+        "entrypoint": "biowm.o03_flows",
+        "arguments": ["--method", "B10"],
+        "runtime_lock": "runs/O03/a2-untargeted-v1/B10-h100/runtime-lock.json"
+      }
+    },
+    "B11": {
+      "upstream": "https://github.com/theislab/CPA",
+      "revision": "fbd7c0250edc23eff003a10c99655579c53afd63",
+      "upstream_tree": "https://github.com/theislab/CPA/tree/fbd7c0250edc23eff003a10c99655579c53afd63",
+      "published_assets": [],
+      "profile": "cpa",
+      "boundary": "upstream",
+      "native_entry": "cpa:CPA",
+      "author_api": [
+        "setup_anndata",
+        "train",
+        "predict"
+      ],
+      "source_contract": "AnnData 测量矩阵、扰动、剂量、对照和协变量键。A2 用真实时距作为连续条件。固定来源划分先于数据注册。",
+      "a2_h100": {
+        "entrypoints": {
+          "M04": "biowm.m04_cpa",
+          "O01": "biowm.population_cpa",
+          "O02": "biowm.population_cpa",
+          "O03": "biowm.o03_cpa"
+        },
+        "runtime_locks": {
+          "M04": "runs/M04/a2-well-clock-v1/B11-elapsed-h100/runtime-lock.json",
+          "O01": "runs/O01/a2-a549-v1/B11-elapsed-h100/runtime-lock.json",
+          "O02": "runs/O02/a2-kcl-v1/B11-elapsed-h100/runtime-lock.json",
+          "O03": "runs/O03/a2-untargeted-v1/B11-elapsed-h100/runtime-lock.json"
+        },
+        "torch": "2.0.0+cu118",
+        "torchaudio": "2.0.1+cu118",
+        "project_relative_overlay": "persistent/biowm-share/runtime-cache/cpa-h100/cuda-site"
+      },
+      "o08_h100": {
+        "entrypoint": "scripts/run_h100_perturbation.sh B11",
+        "torch": "2.0.0+cu118",
+        "torchaudio": "2.0.1+cu118",
+        "project_relative_overlay": "persistent/biowm-share/runtime-overlays/cpa-h100",
+        "runtime_lock": "runs/O08/b-combinations-v1/B11-controlled-h100/runtime-lock.json",
+        "cpu_comparison_receipt": "runs/O08/b-combinations-v1/B11-controlled-h100-comparison.json"
+      },
+      "o10_h100": {
+        "entrypoint": "biowm.o10_cpa",
+        "runtime_lock": "runs/O10/b-controlled-donor-v1/B11-donor-h100/runtime-lock.json",
+        "source_contract": "按训练供体拟合原生 CPA。推理使用留出供体可见的 PBS 对照，按 0、4、8 组揭示支持。"
+      }
+    },
+    "B12": {
+      "upstream": "https://github.com/snap-stanford/GEARS",
+      "revision": "f374e43e197b295016d80395d7a54ddb81cc6769",
+      "upstream_tree": "https://github.com/snap-stanford/GEARS/tree/f374e43e197b295016d80395d7a54ddb81cc6769",
+      "published_assets": [],
+      "profile": "gears",
+      "boundary": "upstream",
+      "native_entry": "gears:GEARS",
+      "author_api": [
+        "model_initialize",
+        "train",
+        "predict"
+      ],
+      "source_contract": "gears.PertData、对照、扰动及基因图。缓存键包含数据和划分指纹。",
+      "o03_h100": {
+        "entrypoint": "biowm.o03_gears",
+        "go_graph": "models/pretrained/B12/go_essential_all.tar.gz",
+        "runtime_lock": "runs/O03/b-untargeted-v1/B12-h100/runtime-lock.json"
+      }
+    },
+    "B13": {
+      "upstream": "https://github.com/ArcInstitute/state",
+      "revision": "9bbfe78a434a55205e4de834e1ea99f85f7a3add",
+      "upstream_tree": "https://github.com/ArcInstitute/state/tree/9bbfe78a434a55205e4de834e1ea99f85f7a3add",
+      "published_assets": [
+        "ST-HVG-Tahoe/final.ckpt",
+        "ST-HVG-Parse/final.ckpt",
+        "SE-600M/model.safetensors",
+        "SE-600M/config.yaml",
+        "SE-600M/protein_embeddings.pt",
+        "ST-HVG-Tahoe/batch_onehot_map.torch",
+        "ST-HVG-Tahoe/cell_type_onehot_map.torch",
+        "ST-HVG-Tahoe/config.yaml",
+        "ST-HVG-Tahoe/data_module.torch",
+        "ST-HVG-Tahoe/pert_onehot_map.pt",
+        "ST-HVG-Tahoe/var_dims.pkl",
+        "ST-HVG-Parse/batch_onehot_map.torch",
+        "ST-HVG-Parse/cell_type_onehot_map.torch",
+        "ST-HVG-Parse/config.yaml",
+        "ST-HVG-Parse/data_module.torch",
+        "ST-HVG-Parse/pert_onehot_map.pt",
+        "ST-HVG-Parse/var_dims.pkl"
+      ],
+      "profile": "state",
+      "boundary": "upstream",
+      "native_entry": "state tx infer",
+      "author_api": [
+        "state tx preprocess_train",
+        "state tx train",
+        "state tx predict",
+        "state emb transform"
+      ],
+      "source_contract": "基因列和扰动编码与 ST checkpoint 对齐。有重叠的公开权重进入开放赛道。",
+      "o03_h100": {
+        "entrypoint": "biowm.o03_state",
+        "project_relative_pythonpath": [
+          "persistent/biowm-share/runtime-cache/state-h100/cuda-site",
+          "persistent/biowm-share/runtime-source/B13/9bbfe78a434a55205e4de834e1ea99f85f7a3add/src"
+        ],
+        "runtime_lock": "runs/O03/a2-untargeted-v1/B13-h100/runtime-lock.json",
+        "source_contract": "训练重复实测 6 到 12 小时的群体转移，持出重复只给 6 小时输入，连续预测两步后用 18 小时群体评分。"
+      },
+      "o08_h100": {
+        "entrypoint": "biowm.o08_state",
+        "runtime_lock": "runs/O08/b-combinations-v1/B13-combination-h100/runtime-lock.json",
+        "source_contract": "拟合整孔留出的初始实验，使用已知成分的多热编码和实测 DMSO 对照。0、1、2 孔支持按冻结顺序揭示。"
+      },
+      "published_asset_track": "open_pretrained",
+      "st_model_directories": {
+        "ST-HVG-Tahoe": {
+          "model_dir": "models/pretrained/B13/ST-HVG-Tahoe",
+          "checkpoint": "final.ckpt",
+          "embed_key": "X_hvg"
+        },
+        "ST-HVG-Parse": {
+          "model_dir": "models/pretrained/B13/ST-HVG-Parse",
+          "checkpoint": "final.ckpt",
+          "embed_key": "X_hvg"
+        }
+      }
+    },
+    "B14": {
+      "upstream": "https://github.com/valence-labs/TxPert",
+      "revision": "08d82eea86746b044cf7531f4ec8c5f60e1cb73f",
+      "upstream_tree": "https://github.com/valence-labs/TxPert/tree/08d82eea86746b044cf7531f4ec8c5f60e1cb73f",
+      "published_assets": [
+        "checkpoints.zip",
+        "Readme.md",
+        "K562_single_cell_line.zip",
+        "K562_cross_cell_lines.zip",
+        "author_prior/data/gears_gene_set.csv",
+        "author_prior/data/graphs/go/go_top_50.csv",
+        "author_prior/data/graphs/string/v11.5.parquet",
+        "author_prior/data/master_gene_set_sorted.csv",
+        "author_prior/data/pharos_mean_rank.csv"
+      ],
+      "profile": "txpert",
+      "boundary": "upstream",
+      "native_entry": "main.py",
+      "author_api": [
+        "config-gat",
+        "config-x-cell-gat"
+      ],
+      "source_contract": "AnnData、冻结的数据划分、模型配置与基因图。分别登记同细胞系和跨细胞系入口。",
+      "o03_h100": {
+        "entrypoint": "biowm.o07_txpert",
+        "go_graph": "models/pretrained/B14/author_prior/data/graphs/go/go_top_50.csv",
+        "project_relative_h5py_overlay": "persistent/biowm-share/runtime-overlays/txpert-h5py",
+        "runtime_lock": "runs/O03/b-untargeted-v1/B14-h100/runtime-lock.json"
+      },
+      "published_asset_track": "open_pretrained",
+      "author_data_layout": {
+        "repository_data_prefix": "author_prior/data/",
+        "cache_archives": [
+          "checkpoints.zip",
+          "K562_single_cell_line.zip",
+          "K562_cross_cell_lines.zip"
+        ],
+        "zenodo_version": "15420279"
+      }
+    },
+    "B15": {
+      "upstream": "https://github.com/gefeiwang/scLAMBDA",
+      "revision": "a5be849797eb26e098c7002b819a5261f51dbead",
+      "upstream_tree": "https://github.com/gefeiwang/scLAMBDA/tree/a5be849797eb26e098c7002b819a5261f51dbead",
+      "published_assets": [],
+      "profile": "sclambda",
+      "boundary": "upstream",
+      "native_entry": "sclambda.model:Model",
+      "author_api": [
+        "sclambda.model:Model_context",
+        "train",
+        "predict",
+        "generate"
+      ],
+      "source_contract": "AnnData、基因嵌入和条件列。跨细胞系使用额外的细胞上下文嵌入。",
+      "o03_h100": {
+        "entrypoint": "biowm.o07_sclambda",
+        "embeddings": "models/pretrained/B15/GPT_3_5_gene_embeddings_3-large.pickle",
+        "runtime_lock": "runs/O03/b-untargeted-v1/B15-h100/runtime-lock.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "A1": {
+    "M05": {
+      "history": 0.6189688262008901,
+      "last_frame": 0.6262374473187216,
+      "persistence": 0.5256220456025166
+    },
+    "S02": {
+      "history": 0.12416287833184503,
+      "history_and_schedule": 0.09236312670497751,
+      "last_frame": 0.12919569371995387,
+      "persistence": 0.1252024068116682
+    },
+    "S04": {
+      "history": 0.14565406080039098,
+      "last_frame": 0.26119209498350354,
+      "persistence": 0.2289932659706935
+    }
+  },
+  "A2": {
+    "O01": {
+      "B09": {
+        "first": {
+          "model_energy_distance": 2.048562735258189,
+          "persistence_energy_distance": 2.524285149133921
+        },
+        "latest": {
+          "model_energy_distance": 2.219722792144706,
+          "persistence_energy_distance": 0.15656900710494528
+        }
+      },
+      "B10": {
+        "first": {
+          "model_energy_distance": 2.923465199282367,
+          "persistence_energy_distance": 2.524285149133921
+        },
+        "latest": {
+          "model_energy_distance": 2.1513217436107377,
+          "persistence_energy_distance": 0.15656900710494528
+        }
+      },
+      "B11": {
+        "first": {
+          "model_energy_distance": 5.4367964502665895,
+          "persistence_energy_distance": 2.524285149133921
+        },
+        "latest": {
+          "model_energy_distance": 5.194082760206232,
+          "persistence_energy_distance": 0.15656900710494528
+        }
+      },
+      "B13": {
+        "first": {
+          "model_energy_distance": 1.4884597072457744,
+          "persistence_energy_distance": 2.524285149133921
+        },
+        "latest": {
+          "model_energy_distance": 3.5279105596380687,
+          "persistence_energy_distance": 0.15656900710494528
+        }
+      }
+    },
+    "O02": {
+      "B09": {
+        "first": {
+          "model_energy_distance": 4.1818498310383845,
+          "persistence_energy_distance": 1.575898924186843
+        },
+        "latest": {
+          "model_energy_distance": 4.887494175161926,
+          "persistence_energy_distance": 1.0190494606509088
+        }
+      },
+      "B10": {
+        "first": {
+          "model_energy_distance": 7.606920292020567,
+          "persistence_energy_distance": 1.575898924186843
+        },
+        "latest": {
+          "model_energy_distance": 7.184018411373939,
+          "persistence_energy_distance": 1.0190494606509088
+        }
+      },
+      "B11": {
+        "first": {
+          "model_energy_distance": 8.071933802840336,
+          "persistence_energy_distance": 1.575898924186843
+        },
+        "latest": {
+          "model_energy_distance": 8.61686704464709,
+          "persistence_energy_distance": 1.0190494606509088
+        }
+      },
+      "B13": {
+        "first": {
+          "model_energy_distance": 1.9169940103560479,
+          "persistence_energy_distance": 1.575898924186843
+        },
+        "latest": {
+          "model_energy_distance": 2.9514620985414846,
+          "persistence_energy_distance": 1.0190494606509088
+        }
+      }
+    }
+  },
+  "status": "h100_replay_verified"
+}

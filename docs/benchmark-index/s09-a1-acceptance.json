@@ -1,0 +1,29 @@
+{
+  "acquisition_manifest_sha256": "3b496ad54dd2fed66eef46dec7ae421fee357d914e5404ad1f0a75da313ce9c6",
+  "baseline_protocol_sha256": "4546409f89081281e39f789de31121a35cf2aaf50a6dfb2e2e236d31aa10d85b",
+  "h100_independent_replay": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08"
+  ],
+  "h100_scored_replay_pending": [],
+  "independent_replicates": 3,
+  "member_sha256": {
+    "d1.mat": "980e362564eca81c97b06d6e66fde07fdb7cc5ef9be4f3e884fc81b02445e102",
+    "d2.mat": "023074d6c9bcfbb2e4f4491992c4903a4a78469a4e3d7987bb00d84f18a59bac",
+    "d3.mat": "2135f81d0fca71e7212772af4f1a9506a32c39ef7903dc9ef8382fc6c61a0fcd"
+  },
+  "prediction_windows": 1370225,
+  "sample_wells": 288,
+  "scored_windows": 1366677,
+  "source": "S09",
+  "source_tracks": 810296,
+  "task": "A1",
+  "variant": "erk_same_cell_prefix",
+  "version": "Figshare-27047617-v1"
+}

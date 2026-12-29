@@ -1,0 +1,34 @@
+{
+  "aspc_ordered_pair_rows_with_date": 0,
+  "author_release": "https://doi.org/10.5281/zenodo.6611232",
+  "candidate_pair_labels": 53,
+  "checked_utc": "2026-11-29T07:59:50+00:00",
+  "metadata_member": "DeplanckeLab-Live-seq-fd47d7c/data/meta.final.csv",
+  "metadata_rows": 1012,
+  "metadata_sha256": "dcce9bea9444857a6a042fc64be3a5c7b31a00095a21eabc1488e516abd689c8",
+  "ordered_pairs": 12,
+  "ordered_pairs_by_line_and_batch": {
+    "ASPC/9_4": 9,
+    "Raw264.7_G9/7": 2,
+    "Raw264.7_G9/9_4": 1
+  },
+  "publisher_figure_4_audit": {
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9402441/#Fig4",
+    "article_section": "Sequential Live-seq cell sampling",
+    "author_metadata_ordered_pairs_by_line": {
+      "ASPC": 9,
+      "RAW": 3
+    },
+    "checked_utc": "2026-11-29T09:21:02+00:00",
+    "decision": "The public metadata totals match at 12, but the cell-line composition differs. The current release cannot be used as the final per-pair QC crosswalk. The observed ASPC pairs have a single batch label and no dated entries.",
+    "publisher_final_qc_pairs_by_line": {
+      "ASPC": 8,
+      "RAW": 4
+    }
+  },
+  "release_sha256": "c7c4c18f3a157b9e74443f3b091d1f9cee538e00589f672bf9ae7b90fdeab8b7",
+  "remaining": [
+    "author final pair QC and independent same-design ASPC collection membership"
+  ],
+  "source_id": "O05"
+}

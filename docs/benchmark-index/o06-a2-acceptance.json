@@ -1,0 +1,182 @@
+{
+  "all_modality_join_count": 4875,
+  "archive_sha256": "84d9494cc8bc452e0ec84f230546c8c71a90f6d7939da70a3377b493174bb1a0",
+  "author_code_sha256": "4eb342a1857ea9cd3bd8c15f3879424ca934d1171162f9e9b4d8fa26ad240546",
+  "author_time_map": "https://doi.org/10.5281/zenodo.7759288",
+  "benchmark_sha256": "831aae40f1cbc48f73955c11eb047418cec8c0d6cc2b54942a03ed63490879d3",
+  "benchmarked_cohort": "GEO endpoint pool with four author-mapped time tags and no released donor-level membership",
+  "cell_selection": "four-way barcode join, top HTO count at least 20 and ten times the next, over 200 expressed genes and under five percent mitochondrial counts",
+  "eligible_cells_by_minute": {
+    "0": 718,
+    "360": 522,
+    "60": 783,
+    "960": 1840
+  },
+  "frozen_fold_sha256": {
+    "360": "648cc3b9bdeb1626e7ccebe9b5272cc19a78ff269c21874759ca46fd09a1f885",
+    "960": "535fe81528961dee6bba6897462893347e23d754be891f155b2fdffb3db07375"
+  },
+  "held_out_minutes": [
+    360,
+    960
+  ],
+  "methods": {
+    "B09": {
+      "cuda": {
+        "allow_tf32": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn": 8902,
+        "device_name": "NVIDIA H100 80GB HBM3",
+        "version": "12.1"
+      },
+      "folds": {
+        "360": {
+          "checkpoint_sha256": "d72809c1b23a97ec3e1de790a666a99b68ba43300f88f175029a772bc74bba29",
+          "energy_distance": {
+            "B09": 5.581424069279251,
+            "mean": 9.061496987479893,
+            "persistence": 2.321479863617107
+          },
+          "initial_minute": 60,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 4.510479927062988,
+          "prediction_min": 0.0,
+          "scored_cells": 256
+        },
+        "960": {
+          "checkpoint_sha256": "d29c0980b9affcfab3cf11158052391bf2132ab3d076162f1fd260b380c14342",
+          "energy_distance": {
+            "B09": 6.959375568649762,
+            "mean": 12.698536013672921,
+            "persistence": 2.337172144401414
+          },
+          "initial_minute": 360,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 9.328474044799805,
+          "prediction_min": 0.0,
+          "scored_cells": 256
+        }
+      },
+      "mean_energy_distance": 6.270399818964506,
+      "primary": "B09-h100",
+      "replay": "B09-h100-replay",
+      "sample_variance_across_times": 0.9493751673087192
+    },
+    "B10": {
+      "cuda": {
+        "allow_tf32": false,
+        "cublas_workspace_config": ":4096:8",
+        "cudnn": 8902,
+        "device_name": "NVIDIA H100 80GB HBM3",
+        "version": "12.1"
+      },
+      "folds": {
+        "360": {
+          "checkpoint_sha256": "5811f66f4e38d53744cdbd1b95043bf0625d57181fa817234cf376cc8f82b356",
+          "energy_distance": {
+            "B10": 77.96872372897684
+          },
+          "initial_minute": 60,
+          "negative_prediction_fraction": 0.24505615234375,
+          "prediction_max": 2658.817138671875,
+          "prediction_min": -802.0604858398438,
+          "scored_cells": 256
+        },
+        "960": {
+          "checkpoint_sha256": "65ae5df1e0634337541a8e4381d454cf51e9295d05fc7c54d9ed80821214b72a",
+          "energy_distance": {
+            "B10": 2393.3877133151273
+          },
+          "initial_minute": 360,
+          "negative_prediction_fraction": 0.50299072265625,
+          "prediction_max": 1207.135498046875,
+          "prediction_min": -664.0799560546875,
+          "scored_cells": 256
+        }
+      },
+      "mean_energy_distance": 1235.678218522052,
+      "primary": "B10-h100",
+      "replay": "B10-h100-replay",
+      "sample_variance_across_times": 2680582.548668075
+    },
+    "B11": {
+      "cuda": {
+        "allow_tf32": false,
+        "cublas_workspace": ":4096:8",
+        "device_name": "NVIDIA H100 80GB HBM3",
+        "version": "11.8"
+      },
+      "folds": {
+        "360": {
+          "checkpoint_sha256": "a33c72a1af1b316a43559c2993c21f2c2197014bf6d7306550c0708c47296170",
+          "energy_distance": {
+            "B11": 7.712035399105835
+          },
+          "initial_minute": 0,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 2.0664761066436768,
+          "prediction_min": 0.1288074404001236,
+          "scored_cells": 256
+        },
+        "960": {
+          "checkpoint_sha256": "786c91c5e53f5b1412d01f3f5fda8449b9089279db37e9a5fec4c36a6fe2c6d2",
+          "energy_distance": {
+            "B11": 10.727743157057263
+          },
+          "initial_minute": 0,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 2.976834297180176,
+          "prediction_min": 0.16162772476673126,
+          "scored_cells": 256
+        }
+      },
+      "mean_energy_distance": 9.21988927808155,
+      "primary": "B11-h100",
+      "replay": "B11-h100-replay",
+      "sample_variance_across_times": 4.547246640684216
+    },
+    "B13": {
+      "cuda": {
+        "allow_tf32": false,
+        "cublas_workspace_config": ":4096:8",
+        "device_name": "NVIDIA H100 80GB HBM3",
+        "version": "11.8"
+      },
+      "folds": {
+        "360": {
+          "checkpoint_sha256": "ae15d1e277e4ef9ad09a153e39ecebf96ee3a20a5c6c2e642056273d204ba476",
+          "energy_distance": {
+            "B13": 5.234849082223793
+          },
+          "initial_minute": 0,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 5.4193501472473145,
+          "prediction_min": 0.0,
+          "scored_cells": 256
+        },
+        "960": {
+          "checkpoint_sha256": "cce22e7d995f8ce1fd4e3430a70ff1d1cccfa70cf6a9ded1efc045d115eee4af",
+          "energy_distance": {
+            "B13": 3.2971171597388036
+          },
+          "initial_minute": 0,
+          "negative_prediction_fraction": 0.0,
+          "prediction_max": 5.710361003875732,
+          "prediction_min": 0.0,
+          "scored_cells": 256
+        }
+      },
+      "mean_energy_distance": 4.265983120981298,
+      "primary": "B13-h100",
+      "replay": "B13-h100-replay",
+      "sample_variance_across_times": 1.877402501708686
+    }
+  },
+  "persistence_mean_energy_distance": 2.3293260040092605,
+  "source": "O06",
+  "source_data": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200690",
+  "status": "h100_replay_verified",
+  "study": "https://doi.org/10.1038/s41592-023-01841-y",
+  "task": "A2",
+  "variant": "endpoint_pool_held_out_time"
+}

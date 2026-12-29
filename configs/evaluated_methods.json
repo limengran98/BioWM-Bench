@@ -1,0 +1,21 @@
+{
+  "B01": {"name": "ARX", "score_name": "ARX"},
+  "B02": {"name": "受控线性高斯状态空间模型", "score_name": "LGSSM"},
+  "B03": {"name": "GRU", "score_name": "GRU"},
+  "B04": {"name": "TCN", "score_name": "TCN"},
+  "B05": {"name": "Transformer", "score_name": "Transformer"},
+  "B06": {"name": "Latent ODE", "score_name": "LatentODE"},
+  "B07": {"name": "Neural CDE", "score_name": "NeuralCDE"},
+  "B08": {"name": "Latent SDE", "score_name": "LatentSDE"},
+  "B09": {"name": "scNODE", "score_name": "scNODE"},
+  "B10": {"name": "MIOFlow", "score_name": "MIOFlow"},
+  "B11": {"name": "CPA", "score_name": "CPA"},
+  "B12": {"name": "GEARS", "score_name": "GEARS"},
+  "B13": {"name": "State", "score_name": "State"},
+  "B14": {"name": "TxPert", "score_name": "TxPert"},
+  "B15": {"name": "scLAMBDA", "score_name": "scLAMBDA"},
+  "B16": {"name": "Devo", "score_name": "Devo"},
+  "B17": {"name": "CellFlow", "score_name": "CellFlow"},
+  "B18": {"name": "ExtraTrees", "score_name": "ExtraTrees"},
+  "B19": {"name": "RBF-KRR", "score_name": "RBF-KRR"}
+}
